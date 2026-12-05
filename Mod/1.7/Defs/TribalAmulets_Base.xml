@@ -8,7 +8,7 @@
         </thingCategories>
         <graphicData>
             <texPath>Things/Apparel/TribalAmulet</texPath>
-            <graphicClass>Graphic_Random</graphicClass>
+            <graphicClass>TribalAmulets.Graphic_RandomTwoColor</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>0.80</drawSize>
         </graphicData>
