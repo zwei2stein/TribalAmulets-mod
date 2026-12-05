@@ -1,6 +1,5 @@
 using RimWorld;
 using Verse;
-using Verse.Sound;
 
 namespace TribalAmulets
 {
@@ -32,29 +31,14 @@ namespace TribalAmulets
         protected override bool TryCastShot()
         {
             var pawn = CasterPawn;
-            
+
             if (pawn == null)
                 return false;
-                    
-            if (DirectOwner is not CompApparelReloadable comp)
-                return false;
-                    
-            if (comp.props is not CompProperties_TribalAmulet props)
-                return false;
-            
-            if (comp.RemainingCharges <= 0)
-                return false;
-            
-            var dose = ThingMaker.MakeThing(props.drug, GenStuff.DefaultStuffFor(props.drug));
-            dose.Ingested(pawn, 0f);
-            if (!dose.Destroyed)
-                dose.Destroy();
 
-            var sound = props.drug.ingestible?.ingestSound;
-            if (sound is { sustain: false } && pawn.Spawned)
-                sound.PlayOneShot(new TargetInfo(pawn.Position, pawn.Map));
+            if (DirectOwner is not CompTribalAmulet comp || !comp.CanTakeDose)
+                return false;
 
-            comp.UsedOnce();
+            comp.TakeDose(pawn);
             return true;
         }
     }

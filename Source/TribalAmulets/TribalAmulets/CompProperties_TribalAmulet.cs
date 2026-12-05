@@ -14,8 +14,10 @@ namespace TribalAmulets
             chargeNoun = "TribalAmulets_ChangeNoun_Default".Translate();
             displayGizmoWhileDrafted = true;
             displayGizmoWhileUndrafted = true;
+            
+            compClass = typeof(CompTribalAmulet);
         }
- 
+
         public override void ResolveReferences(ThingDef parentDef)
         {
             base.ResolveReferences(parentDef);

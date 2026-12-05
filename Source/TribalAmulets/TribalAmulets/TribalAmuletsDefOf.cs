@@ -13,6 +13,8 @@ namespace TribalAmulets
         public static SoundDef RawVegetable_Eat;
         public static SoundDef Standard_Reload;
 
+        public static JobDef TribalAmulets_UseAmulet;
+
         static TribalAmuletsDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(TribalAmuletsDefOf));

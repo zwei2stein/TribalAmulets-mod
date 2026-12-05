@@ -19,9 +19,9 @@ namespace TribalAmulets
         private const int TakeEveryTicks = 20000;
         private const int HarmedRecentlyTicks = 2500;
 
-        private CompApparelReloadable amuletComp;
+        private CompTribalAmulet amuletComp;
 
-        private CompApparelReloadable AmuletComp => amuletComp ??= parent.GetComp<CompApparelReloadable>();
+        private CompTribalAmulet AmuletComp => amuletComp ??= parent.GetComp<CompTribalAmulet>();
 
         protected override float ChanceToUse(Pawn wearer)
         {
@@ -30,7 +30,7 @@ namespace TribalAmulets
 
         protected override void UsePack(Pawn wearer)
         {
-            var verb = FindAmuletVerb();
+            var verb = AmuletComp?.AmuletVerb;
             if (verb == null || !verb.TryStartCastOn(wearer))
                 return;
 
@@ -42,10 +42,7 @@ namespace TribalAmulets
             if (wearer.Faction == Faction.OfPlayer || wearer.IsPrisoner)
                 return false;
 
-            if (AmuletComp == null || AmuletComp.RemainingCharges <= 0)
-                return false;
-
-            if (!(AmuletComp.props is CompProperties_TribalAmulet props) || props.drug == null)
+            if (AmuletComp is not { CanTakeDose: true })
                 return false;
 
             if (Find.TickManager.TicksGame - wearer.mindState.lastTakeCombatEnhancingDrugTick < TakeEveryTicks)
@@ -54,20 +51,7 @@ namespace TribalAmulets
             if (!InDanger(wearer))
                 return false;
 
-            return wearer.CanTakeDrug(props.drug);
-        }
-
-        private Verb FindAmuletVerb()
-        {
-            var verbs = AmuletComp?.VerbTracker?.AllVerbs;
-            if (verbs == null)
-                return null;
-
-            foreach (var t in verbs)
-                if (t is Verb_UseTribalAmulet verb)
-                    return verb;
-
-            return null;
+            return wearer.CanTakeDrug(AmuletComp.Drug);
         }
 
         // Copy of vanilla JobGiver_TakeCombatEnhancingDrug

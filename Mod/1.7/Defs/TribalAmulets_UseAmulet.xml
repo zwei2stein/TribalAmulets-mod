@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <JobDef>
+        <defName>TribalAmulets_UseAmulet</defName>
+        <driverClass>TribalAmulets.JobDriver_UseTribalAmulet</driverClass>
+        <reportString>chewing a quid from TargetB.</reportString>
+    </JobDef>
+
+    <ThinkTreeDef>
+        <defName>TribalAmulets_UseAmulet</defName>
+        <insertTag>Humanlike_PreMain</insertTag>
+        <thinkRoot Class="ThinkNode_ConditionalColonist">
+            <subNodes>
+                <li Class="ThinkNode_Tagger">
+                    <tagToGive>SatisfyingNeeds</tagToGive>
+                    <subNodes>
+                        <li Class="TribalAmulets.JobGiver_UseTribalAmulet" />
+                    </subNodes>
+                </li>
+            </subNodes>
+        </thinkRoot>
+    </ThinkTreeDef>
+
+    <JoyGiverDef>
+        <defName>TribalAmulets_UseAmulet</defName>
+        <giverClass>TribalAmulets.JoyGiver_UseTribalAmulet</giverClass>
+        <baseChance>4</baseChance>
+        <joyKind>Chemical</joyKind>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </JoyGiverDef>
+
+</Defs>

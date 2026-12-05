@@ -7,8 +7,8 @@
             <li>TribalAmulets_Amulets</li>
         </thingCategories>
         <graphicData>
-            <texPath>Things/Apparel/TribalAmulet/TribalAmulet</texPath>
-            <graphicClass>Graphic_Single</graphicClass>
+            <texPath>Things/Apparel/TribalAmulet</texPath>
+            <graphicClass>Graphic_Random</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>0.80</drawSize>
         </graphicData>
