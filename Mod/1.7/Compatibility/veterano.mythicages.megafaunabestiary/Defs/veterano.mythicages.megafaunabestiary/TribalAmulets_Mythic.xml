@@ -118,7 +118,7 @@
                 <drug>MA_SkyfeatherPipe</drug>
                 <maxCharges>4</maxCharges>
                 <ammoDef>MA_HarpeagleFeather</ammoDef>
-                <ammoCountToRefill>4</ammoCountToRefill>
+                <ammoCountToRefill>1</ammoCountToRefill>
             </li>
             <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
         </comps>

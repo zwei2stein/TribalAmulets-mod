@@ -11,7 +11,6 @@ namespace TribalAmulets
         public CompProperties_TribalAmulet()
         {
             baseReloadTicks = 60;
-            chargeNoun = "TribalAmulets_ChangeNoun_Default".Translate();
             displayGizmoWhileDrafted = true;
             displayGizmoWhileUndrafted = true;
             
@@ -23,6 +22,9 @@ namespace TribalAmulets
             base.ResolveReferences(parentDef);
             
             soundReload ??= TribalAmuletsDefOf.Standard_Reload;
+            
+            if (chargeNoun == "charge")
+                chargeNoun = "TribalAmulets_ChargeNoun_Default".Translate();
  
             var verbs = parentDef.Verbs;
             if (verbs == null)
