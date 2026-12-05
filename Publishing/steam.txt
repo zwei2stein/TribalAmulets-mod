@@ -1,0 +1,52 @@
+[h1]Tribal Amulets[/h1]
+
+Tribal Amulets that pawns can wear and tap for extra "luck".
+
+This mod adds several amulets that are available at neolithic tech level.
+
+Amulet is pouch filled with mojo that can be used to give pawn short high.
+
+[h2]Features[/h2] 
+
+[h3]Tribal Amulets[/h3]
+
+[list]
+    [*]Wearable amulet with mojo pouch.
+    [*]Each amulet contains mojo, a herbal or animal essence that can be consumed.
+    [*]Produces drug effect linked to mojo that an amulet has.
+    [*]Can be reloaded with more mojo.
+[/list]
+
+[h3]Mojo[/h3]
+
+[list]
+    [*]Smokeleaf
+    [*]Psychoid
+    [*]Psilocap
+[/list]
+
+[hr][/hr]
+
+[h2]Mod compatibility[/h2]
+
+[h3]Bonus amulets with mojo from[/h3]
+
+[list]
+    [*]Witchort, Larpah - Dark Ages : Beasts and Monsters
+    [*]Bufo Bile - Biomes! Polluted Lands
+    [*]Ephedra - Biomes! Prehistoric
+    [*]Jade Glint, Ambrosyx, Stimquill - Biomes! Caverns
+    [*]Ylxir - Gulden Biome (Continued)
+    [*]Xylaria, Trama Root, Parasol Moss, Marshmerrow, Chillshroom - Mashed's Ashlands
+    [*]Serenity - Seren, from Stardust [Biotech Fork]
+    [*]Mortalis - Immortals
+    [*]Healmoss, Scarodon Heart, Hellboar Liver, Skyfeather, Sivatherium - Mythic Ages: Megafauna Bestiary
+    [*]Anima - Elders Faction (Continued)
+[/list]
+
+
+[hr][/hr]
+
+[h2]Thanks[/h2]
+
+Many thanks to the RimWorld Modding Discord for their help and inspiration.

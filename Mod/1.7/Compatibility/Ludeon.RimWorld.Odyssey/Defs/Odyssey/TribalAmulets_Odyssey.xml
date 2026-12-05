@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Psilocap</defName>
+        <label>psilocap amulet</label>
+        <description>A small ceremonial pouch filled with dried psilocap. Worn around the neck on a cord.\n\nThe wearer can chew a quid of psilocap whenever needed, experiencing mild psilocap hallucinations.\n\nRefilled with raw psilocap.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Drug_Psilocap</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(168, 94, 156)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Drug_Psilocap>16</Drug_Psilocap>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Drug_Psilocap</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Drug_Psilocap</ammoDef>
+                <ammoCountPerCharge>4</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew psilocap</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

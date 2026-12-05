@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Seren</defName>
+        <label>seren amulet</label>
+        <description>A small ceremonial pouch filled with preserved seren sensor. Worn around the neck on a cord.\n\nThe wearer can chew a quid of seren sensor whenever needed, triggering serenity high.\n\nRefilled with seren sensor.\n\nSeren sensor is harvested from Seren xenotype.</description>
+        <descriptionHyperlinks>
+            <ThingDef>OL_Drug_Serenity</ThingDef>
+            <ThingDef>OL_SerenSensor_Item</ThingDef>
+            <XenotypeDef>OL_SerenBase</XenotypeDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(108, 108, 108)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>PsychoidBrewing</researchPrerequisite>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>2</MedicineHerbal>
+            <OL_SerenSensor_Item>2</OL_SerenSensor_Item>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>OL_Drug_Serenity</drug>
+                <maxCharges>2</maxCharges>
+                <ammoDef>OL_SerenSensor_Item</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew seren sensor</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

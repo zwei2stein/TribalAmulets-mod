@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_JadeGLint</defName>
+        <label>jade glint amulet</label>
+        <description>A small ceremonial pouch filled with dried jade glint fungus. Worn around the neck on a cord.\n\nThe wearer can chew a quid of jade glint whenever needed, triggering glint high.\n\nRefilled with jade glint.</description>
+        <descriptionHyperlinks>
+            <ThingDef>BMT_JadeGlints</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(104, 203, 96)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <BMT_JadeGlints>4</BMT_JadeGlints>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>BMT_JadeGlints</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>BMT_JadeGlints</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew jade glint</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Ambrosyx</defName>
+        <label>ambrosyx shroom amulet</label>
+        <description>A small ceremonial pouch filled with dried ambrosyx shroom. Worn around the neck on a cord.\n\nThe wearer can chew a quid of ambrosyx shroom whenever needed, triggering ambrosia high.\n\nRefilled with ambrosyx shroom.</description>
+        <descriptionHyperlinks>
+            <ThingDef>BMT_AmbrosyxShroom</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(215, 202, 95)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <BMT_AmbrosyxShroom>4</BMT_AmbrosyxShroom>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>BMT_AmbrosyxShroom</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>BMT_AmbrosyxShroom</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew ambrosyx shroom</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Stimquill</defName>
+        <label>stimquill amulet</label>
+        <description>A small ceremonial pouch filled with dried stimquill. Worn around the neck on a cord.\n\nThe wearer can chew a quid of stimquill whenever needed, triggering stimquill high.\n\nRefilled with stimquill.</description>
+        <descriptionHyperlinks>
+            <ThingDef>BMT_StimquillDrug</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(153, 213, 29)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <BMT_StimquillDrug>4</BMT_StimquillDrug>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>BMT_StimquillDrug</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>BMT_StimquillDrug</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew stimquill</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    
+
+</Defs>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+    <v1.7>
+        <li>/</li>
+        <li>1.7</li>
+
+        <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Compatibility/Ludeon.RimWorld.Odyssey</li>
+        
+        <li IfModActive="Van.Beasts">1.7/Compatibility/Van.Beasts</li>
+        <li IfModActive="BiomesTeam.BiomesPollutedLands">1.7/Compatibility/BiomesTeam.BiomesPollutedLands</li>
+        <li IfModActive="BiomesTeam.BiomesPrehistoric">1.7/Compatibility/BiomesTeam.BiomesPrehistoric</li>
+        <li IfModActive="BiomesTeam.BiomesCaverns">1.7/Compatibility/BiomesTeam.BiomesCaverns</li>
+        <li IfModActive="SirMashedPotato.Ashlands">1.7/Compatibility/SirMashedPotato.Ashlands</li>
+        <li IfModActive="pphhyy.GuldenNew">1.7/Compatibility/pphhyy.GuldenNew</li>
+        <li IfModActive="odysseylotus.serenbiotech">1.7/Compatibility/odysseylotus.serenbiotech</li>
+        <li IfModActive="fridgeBaron.Immortals">1.7/Compatibility/fridgeBaron.Immortals</li>
+        <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/Compatibility/veterano.mythicages.megafaunabestiary</li>
+        <li IfModActive="zal.eldersfaction">1.7/Compatibility/zal.eldersfaction</li>
+        
+    </v1.7>
+</loadFolders>

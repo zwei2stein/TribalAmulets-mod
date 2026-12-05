@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef Name="TribalAmulets_AmuletBase" ParentName="ApparelMakeableBase" Abstract="True">
+        <techLevel>Neolithic</techLevel>
+        <thingCategories Inherit="False">
+            <li>TribalAmulets_Amulets</li>
+        </thingCategories>
+        <graphicData>
+            <texPath>Things/Apparel/TribalAmulet/TribalAmulet</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>0.80</drawSize>
+        </graphicData>
+        <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+        </stuffCategories>
+        <costStuffCount>20</costStuffCount>
+        <equippedStatOffsets>
+            <PawnBeauty>0.1</PawnBeauty>
+            <SocialImpact>0.1</SocialImpact>
+            <RBSF_NatureConnection MayRequire="V.Rooboid.Faun">0.05</RBSF_NatureConnection>
+        </equippedStatOffsets>
+        <statBases>
+            <MaxHitPoints>60</MaxHitPoints>
+            <WorkToMake>2000</WorkToMake>
+            <Mass>0.2</Mass>
+            <StuffEffectMultiplierArmor>0</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+        </statBases>
+        <recipeMaker>
+            <recipeUsers Inherit="False">
+                <li>CraftingSpot</li>
+                <li>HandTailoringBench</li>
+                <li>ElectricTailoringBench</li>
+            </recipeUsers>
+        </recipeMaker>
+        <tradeTags>
+            <li>TribalAmulets_Amulet</li>
+        </tradeTags>
+        <generateCommonality>0.25</generateCommonality>
+        <apparel>
+            <careIfWornByCorpse>false</careIfWornByCorpse>
+            <careIfDamaged>false</careIfDamaged>
+            <wearPerDay>0</wearPerDay>
+            <tags>
+                <li>Neolithic</li>
+            </tags>
+            <bodyPartGroups>
+                <li>Neck</li>
+            </bodyPartGroups>
+            <layers>
+                <li>Accessories</li>
+            </layers>
+            <countsAsClothingForNudity>false</countsAsClothingForNudity>
+            <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+            <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+        </apparel>
+    </ThingDef>
+
+</Defs>

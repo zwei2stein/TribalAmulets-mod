@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_AnimaJoint</defName>
+        <label>anima roll amulet</label>
+        <description>A small ceremonial pouch filled with anima fibers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of anima fibers whenever needed, gaining the effects of smoking an anima joint.\n\nRefilled with anima fibers.</description>
+        <descriptionHyperlinks>
+            <ThingDef>AnimaJoint</ThingDef>
+            <ThingDef>AnimaFiber</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(165, 202, 173)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>AnimaDrugs</researchPrerequisite>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <AnimaFiber>16</AnimaFiber>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>AnimaJoint</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>AnimaFiber</ammoDef>
+                <ammoCountPerCharge>4</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew anima fiber</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_AnimaTea</defName>
+        <label>anima infusion amulet</label>
+        <description>A small ceremonial pouch filled with anima fibers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of anima fibers whenever needed, gaining the effects of drinking an anima tea.\n\nRefilled with anima fibers.</description>
+        <descriptionHyperlinks>
+            <ThingDef>AnimaTea</ThingDef>
+            <ThingDef>AnimaFiber</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(165, 202, 173)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>AnimaDrugs</researchPrerequisite>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <AnimaFiber>24</AnimaFiber>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>AnimaTea</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>AnimaFiber</ammoDef>
+                <ammoCountPerCharge>6</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew anima fiber</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

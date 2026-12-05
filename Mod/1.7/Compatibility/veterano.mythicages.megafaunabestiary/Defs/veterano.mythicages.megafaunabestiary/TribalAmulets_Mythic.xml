@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Healmoss</defName>
+        <label>healmoss amulet</label>
+        <description>A small ceremonial pouch filled with healmoss fiber. Worn around the neck on a cord.\n\nThe wearer can chew a quid of healmoss fiber whenever needed, gaining soothing treatment.\n\nRefilled with healmoss fiber.</description>
+        <descriptionHyperlinks>
+            <ThingDef>MA_HealmossFiber</ThingDef>
+            <ThingDef>MA_Deermoss</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(116, 123, 24)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <MA_HealmossFiber>4</MA_HealmossFiber>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>MA_HealmossFiber</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>MA_HealmossFiber</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew healmoss</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Emberheart</defName>
+        <label>scarodon heart amulet</label>
+        <description>A small ceremonial pouch filled with dried scarodon heart slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of heart whenever needed, entering heart rage.\n\nRefilled with scarodon heart slices.</description>
+        <descriptionHyperlinks>
+            <ThingDef>MA_EmberheartSlices</ThingDef>
+            <ThingDef>MA_Emberheart</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(142, 26, 4)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>3</MedicineHerbal>
+            <MA_EmberheartSlices>3</MA_EmberheartSlices>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>MA_EmberheartSlices</drug>
+                <maxCharges>3</maxCharges>
+                <ammoDef>MA_EmberheartSlices</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew heart slice</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_HellboarLiver</defName>
+        <label>hellboar liver amulet</label>
+        <description>A small ceremonial pouch filled with dried hellboar liver slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of liver whenever needed, triggering liver purge.\n\nRefilled with hellboar liver slices.</description>
+        <descriptionHyperlinks>
+            <ThingDef>MA_HellboarLiverSlice</ThingDef>
+            <ThingDef>MA_HellboarLiver</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(121, 57, 69)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>2</MedicineHerbal>
+            <MA_HellboarLiverSlice>2</MA_HellboarLiverSlice>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>MA_HellboarLiverSlice</drug>
+                <maxCharges>2</maxCharges>
+                <ammoDef>MA_HellboarLiverSlice</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew liver slice</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Skyfeather</defName>
+        <label>skyfeather amulet</label>
+        <description>A small ceremonial pouch filled with harpeagle feathers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of harpeagle feathers whenever needed, experiencing skyfeather vision.\n\nRefilled with harpeagle feathers.</description>
+        <descriptionHyperlinks>
+            <ThingDef>MA_SkyfeatherPipe</ThingDef>
+            <ThingDef>MA_HarpeagleFeather</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(177, 137, 102)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <MA_HarpeagleFeather>1</MA_HarpeagleFeather>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>MA_SkyfeatherPipe</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>MA_HarpeagleFeather</ammoDef>
+                <ammoCountToRefill>4</ammoCountToRefill>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew feather</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_SivaDustIvory</defName>
+        <label>sivatherium amulet</label>
+        <description>A small ceremonial pouch filled with powdered sivatherium ivory. Worn around the neck on a cord.\n\nThe wearer can chew a quid of powdered ivory whenever needed, experiencing sivadust calm.\n\nRefilled with powdered sivatherium ivory.</description>
+        <descriptionHyperlinks>
+            <ThingDef>MA_SivaDustIvory</ThingDef>
+            <ThingDef>MA_SivatheriumHorn</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(143, 127, 101)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <MA_SivaDustIvory>4</MA_SivaDustIvory>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>MA_SivaDustIvory</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>MA_SivaDustIvory</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew powdered ivory</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

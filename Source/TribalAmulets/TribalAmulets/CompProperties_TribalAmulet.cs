@@ -1,0 +1,48 @@
+using RimWorld;
+using Verse;
+
+namespace TribalAmulets
+{
+
+    public class CompProperties_TribalAmulet : CompProperties_ApparelReloadable
+    {
+        public ThingDef drug;
+
+        public CompProperties_TribalAmulet()
+        {
+            baseReloadTicks = 60;
+            chargeNoun = "TribalAmulets_ChangeNoun_Default".Translate();
+            displayGizmoWhileDrafted = true;
+            displayGizmoWhileUndrafted = true;
+        }
+ 
+        public override void ResolveReferences(ThingDef parentDef)
+        {
+            base.ResolveReferences(parentDef);
+            
+            soundReload ??= TribalAmuletsDefOf.Standard_Reload;
+ 
+            var verbs = parentDef.Verbs;
+            if (verbs == null)
+                return;
+ 
+            foreach (var verb in verbs)
+            {
+                if (verb is VerbProperties_TribalAmulet amuletVerb)
+                    amuletVerb.ResolveDefaults();
+            }
+        }
+ 
+        public override IEnumerable<string> ConfigErrors(ThingDef parentDef)
+        {
+            foreach (var error in base.ConfigErrors(parentDef))
+                yield return error;
+ 
+            if (drug == null)
+                yield return "drug is null";
+ 
+            if (drug is { IsIngestible: false })
+                yield return $"drug {drug.defName} is not ingestible";
+        }
+    }
+}

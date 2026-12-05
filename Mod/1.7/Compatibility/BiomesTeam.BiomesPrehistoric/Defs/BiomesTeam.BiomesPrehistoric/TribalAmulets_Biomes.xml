@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Ephedra</defName>
+        <label>ephedra amulet</label>
+        <description>A small ceremonial pouch filled with dried ephedra leaves. Worn around the neck on a cord.\n\nThe wearer can chew a quid of ephedra leaves whenever needed, triggering ephedra high.\n\nRefilled with ephedra leaves.</description>
+        <descriptionHyperlinks>
+            <ThingDef>BMT_EphedraLeaves</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(143, 148, 48)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <BMT_EphedraLeaves>4</BMT_EphedraLeaves>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>BMT_EphedraLeaves</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>BMT_EphedraLeaves</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew ephedra leaves</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

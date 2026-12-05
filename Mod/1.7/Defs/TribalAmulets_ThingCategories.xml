@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingCategoryDef>
+        <defName>TribalAmulets_Amulets</defName>
+        <label>amulets</label>
+        <parent>Apparel</parent>
+    </ThingCategoryDef>
+
+</Defs>

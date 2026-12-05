@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Mortalis</defName>
+        <label>mortalis amulet</label>
+        <description>A small ceremonial pouch filled with mortalis. Worn around the neck on a cord.\n\nThe wearer can chew a quid of mortalis whenever needed, triggering serenity high.\n\nRefilled with mortalis.\n\nMortalis is harvested from Immortals.</description>
+        <descriptionHyperlinks>
+            <ThingDef>IH_Nemnir</ThingDef>
+            <ThingDef>IH_Mortalis</ThingDef>
+            <XenotypeDef>OL_SerenBase</XenotypeDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(197, 197, 197)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>2</MedicineHerbal>
+            <IH_Mortalis>2</IH_Mortalis>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>IH_Nemnir</drug>
+                <maxCharges>2</maxCharges>
+                <ammoDef>IH_Mortalis</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew mortalis</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

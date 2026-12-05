@@ -1,0 +1,8 @@
+/Assemblies/*
+/Source/TribalAmulets/packages/*
+/Source/TribalAmulets/bin/*
+/Source/TribalAmulets/obj/*
+/Source/TribalAmulets/.idea/*
+/Source/TribalAmulets/TribalAmulets/bin/*
+/Source/TribalAmulets/TribalAmulets/obj/*
+/Source/TribalAmulets/TribalAmulets.sln.DotSettings.user

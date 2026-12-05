@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThoughtDef>
+        <defName>TribalAmulets_WearingAmulet</defName>
+        <workerClass>TribalAmulets.ThoughtWorker_WearingTribalAmuletIdeo</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>wearing mojo amulet (high life)</label>
+                <description>I can partake at a moment's notice! My beliefs align with always having drugs at hand.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+            <li>
+                <label>wearing mojo amulet (drug use forbidden)</label>
+                <description>My beliefs are against such a proliferation of drugs. Why is a drug hanging around my neck?</description>
+                <baseMoodEffect>-5</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>TribalAmulets_WearingAmuletTeetotaler</defName>
+        <workerClass>TribalAmulets.ThoughtWorker_WearingTribalAmulet</workerClass>
+        <requiredTraits>
+            <li>DrugDesire</li>
+        </requiredTraits>
+        <requiredTraitsDegree>-1</requiredTraitsDegree>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>wearing mojo amulet (teetotaler)</label>
+                <description>I am repulsed by this. Why is a drug hanging around my neck?</description>
+                <baseMoodEffect>-2</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>TribalAmulets_WearingAmuletChemicalInterest</defName>
+        <workerClass>TribalAmulets.ThoughtWorker_WearingTribalAmulet</workerClass>
+        <requiredTraits>
+            <li>DrugDesire</li>
+        </requiredTraits>
+        <requiredTraitsDegree>1</requiredTraitsDegree>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>wearing mojo amulet (chemical interest)</label>
+                <description>I am into this stuff. I just might have a bite.</description>
+                <baseMoodEffect>2</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>TribalAmulets_WearingAmuletChemicalFascination</defName>
+        <workerClass>TribalAmulets.ThoughtWorker_WearingTribalAmulet</workerClass>
+        <requiredTraits>
+            <li>DrugDesire</li>
+        </requiredTraits>
+        <requiredTraitsDegree>2</requiredTraitsDegree>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>wearing mojo amulet (chemical fascination)</label>
+                <description>I love this stuff. One ... more ... refill.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>

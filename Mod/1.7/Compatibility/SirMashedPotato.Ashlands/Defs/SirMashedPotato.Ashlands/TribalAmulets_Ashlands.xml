@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_XylariaSpores</defName>
+        <label>xylaria amulet</label>
+        <description>A small ceremonial pouch filled with dried xylaria spores. Worn around the neck on a cord.\n\nThe wearer can chew a quid of xylaria spores whenever needed, triggering xylaria dream state.\n\nRefilled with xylaria spores.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Mashed_Ashlands_XylariaDreamPowder</ThingDef>
+            <ThingDef>Mashed_Ashlands_RawXylariaSpores</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(173, 153, 186)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>Mashed_Ashlands_AshSurvival_Advanced</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Mashed_Ashlands_RawXylariaSpores>12</Mashed_Ashlands_RawXylariaSpores>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Mashed_Ashlands_XylariaDreamPowder</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Mashed_Ashlands_RawXylariaSpores</ammoDef>
+                <ammoCountPerCharge>3</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew xylaria spores</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_TramaRoot</defName>
+        <label>trama root amulet</label>
+        <description>A small ceremonial pouch filled with dried trama roots. Worn around the neck on a cord.\n\nThe wearer can chew a quid of trama root whenever needed, gaining the effects of drinking trama root tea.\n\nRefilled with trama root.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Mashed_Ashlands_TeaTramaRoot</ThingDef>
+            <ThingDef>Mashed_Ashlands_RawTramaRoot</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(143, 120, 96)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>Mashed_Ashlands_AshSurvival_Beginner</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Mashed_Ashlands_RawTramaRoot>12</Mashed_Ashlands_RawTramaRoot>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Mashed_Ashlands_TeaTramaRoot</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Mashed_Ashlands_RawTramaRoot</ammoDef>
+                <ammoCountPerCharge>3</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew trama root</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_ParasolMoss</defName>
+        <label>parasol amulet</label>
+        <description>A small ceremonial pouch filled with parasol moss. Worn around the neck on a cord.\n\nThe wearer can chew a quid of parasol moss whenever needed, gaining the effects of drinking parasol moss tea.\n\nRefilled with parasol moss.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Mashed_Ashlands_TeaParasolMoss</ThingDef>
+            <ThingDef>Mashed_Ashlands_RawEmperorParasolMoss</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(126, 119, 89)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>Mashed_Ashlands_AshSurvival_Advanced</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Mashed_Ashlands_RawEmperorParasolMoss>12</Mashed_Ashlands_RawEmperorParasolMoss>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Mashed_Ashlands_TeaParasolMoss</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Mashed_Ashlands_RawEmperorParasolMoss</ammoDef>
+                <ammoCountPerCharge>3</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew parasol moss</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Marshmerrow</defName>
+        <label>marshmerrow amulet</label>
+        <description>A small ceremonial pouch filled with marshmerrow pulp. Worn around the neck on a cord.\n\nThe wearer can chew a quid of marshmerrow pulp whenever needed, gaining the effects of drinking marshmerrow tea.\n\nRefilled with marshmerrow pulp.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Mashed_Ashlands_TeaMarshmerrow</ThingDef>
+            <ThingDef>Mashed_Ashlands_RawMarshmerrow</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(199, 206, 141)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>Mashed_Ashlands_AshSurvival_Intermediate</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Mashed_Ashlands_RawMarshmerrow>12</Mashed_Ashlands_RawMarshmerrow>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Mashed_Ashlands_TeaMarshmerrow</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Mashed_Ashlands_RawMarshmerrow</ammoDef>
+                <ammoCountPerCharge>3</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew marshmerrow pulp</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Chillshroom</defName>
+        <label>chillshroom amulet</label>
+        <description>A small ceremonial pouch filled with dried chillshrooms. Worn around the neck on a cord.\n\nThe wearer can chew a quid of chillshroom whenever needed, gaining the effects of drinking chillshroom tea.\n\nRefilled with chillshrooms.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Mashed_Ashlands_TeaChillshroom</ThingDef>
+            <ThingDef>Mashed_Ashlands_RawChillshroom</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(201, 196, 196)</colorTwo>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>Mashed_Ashlands_AshSurvival_Intermediate</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Mashed_Ashlands_RawChillshroom>12</Mashed_Ashlands_RawChillshroom>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Mashed_Ashlands_TeaChillshroom</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Mashed_Ashlands_RawChillshroom</ammoDef>
+                <ammoCountPerCharge>3</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew chillshrooms</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

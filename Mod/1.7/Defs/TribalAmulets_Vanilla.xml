@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Smokeleaf</defName>
+        <label>smokeleaf amulet</label>
+        <description>A small ceremonial pouch filled with dried smokeleaf. Worn around the neck on a cord.\n\nThe wearer can chew a quid of smokeleaf whenever needed, gaining the effects of smoking a smokeleaf joint.\n\nRefilled with raw smokeleaf leaves.</description>
+        <descriptionHyperlinks>
+            <ThingDef>SmokeleafJoint</ThingDef>
+            <ThingDef>SmokeleafLeaves</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(91, 100, 81)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <SmokeleafLeaves>16</SmokeleafLeaves>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>SmokeleafJoint</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>SmokeleafLeaves</ammoDef>
+                <ammoCountPerCharge>4</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew smokeleaf</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Psychoid</defName>
+        <label>psychoid amulet</label>
+        <description>A small ceremonial pouch filled with dried psychoid. Worn around the neck on a cord.\n\nThe wearer can chew a quid of psychoid whenever needed, gaining the effects of drinking a psychite tea.\n\nRefilled with raw psychoid leaves.</description>
+        <descriptionHyperlinks>
+            <ThingDef>PsychiteTea</ThingDef>
+            <ThingDef>PsychoidLeaves</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(61, 124, 57)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>PsychoidBrewing</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <PsychoidLeaves>16</PsychoidLeaves>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>PsychiteTea</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>PsychoidLeaves</ammoDef>
+                <ammoCountPerCharge>4</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew psychoid</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

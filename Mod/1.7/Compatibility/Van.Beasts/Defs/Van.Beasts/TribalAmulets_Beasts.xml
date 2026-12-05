@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase" MayRequire="Ludeon.RimWorld.Odyssey">
+        <defName>TribalAmulets_Amulet_WitchortSkin</defName>
+        <label>witchort amulet</label>
+        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, triggering all-seer trance.\n\nRefilled with witchort skin.</description>
+        <descriptionHyperlinks>
+            <ThingDef>DA_AllSeer</ThingDef>
+            <ThingDef>DA_WitchortSkin</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(168, 190, 248)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>PsychoidBrewing</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <DA_WitchortSkin>80</DA_WitchortSkin>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>DA_AllSeer</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>DA_WitchortSkin</ammoDef>
+                <ammoCountPerCharge>20</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew witchort skin</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase" MayRequire="Ludeon.RimWorld.Odyssey">
+        <defName>TribalAmulets_Amulet_LarpahAntlers</defName>
+        <label>larpah amulet</label>
+        <description>A small ceremonial pouch filled with powdered larpah antlers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of larpah antler powder whenever needed, entering scarlet frenzy.\n\nRefilled with larpah antlers.</description>
+        <descriptionHyperlinks>
+            <ThingDef>DA_ScarletScent</ThingDef>
+            <ThingDef>DA_LarpahAntlers</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(168, 190, 248)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>2</MedicineHerbal>
+            <DA_LarpahAntlers>2</DA_LarpahAntlers>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>DA_ScarletScent</drug>
+                <maxCharges>2</maxCharges>
+                <ammoDef>DA_LarpahAntlers</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew antler powder</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

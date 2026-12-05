@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Ylxir</defName>
+        <label>gilded bloom amulet</label>
+        <description>A small ceremonial pouch filled with dried gilded bloom. Worn around the neck on a cord.\n\nThe wearer can chew a quid of gilded bloom whenever needed, triggering ylxir high.\n\nRefilled with gilded bloom.</description>
+        <descriptionHyperlinks>
+            <ThingDef>Elden_Rim_Ylxir</ThingDef>
+            <ThingDef>GildedBloomRaw</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(235, 211, 106)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <GildedBloomRaw>60</GildedBloomRaw>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Elden_Rim_Ylxir</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>GildedBloomRaw</ammoDef>
+                <ammoCountPerCharge>15</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew gilded bloom</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

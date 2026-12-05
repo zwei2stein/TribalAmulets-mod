@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_GastroToad</defName>
+        <label>bufo bile amulet</label>
+        <description>A small ceremonial pouch filled with bufo bile extract. Worn around the neck on a cord.\n\nThe wearer can chew a quid of bufo bile whenever needed, triggering bile high.\n\nRefilled with bufo bile.</description>
+        <descriptionHyperlinks>
+            <ThingDef>BMT_BufoBile</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(86, 96, 75)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>2</MedicineHerbal>
+            <BMT_BufoBile>2</BMT_BufoBile>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>BMT_BufoBile</drug>
+                <maxCharges>2</maxCharges>
+                <ammoDef>BMT_BufoBile</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew bufo bile</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>
