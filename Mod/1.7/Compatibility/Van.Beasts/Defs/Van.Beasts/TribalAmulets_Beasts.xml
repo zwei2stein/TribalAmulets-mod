@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase" MayRequire="Ludeon.RimWorld.Odyssey">
         <defName>TribalAmulets_Amulet_WitchortSkin</defName>
         <label>witchort amulet</label>
-        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, triggering all-seer trance.\n\nRefilled with witchort skin.</description>
+        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, triggering an all-seer trance.\n\nRefilled with witchort skin.</description>
         <descriptionHyperlinks>
             <ThingDef>DA_AllSeer</ThingDef>
             <ThingDef>DA_WitchortSkin</ThingDef>
@@ -52,7 +52,7 @@
         </graphicData>
         <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
         <costList>
-            <MedicineHerbal>2</MedicineHerbal>
+            <MedicineHerbal>20</MedicineHerbal>
             <DA_LarpahAntlers>1</DA_LarpahAntlers>
             <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
         </costList>

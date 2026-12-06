@@ -7,7 +7,7 @@
     </supportedVersions>
     <packageId>zwei2stein.TribalAmulets</packageId>
     <url>https://github.com/zwei2stein/TribalAmulets-mod</url>
-    <description>Amulet - pouch filled with mojo. Wearers can take a dose of the stored drug at a moment's notice and refill the pouch later.</description>
+    <description>An amulet is a pouch filled with mojo. Wearers can take a dose of the stored drug at a moment's notice and refill the pouch later.</description>
     <modVersion>1.0.0</modVersion>
     <loadAfter>
         <li>zwei2stein.TribalTrophies</li>

@@ -35,7 +35,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Psychoid</defName>
         <label>psychoid amulet</label>
-        <description>A small ceremonial pouch filled with dried psychoid. Worn around the neck on a cord.\n\nThe wearer can chew a quid of psychoid whenever needed, gaining the effects of drinking a psychite tea.\n\nRefilled with raw psychoid leaves.</description>
+        <description>A small ceremonial pouch filled with dried psychoid. Worn around the neck on a cord.\n\nThe wearer can chew a quid of psychoid whenever needed, gaining the effects of drinking psychite tea.\n\nRefilled with raw psychoid leaves.</description>
         <descriptionHyperlinks>
             <ThingDef>PsychiteTea</ThingDef>
             <ThingDef>PsychoidLeaves</ThingDef>

@@ -24,7 +24,7 @@
         </equippedStatOffsets>
         <statBases>
             <MaxHitPoints>60</MaxHitPoints>
-            <WorkToMake>2000</WorkToMake>
+            <WorkToMake>600</WorkToMake>
             <Mass>0.2</Mass>
             <StuffEffectMultiplierArmor>0</StuffEffectMultiplierArmor>
             <StuffEffectMultiplierInsulation_Cold>0</StuffEffectMultiplierInsulation_Cold>

@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Ephedra</defName>
         <label>ephedra amulet</label>
-        <description>A small ceremonial pouch filled with dried ephedra leaves. Worn around the neck on a cord.\n\nThe wearer can chew a quid of ephedra leaves whenever needed, triggering ephedra high.\n\nRefilled with ephedra leaves.</description>
+        <description>A small ceremonial pouch filled with dried ephedra leaves. Worn around the neck on a cord.\n\nThe wearer can chew a quid of ephedra leaves whenever needed, triggering an ephedra high.\n\nRefilled with ephedra leaves.</description>
         <descriptionHyperlinks>
             <ThingDef>BMT_EphedraLeaves</ThingDef>
         </descriptionHyperlinks>

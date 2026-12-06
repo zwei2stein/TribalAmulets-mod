@@ -47,6 +47,9 @@ namespace TribalAmulets
  
             if (drug is { IsIngestible: false })
                 yield return $"drug {drug.defName} is not ingestible";
+
+            if (parentDef.Verbs == null || !parentDef.Verbs.Any(v => v is VerbProperties_TribalAmulet))
+                yield return "no TribalAmulets.VerbProperties_TribalAmulet in verbs, amulet has no use gizmo";
         }
     }
 }

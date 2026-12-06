@@ -35,7 +35,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Emberheart</defName>
         <label>scarodon heart amulet</label>
-        <description>A small ceremonial pouch filled with dried scarodon heart slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of heart whenever needed, entering heart rage.\n\nRefilled with scarodon heart slices.</description>
+        <description>A small ceremonial pouch filled with dried scarodon heart slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of scarodon heart whenever needed, entering a heart rage.\n\nRefilled with scarodon heart slices.</description>
         <descriptionHyperlinks>
             <ThingDef>MA_EmberheartSlices</ThingDef>
             <ThingDef>MA_Emberheart</ThingDef>
@@ -68,7 +68,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_HellboarLiver</defName>
         <label>hellboar liver amulet</label>
-        <description>A small ceremonial pouch filled with dried hellboar liver slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of liver whenever needed, triggering liver purge.\n\nRefilled with hellboar liver slices.</description>
+        <description>A small ceremonial pouch filled with dried hellboar liver slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of hellboar liver whenever needed, triggering a liver purge.\n\nRefilled with hellboar liver slices.</description>
         <descriptionHyperlinks>
             <ThingDef>MA_HellboarLiverSlice</ThingDef>
             <ThingDef>MA_HellboarLiver</ThingDef>

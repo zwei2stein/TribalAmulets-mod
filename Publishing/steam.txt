@@ -2,19 +2,22 @@
 
 Tribal Amulets that pawns can wear and tap for extra "luck".
 
-This mod adds several amulets that are available at neolithic tech level.
+This mod adds several amulets that are available at Neolithic tech level.
 
-Amulet is pouch filled with mojo that can be used to give pawn short high.
+An amulet is a pouch filled with mojo that can be used to give a pawn a short high or other effect.
 
-[h2]Features[/h2] 
+The effect changes depending on what is main ingredient.
+
+[h2]Features[/h2]
 
 [h3]Tribal Amulets[/h3]
 
 [list]
     [*]Wearable amulet with mojo pouch.
-    [*]Each amulet contains mojo, a herbal or animal essence that can be consumed.
-    [*]Produces drug effect linked to mojo that an amulet has.
-    [*]Can be reloaded with more mojo.
+    [*]Each amulet contains mojo, an herbal or animal essence that can be consumed.
+    [*]Produces the drug effect of the mojo inside the amulet.
+    [*]Can be refilled with more mojo.
+    [*]Pawn can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. That includes resting pawns.
 [/list]
 
 [h3]Mojo[/h3]

@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_JadeGlint</defName>
         <label>jade glint amulet</label>
-        <description>A small ceremonial pouch filled with dried jade glint fungus. Worn around the neck on a cord.\n\nThe wearer can chew a quid of jade glint whenever needed, triggering glint high.\n\nRefilled with jade glint.</description>
+        <description>A small ceremonial pouch filled with dried jade glint fungus. Worn around the neck on a cord.\n\nThe wearer can chew a quid of jade glint whenever needed, triggering glint high.\n\nRefilled with jade glints.</description>
         <descriptionHyperlinks>
             <ThingDef>BMT_JadeGlints</ThingDef>
         </descriptionHyperlinks>

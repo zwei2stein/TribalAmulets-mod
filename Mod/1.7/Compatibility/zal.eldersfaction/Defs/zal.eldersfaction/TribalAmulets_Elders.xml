@@ -38,7 +38,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_AnimaTea</defName>
         <label>anima infusion amulet</label>
-        <description>A small ceremonial pouch filled with anima fibers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of anima fibers whenever needed, gaining the effects of drinking an anima tea.\n\nRefilled with anima fibers.</description>
+        <description>A small ceremonial pouch filled with anima fibers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of anima fibers whenever needed, gaining the effects of drinking anima tea.\n\nRefilled with anima fibers.</description>
         <descriptionHyperlinks>
             <ThingDef>AnimaTea</ThingDef>
             <ThingDef>AnimaFiber</ThingDef>

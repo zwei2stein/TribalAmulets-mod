@@ -11,6 +11,15 @@ namespace TribalAmulets
         {
             compClass = typeof(CompTribalAmuletAI);
         }
+
+        public override IEnumerable<string> ConfigErrors(ThingDef parentDef)
+        {
+            foreach (var error in base.ConfigErrors(parentDef))
+                yield return error;
+
+            if (parentDef.tickerType != TickerType.Normal)
+                yield return "needs <tickerType>Normal</tickerType>, otherwise NPCs never use the amulet";
+        }
     }
     
     public class CompTribalAmuletAI : CompAIUsablePack
