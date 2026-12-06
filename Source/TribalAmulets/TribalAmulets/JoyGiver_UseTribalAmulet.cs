@@ -36,7 +36,7 @@ namespace TribalAmulets
                 return null;
 
             var amulet = FindAmuletForJoy(pawn);
-            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, def.jobDef);
+            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, TribalAmuletsDefOf.TribalAmulets_UseAmulet_Recreation);
         }
 
         private static CompTribalAmulet FindAmuletForJoy(Pawn pawn)

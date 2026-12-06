@@ -62,7 +62,6 @@
     <JoyGiverDef>
         <defName>TribalAmulets_UseAmulet</defName>
         <giverClass>TribalAmulets.JoyGiver_UseTribalAmulet</giverClass>
-        <jobDef>TribalAmulets_UseAmulet_Recreation</jobDef>
         <baseChance>4</baseChance>
         <joyKind>Chemical</joyKind>
         <requiredCapacities>

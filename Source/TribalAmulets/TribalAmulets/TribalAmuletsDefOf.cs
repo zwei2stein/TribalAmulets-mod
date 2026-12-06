@@ -16,7 +16,7 @@ namespace TribalAmulets
         public static JobDef TribalAmulets_UseAmulet_Addiction;
         public static JobDef TribalAmulets_UseAmulet_Dependency;
         public static JobDef TribalAmulets_UseAmulet_Schedule;
-        // Recreation is from JoyGiverDef.jobDef.
+        public static JobDef TribalAmulets_UseAmulet_Recreation;
         
         static TribalAmuletsDefOf()
         {
