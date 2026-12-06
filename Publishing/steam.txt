@@ -18,8 +18,8 @@ The effect changes depending on the main ingredient.
     [*]Produces the drug effect of the mojo inside the amulet.
     [*]Can be refilled with more mojo.
     [*]Pawns can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed.
-    [*]Craftable and available mostly from tribal merchants. Rarely as a quest reward. Commonly looted from raiders (Which will use combat boosting ones to try to get an edge)
-    [*]Pawns that are into drugs get mood boost by wearing them, pawns that are against drugs are will dislike wearing them.
+    [*]Craftable, and sold mostly by tribal merchants. Rarely a quest reward. Often looted from tribal raiders, who use the combat-boosting ones to get an edge.
+    [*]Pawns who are into drugs get a mood boost from wearing them. Pawns who are against drugs dislike wearing them.
 [/list]
 
 [h3]Mojo[/h3]
@@ -42,10 +42,10 @@ The effect changes depending on the main ingredient.
     [*]Ephedra - Biomes! Prehistoric
     [*]Jade Glint, Ambrosyx, Stimquill - Biomes! Caverns
     [*]Gilded Bloom - Gulden Biome (Continued)
-    [*]Xylaria, Trama Root, Parasol Moss, Marshmerrow, Chillshroom, Bug Musk - Mashed's Ashlands
-    [*]Seren Sensor - Seren, from Stardust [Biotech Fork]
+    [*]Xylaria, Trama Root, Parasol Moss, Marshmerrow, Chillshroom, Shalk Musk - Mashed's Ashlands
+    [*]Seren - Seren, from Stardust [Biotech Fork]
     [*]Mortalis - Immortals
-    [*]Healmoss, Scarodon Heart, Hellboar Liver, Skyfeather, Sivatherium - Mythic Ages: Megafauna Bestiary
+    [*]Healmoss, Scarodon, Hellboar, Harpeagle Feather, Sivatherium - Mythic Ages: Megafauna Bestiary
     [*]Anima - Elders Faction (Continued)
 [/list]
 

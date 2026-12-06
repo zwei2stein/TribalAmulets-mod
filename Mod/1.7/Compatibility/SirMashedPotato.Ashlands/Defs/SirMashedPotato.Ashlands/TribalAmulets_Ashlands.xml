@@ -184,7 +184,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_BugMusk</defName>
         <label>shalk musk amulet</label>
-        <description>A small ceremonial pouch filled with crushed shalk chitin, soaked in its musk. Worn around the neck on a cord.\n\nThe wearer can dab a bit of bug musk whenever needed, gaining a subtle and irresistible scent.\n\nRefilled with shalk chitin.\n\nShalk chitin is harvested from shalks.</description>
+        <description>A small ceremonial pouch filled with crushed shalk chitin, soaked in its musk. Worn around the neck on a cord.\n\nThe wearer can dab a bit of bug musk whenever needed, gaining a subtle and irresistible scent.\n\nRefilled with shalk chitin.\n\nShalk chitin is harvested from shalk.</description>
         <descriptionHyperlinks>
             <ThingDef>Mashed_Ashlands_BugMusk</ThingDef>
             <ThingDef>Mashed_Ashlands_ShalkChitin</ThingDef>
