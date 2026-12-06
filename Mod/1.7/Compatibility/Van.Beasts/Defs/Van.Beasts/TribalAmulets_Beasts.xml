@@ -39,7 +39,7 @@
         </verbs>
     </ThingDef>
 
-    <ThingDef ParentName="TribalAmulets_AmuletBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_LarpahAntlers</defName>
         <label>larpah amulet</label>
         <description>A small ceremonial pouch filled with powdered larpah antlers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of larpah antler powder whenever needed, entering scarlet frenzy.\n\nRefilled with larpah antlers.</description>
@@ -48,20 +48,20 @@
             <ThingDef>DA_LarpahAntlers</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
-            <colorTwo>(168, 190, 248)</colorTwo>
+            <colorTwo>(102, 69, 61)</colorTwo>
         </graphicData>
         <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
         <costList>
             <MedicineHerbal>2</MedicineHerbal>
-            <DA_LarpahAntlers>2</DA_LarpahAntlers>
+            <DA_LarpahAntlers>1</DA_LarpahAntlers>
             <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
         </costList>
         <comps>
             <li Class="TribalAmulets.CompProperties_TribalAmulet">
                 <drug>DA_ScarletScent</drug>
-                <maxCharges>2</maxCharges>
+                <maxCharges>20</maxCharges>
                 <ammoDef>DA_LarpahAntlers</ammoDef>
-                <ammoCountPerCharge>1</ammoCountPerCharge>
+                <ammoCountToRefill>1</ammoCountToRefill>
             </li>
             <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
         </comps>

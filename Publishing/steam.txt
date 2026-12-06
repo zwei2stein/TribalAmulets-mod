@@ -22,7 +22,7 @@ Amulet is pouch filled with mojo that can be used to give pawn short high.
 [list]
     [*]Smokeleaf
     [*]Psychoid
-    [*]Psilocap
+    [*]Psilocap (with Odyssey)
 [/list]
 
 [hr][/hr]
