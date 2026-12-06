@@ -5,9 +5,10 @@ namespace TribalAmulets
 {
     public class ThoughtWorker_WearingTribalAmulet : ThoughtWorker
     {
+        // Trait thoughts: like vanilla teetotaler/chemical interest.
         protected override ThoughtState CurrentStateInternal(Pawn p)
         {
-            return WornAmulet(p) != null ? ThoughtState.ActiveAtStage(0) : ThoughtState.Inactive;
+            return WornAmulet(p)?.drug is { IsNonMedicalDrug: true } ? ThoughtState.ActiveAtStage(0) : ThoughtState.Inactive;
         }
 
         protected static CompProperties_TribalAmulet WornAmulet(Pawn p)
@@ -41,9 +42,11 @@ namespace TribalAmulets
             if (amulet?.drug == null)
                 return ThoughtState.Inactive;
  
-            if (TribalAmuletsDefOf.HighLife != null && p.Ideo.HasMeme(TribalAmuletsDefOf.HighLife))
+            // High Life is about non-medical drugs.
+            if (amulet.drug.IsNonMedicalDrug && TribalAmuletsDefOf.HighLife != null && p.Ideo.HasMeme(TribalAmuletsDefOf.HighLife))
                 return ThoughtState.ActiveAtStage(ApprovedStage);
- 
+
+            //  precept "prohibited" rejects medical drugs too, "medical only" does not.
             if (IdeoRejectsDrug(p, amulet.drug))
                 return ThoughtState.ActiveAtStage(DisapprovedStage);
  
