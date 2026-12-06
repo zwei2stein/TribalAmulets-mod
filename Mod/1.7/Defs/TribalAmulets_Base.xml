@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-    <ThingDef Name="TribalAmulets_AmuletBase" ParentName="ApparelMakeableBase" Abstract="True">
+    <ThingDef Name="TribalAmulets_AmuletBase" ParentName="ApparelNoQualityBase" Abstract="True">
         <techLevel>Neolithic</techLevel>
         <thingCategories Inherit="False">
             <li>TribalAmulets_Amulets</li>
@@ -29,18 +29,29 @@
             <StuffEffectMultiplierArmor>0</StuffEffectMultiplierArmor>
             <StuffEffectMultiplierInsulation_Cold>0</StuffEffectMultiplierInsulation_Cold>
             <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+            <Bulk MayRequire="CETeam.CombatExtended">0.1</Bulk>
+            <WornBulk MayRequire="CETeam.CombatExtended">0</WornBulk>
         </statBases>
         <recipeMaker>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Tailor</effectWorking>
+            <soundWorking>Recipe_Tailor</soundWorking>
+            <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
             <recipeUsers Inherit="False">
                 <li>CraftingSpot</li>
                 <li>HandTailoringBench</li>
                 <li>ElectricTailoringBench</li>
             </recipeUsers>
         </recipeMaker>
+        <thingSetMakerTags>
+            <li>RewardStandardLowFreq</li>
+        </thingSetMakerTags>
         <tradeTags>
             <li>TribalAmulets_Amulet</li>
+            <li>UtilitySpecial</li>
         </tradeTags>
-        <generateCommonality>0.25</generateCommonality>
+        <generateCommonality>0.33</generateCommonality>
         <apparel>
             <careIfWornByCorpse>false</careIfWornByCorpse>
             <careIfDamaged>false</careIfDamaged>

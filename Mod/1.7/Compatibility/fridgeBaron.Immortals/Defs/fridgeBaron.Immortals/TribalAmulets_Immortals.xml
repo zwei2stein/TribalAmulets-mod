@@ -8,7 +8,6 @@
         <descriptionHyperlinks>
             <ThingDef>IH_Nemnir</ThingDef>
             <ThingDef>IH_Mortalis</ThingDef>
-            <XenotypeDef>OL_SerenBase</XenotypeDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(197, 197, 197)</colorTwo>

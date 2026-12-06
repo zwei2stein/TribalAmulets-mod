@@ -44,6 +44,11 @@ Amulet is pouch filled with mojo that can be used to give pawn short high.
     [*]Anima - Elders Faction (Continued)
 [/list]
 
+[h3]CE[/h3]
+
+[list]
+    [*]Yes
+[/list]
 
 [hr][/hr]
 

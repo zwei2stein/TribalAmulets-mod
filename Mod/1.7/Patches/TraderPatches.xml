@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/TraderKindDef[stockGenerators/li[
+            (@Class="StockGenerator_Category" or @Class="RimWorld.StockGenerator_Category")
+            and normalize-space(categoryDef)="Drugs"
+            and (normalize-space(maxTechLevelGenerate)="Neolithic" or normalize-space(maxTechLevelGenerate)="Medieval")
+            ]]/stockGenerators</xpath>
+        <value>
+            <li Class="StockGenerator_Tag">
+                <tradeTag>TribalAmulets_Amulet</tradeTag>
+                <thingDefCountRange>1~1</thingDefCountRange>
+                <countRange>0~1</countRange>
+            </li>
+        </value>
+    </Operation>
     
     <Operation Class="PatchOperationAdd">
         <xpath>/Defs/TraderKindDef[defName="Caravan_Neolithic_ShamanMerchant"]/stockGenerators</xpath>

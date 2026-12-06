@@ -11,7 +11,9 @@
     <modVersion>1.0.0</modVersion>
     <loadAfter>
         <li>zwei2stein.TribalTrophies</li>
+        
         <li>V.Rooboid.Faun</li>
+        
         <li>Van.Beasts</li>
         <li>BiomesTeam.BiomesPollutedLands</li>
         <li>BiomesTeam.BiomesCaverns</li>
@@ -22,5 +24,7 @@
         <li>fridgeBaron.Immortals</li>
         <li>veterano.mythicages.megafaunabestiary</li>
         <li>zal.eldersfaction</li>
+        
+        <li>CETeam.CombatExtended</li>
     </loadAfter>
 </ModMetaData>
