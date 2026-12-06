@@ -13,11 +13,16 @@ namespace TribalAmulets
             if (!TribalAmuletsSettings.autoUseOn)
                 return null;
 
+            return TryGiveAmuletJob(pawn, null);
+        }
+
+        protected static Job TryGiveAmuletJob(Pawn pawn, Building_Bed bed)
+        {
             CompTribalAmulet.GetUsableWornAmulets(pawn, tmpAmulets);
             var amulet = FindAmuletToUse(pawn, out var jobDef);
             tmpAmulets.Clear();
 
-            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, jobDef);
+            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, jobDef, bed);
         }
 
         private static CompTribalAmulet FindAmuletToUse(Pawn pawn, out JobDef jobDef)

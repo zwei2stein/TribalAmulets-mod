@@ -64,6 +64,7 @@
         <giverClass>TribalAmulets.JoyGiver_UseTribalAmulet</giverClass>
         <baseChance>4</baseChance>
         <joyKind>Chemical</joyKind>
+        <canDoWhileInBed>true</canDoWhileInBed>
         <requiredCapacities>
             <li>Manipulation</li>
         </requiredCapacities>

@@ -39,6 +39,19 @@ namespace TribalAmulets
             return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, TribalAmuletsDefOf.TribalAmulets_UseAmulet_Recreation);
         }
 
+        public override Job TryGiveJobWhileInBed(Pawn pawn)
+        {
+            if (!TribalAmuletsSettings.autoUseOn)
+                return null;
+
+            var bed = pawn.CurrentBed();
+            if (bed == null)
+                return null;
+
+            var amulet = FindAmuletForJoy(pawn);
+            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, TribalAmuletsDefOf.TribalAmulets_UseAmulet_Recreation, bed);
+        }
+
         private static CompTribalAmulet FindAmuletForJoy(Pawn pawn)
         {
             CompTribalAmulet.GetUsableWornAmulets(pawn, tmpAmulets);

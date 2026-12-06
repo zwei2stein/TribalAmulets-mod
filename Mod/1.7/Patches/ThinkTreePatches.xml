@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+    <!-- Lets pawns that must keep lying in bed (patients, downed) use amulets -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThinkTreeDef[defName="Humanlike"]/thinkRoot/subNodes/li[@Class="ThinkNode_ConditionalMustKeepLyingDown"]/subNodes/li[@Class="ThinkNode_QueuedJob"]</xpath>
+        <match Class="PatchOperationInsert">
+            <xpath>/Defs/ThinkTreeDef[defName="Humanlike"]/thinkRoot/subNodes/li[@Class="ThinkNode_ConditionalMustKeepLyingDown"]/subNodes/li[@Class="ThinkNode_QueuedJob"]</xpath>
+            <order>Append</order>
+            <value>
+                <li Class="ThinkNode_ConditionalColonist">
+                    <subNodes>
+                        <li Class="ThinkNode_Tagger">
+                            <tagToGive>SatisfyingNeeds</tagToGive>
+                            <subNodes>
+                                <li Class="TribalAmulets.JobGiver_UseTribalAmuletInBed" />
+                            </subNodes>
+                        </li>
+                    </subNodes>
+                </li>
+            </value>
+        </match>
+    </Operation>
+
+</Patch>
