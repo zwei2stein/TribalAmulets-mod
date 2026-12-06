@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase" MayRequire="Ludeon.RimWorld.Odyssey">
         <defName>TribalAmulets_Amulet_WitchortSkin</defName>
         <label>witchort amulet</label>
-        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, entering an all-seer trance.\n\nRefilled with witchort skin.\n\nWitchort skin is harvested from crowned witchorts.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo causes major toxic buildup.&lt;/color&gt;</description>
+        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, entering an all-seer trance.\n\nRefilled with witchort skin.\n\nWitchort skin is harvested from crowned witchorts.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo causes major toxic buildup and psychotic wandering.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>DA_AllSeer</ThingDef>
             <ThingDef>DA_WitchortSkin</ThingDef>
@@ -43,7 +43,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_LarpahAntlers</defName>
         <label>larpah amulet</label>
-        <description>A small ceremonial pouch filled with powdered larpah antlers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of larpah antler powder whenever needed, entering a scarlet frenzy.\n\nRefilled with larpah antlers.\n\nLarpah antlers are harvested from male red-horned larpahs.</description>
+        <description>A small ceremonial pouch filled with powdered larpah antlers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of larpah antler powder whenever needed, entering a scarlet frenzy.\n\nRefilled with larpah antlers.\n\nLarpah antlers are harvested from male red-horned larpahs.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo can cause a berserk frenzy.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>DA_ScarletScent</ThingDef>
             <ThingDef>DA_LarpahAntlers</ThingDef>
