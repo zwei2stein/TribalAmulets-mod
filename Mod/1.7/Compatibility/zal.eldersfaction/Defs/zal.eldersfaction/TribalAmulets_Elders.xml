@@ -44,7 +44,7 @@
             <ThingDef>AnimaFiber</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
-            <colorTwo>(165, 202, 173)</colorTwo>
+            <colorTwo>(114, 135, 112)</colorTwo>
         </graphicData>
         <recipeMaker>
             <researchPrerequisite>AnimaDrugs</researchPrerequisite>

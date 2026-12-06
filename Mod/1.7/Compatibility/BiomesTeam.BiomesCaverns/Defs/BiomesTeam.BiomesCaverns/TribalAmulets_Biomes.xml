@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_JadeGlint</defName>
         <label>jade glint amulet</label>
-        <description>A small ceremonial pouch filled with dried jade glint fungus. Worn around the neck on a cord.\n\nThe wearer can chew a quid of jade glint whenever needed, triggering glint high.\n\nRefilled with jade glints.</description>
+        <description>A small ceremonial pouch filled with dried jade glint fungus. Worn around the neck on a cord.\n\nThe wearer can chew a quid of jade glint whenever needed, triggering a glint high.\n\nRefilled with jade glints.</description>
         <descriptionHyperlinks>
             <ThingDef>BMT_JadeGlints</ThingDef>
         </descriptionHyperlinks>
@@ -36,7 +36,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Ambrosyx</defName>
         <label>ambrosyx shroom amulet</label>
-        <description>A small ceremonial pouch filled with dried ambrosyx shroom. Worn around the neck on a cord.\n\nThe wearer can chew a quid of ambrosyx shroom whenever needed, triggering ambrosia high.\n\nRefilled with ambrosyx shroom.</description>
+        <description>A small ceremonial pouch filled with dried ambrosyx shroom. Worn around the neck on a cord.\n\nThe wearer can chew a quid of ambrosyx shroom whenever needed, triggering an ambrosia high.\n\nRefilled with ambrosyx shroom.</description>
         <descriptionHyperlinks>
             <ThingDef>BMT_AmbrosyxShroom</ThingDef>
         </descriptionHyperlinks>
@@ -66,7 +66,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Stimquill</defName>
         <label>stimquill amulet</label>
-        <description>A small ceremonial pouch filled with dried stimquill. Worn around the neck on a cord.\n\nThe wearer can chew a quid of stimquill whenever needed, triggering stimquill high.\n\nRefilled with stimquill.</description>
+        <description>A small ceremonial pouch filled with dried stimquill. Worn around the neck on a cord.\n\nThe wearer can chew a quid of stimquill whenever needed, triggering a stimquill high.\n\nRefilled with stimquill.</description>
         <descriptionHyperlinks>
             <ThingDef>BMT_StimquillDrug</ThingDef>
         </descriptionHyperlinks>

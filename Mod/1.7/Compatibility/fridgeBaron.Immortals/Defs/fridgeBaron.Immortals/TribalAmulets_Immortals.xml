@@ -4,26 +4,33 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Mortalis</defName>
         <label>mortalis amulet</label>
-        <description>A small ceremonial pouch filled with mortalis. Worn around the neck on a cord.\n\nThe wearer can chew a quid of mortalis whenever needed, triggering a nemnir high.\n\nRefilled with mortalis.\n\nMortalis is harvested from Immortals.</description>
+        <description>A small ceremonial pouch filled with mortalis. Worn around the neck on a cord.\n\nThe wearer can chew a quid of mortalis whenever needed, triggering a nemnir high.\n\nRefilled with mortalis.\n\nMortalis is harvested from Immortals.\n\n&lt;color=#ff3333ff&gt;Warning: deadly Mortalis buildup&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>IH_Nemnir</ThingDef>
             <ThingDef>IH_Mortalis</ThingDef>
+            <HediffDef>IH_Immortal</HediffDef>
+            <HediffDef>IH_MortalisTollerance</HediffDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(197, 197, 197)</colorTwo>
         </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>PsychoidBrewing</researchPrerequisite>
+        </recipeMaker>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
         <costList>
-            <MedicineHerbal>2</MedicineHerbal>
-            <IH_Mortalis>2</IH_Mortalis>
+            <MedicineHerbal>1</MedicineHerbal>
+            <IH_Mortalis>1</IH_Mortalis>
             <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
         </costList>
         <comps>
             <li Class="TribalAmulets.CompProperties_TribalAmulet">
                 <drug>IH_Nemnir</drug>
-                <maxCharges>2</maxCharges>
+                <maxCharges>1</maxCharges>
                 <ammoDef>IH_Mortalis</ammoDef>
                 <ammoCountPerCharge>1</ammoCountPerCharge>
             </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
         </comps>
         <verbs>
             <li Class="TribalAmulets.VerbProperties_TribalAmulet">

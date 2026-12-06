@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Healmoss</defName>
         <label>healmoss amulet</label>
-        <description>A small ceremonial pouch filled with healmoss fiber. Worn around the neck on a cord.\n\nThe wearer can chew a quid of healmoss fiber whenever needed, gaining soothing treatment.\n\nRefilled with healmoss fiber.</description>
+        <description>A small ceremonial pouch filled with healmoss fiber. Worn around the neck on a cord.\n\nThe wearer can apply a quid of healmoss fiber to skin or wounds whenever needed, gaining soothing treatment.\n\nRefilled with healmoss fiber.</description>
         <descriptionHyperlinks>
             <ThingDef>MA_HealmossFiber</ThingDef>
             <ThingDef>MA_Deermoss</ThingDef>
@@ -27,7 +27,7 @@
         </comps>
         <verbs>
             <li Class="TribalAmulets.VerbProperties_TribalAmulet">
-                <label>chew healmoss</label>
+                <label>apply healmoss</label>
             </li>
         </verbs>
     </ThingDef>
@@ -39,6 +39,7 @@
         <descriptionHyperlinks>
             <ThingDef>MA_EmberheartSlices</ThingDef>
             <ThingDef>MA_Emberheart</ThingDef>
+            <ThingDef>MA_Scarodon</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(142, 26, 4)</colorTwo>
@@ -68,10 +69,11 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_HellboarLiver</defName>
         <label>hellboar liver amulet</label>
-        <description>A small ceremonial pouch filled with dried hellboar liver slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of hellboar liver whenever needed, triggering a liver purge.\n\nRefilled with hellboar liver slices.</description>
+        <description>A small ceremonial pouch filled with dried hellboar liver slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of hellboar liver whenever needed, triggering a liver purge.\n\nRefilled with hellboar liver slices.\n\n&lt;color=#ff3333ff&gt;Warning: major consciousness drop&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>MA_HellboarLiverSlice</ThingDef>
             <ThingDef>MA_HellboarLiver</ThingDef>
+            <ThingDef>MA_Hellboar</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(121, 57, 69)</colorTwo>
@@ -99,10 +101,11 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Skyfeather</defName>
         <label>skyfeather amulet</label>
-        <description>A small ceremonial pouch filled with harpeagle feathers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of harpeagle feathers whenever needed, experiencing skyfeather vision.\n\nRefilled with harpeagle feathers.</description>
+        <description>A small ceremonial pouch filled with harpeagle feathers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of harpeagle feathers whenever needed, experiencing skyfeather vision.\n\nRefilled with harpeagle feathers.\n\n&lt;color=#ff3333ff&gt;Warning: long drug crash after effects run out&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>MA_SkyfeatherPipe</ThingDef>
             <ThingDef>MA_HarpeagleFeather</ThingDef>
+            <ThingDef>MA_Harpeagle</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(177, 137, 102)</colorTwo>
@@ -132,25 +135,26 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_SivaDustIvory</defName>
         <label>sivatherium amulet</label>
-        <description>A small ceremonial pouch filled with powdered sivatherium ivory. Worn around the neck on a cord.\n\nThe wearer can chew a quid of powdered ivory whenever needed, experiencing sivadust calm.\n\nRefilled with powdered sivatherium ivory.</description>
+        <description>A small ceremonial pouch filled with powdered sivatherium ivory. Worn around the neck on a cord.\n\nThe wearer can chew a quid of powdered ivory whenever needed, experiencing sivadust calm.\n\nRefilled with sivatherium horn.</description>
         <descriptionHyperlinks>
             <ThingDef>MA_SivaDustIvory</ThingDef>
             <ThingDef>MA_SivatheriumHorn</ThingDef>
+            <ThingDef>MA_Sivatherium</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(143, 127, 101)</colorTwo>
         </graphicData>
         <costList>
             <MedicineHerbal>4</MedicineHerbal>
-            <MA_SivaDustIvory>4</MA_SivaDustIvory>
+            <MA_SivatheriumHorn>1</MA_SivatheriumHorn>
             <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
         </costList>
         <comps>
             <li Class="TribalAmulets.CompProperties_TribalAmulet">
                 <drug>MA_SivaDustIvory</drug>
                 <maxCharges>4</maxCharges>
-                <ammoDef>MA_SivaDustIvory</ammoDef>
-                <ammoCountPerCharge>1</ammoCountPerCharge>
+                <ammoDef>MA_SivatheriumHorn</ammoDef>
+                <ammoCountToRefill>1</ammoCountToRefill>
             </li>
         </comps>
         <verbs>

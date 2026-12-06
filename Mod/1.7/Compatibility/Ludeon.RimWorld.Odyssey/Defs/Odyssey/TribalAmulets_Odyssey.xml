@@ -13,7 +13,7 @@
         </graphicData>
         <costList>
             <MedicineHerbal>4</MedicineHerbal>
-            <Drug_Psilocap>16</Drug_Psilocap>
+            <Drug_Psilocap>4</Drug_Psilocap>
             <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
         </costList>
         <comps>
@@ -21,7 +21,7 @@
                 <drug>Drug_Psilocap</drug>
                 <maxCharges>4</maxCharges>
                 <ammoDef>Drug_Psilocap</ammoDef>
-                <ammoCountPerCharge>4</ammoCountPerCharge>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
             </li>
         </comps>
         <verbs>

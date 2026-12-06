@@ -6,7 +6,7 @@ This mod adds several amulets that are available at Neolithic tech level.
 
 An amulet is a pouch filled with mojo that can be used to give a pawn a short high or other effect.
 
-The effect changes depending on what is main ingredient.
+The effect changes depending on the main ingredient.
 
 [h2]Features[/h2]
 
@@ -35,7 +35,7 @@ The effect changes depending on what is main ingredient.
 [h3]Bonus amulets with mojo from[/h3]
 
 [list]
-    [*]Witchort, Larpah - Dark Ages : Beasts and Monsters
+    [*]Witchort (with Odyssey), Larpah - Dark Ages : Beasts and Monsters
     [*]Bufo Bile - Biomes! Polluted Lands
     [*]Ephedra - Biomes! Prehistoric
     [*]Jade Glint, Ambrosyx, Stimquill - Biomes! Caverns

@@ -4,10 +4,11 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase" MayRequire="Ludeon.RimWorld.Odyssey">
         <defName>TribalAmulets_Amulet_WitchortSkin</defName>
         <label>witchort amulet</label>
-        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, triggering an all-seer trance.\n\nRefilled with witchort skin.</description>
+        <description>A small ceremonial pouch filled with dried witchort skin. Worn around the neck on a cord.\n\nThe wearer can chew a quid of witchort skin whenever needed, triggering an all-seer trance.\n\nRefilled with witchort skin.\n\n&lt;color=#ff3333ff&gt;Warning: major toxic buildup&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>DA_AllSeer</ThingDef>
             <ThingDef>DA_WitchortSkin</ThingDef>
+            <ThingDef>DA_Witchort</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(168, 190, 248)</colorTwo>
@@ -46,6 +47,7 @@
         <descriptionHyperlinks>
             <ThingDef>DA_ScarletScent</ThingDef>
             <ThingDef>DA_LarpahAntlers</ThingDef>
+            <ThingDef>DA_RedhornedLarpah</ThingDef>
         </descriptionHyperlinks>
         <graphicData>
             <colorTwo>(102, 69, 61)</colorTwo>
