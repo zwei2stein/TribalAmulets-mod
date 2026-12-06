@@ -12,9 +12,9 @@ namespace TribalAmulets
 
         private CompTribalAmulet AmuletComp => job.GetTarget(AmuletInd).Thing?.TryGetComp<CompTribalAmulet>();
 
-        public static Job MakeJob(Pawn pawn, CompTribalAmulet amulet)
+        public static Job MakeJob(Pawn pawn, CompTribalAmulet amulet, JobDef jobDef)
         {
-            return JobMaker.MakeJob(TribalAmuletsDefOf.TribalAmulets_UseAmulet, pawn, amulet.parent);
+            return JobMaker.MakeJob(jobDef, pawn, amulet.parent);
         }
 
         public override bool TryMakePreToilReservations(bool errorOnFailed)
@@ -36,13 +36,42 @@ namespace TribalAmulets
             chew.PlaySustainerOrSound(comp.WarmupSound);
             yield return chew;
 
-            yield return Toils_General.Do(() => AmuletComp?.TakeDose(pawn));
+            yield return Toils_General.Do(() =>
+            {
+                var amulet = AmuletComp;
+                if (amulet == null)
+                    return;
+
+                amulet.TakeDose(pawn);
+                SendAutoUseMessage(amulet);
+            });
         }
 
         private bool IsStillUsable()
         {
             var amulet = job.GetTarget(AmuletInd).Thing as Apparel;
             return amulet != null && amulet.Wearer == pawn && AmuletComp is { CanTakeDose: true };
+        }
+
+        private void SendAutoUseMessage(CompTribalAmulet amulet)
+        {
+            if (!TribalAmuletsSettings.autoUseMessageOn)
+                return;
+
+            if (pawn.Faction != Faction.OfPlayer && pawn.HostFaction != Faction.OfPlayer)
+                return;
+
+            var messageKey = job.def.GetModExtension<AmuletJobExtension>()?.messageKey;
+            if (messageKey.NullOrEmpty())
+                return;
+
+            var noun = Find.ActiveLanguageWorker.WithIndefiniteArticle(amulet.AmuletProps.chargeNoun);
+
+            Messages.Message(
+                messageKey.Translate(pawn.Named("PAWN"), noun.Named("NOUN"), amulet.parent.Named("AMULET")),
+                pawn,
+                MessageTypeDefOf.SilentInput,
+                historical: false);
         }
     }
 }

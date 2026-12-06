@@ -1,10 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-    <JobDef>
-        <defName>TribalAmulets_UseAmulet</defName>
+    <!-- Auto use jobs, one per reason. Same driver; messageKey picks the auto use message. -->
+
+    <JobDef Name="TribalAmulets_UseAmuletBase" Abstract="True">
         <driverClass>TribalAmulets.JobDriver_UseTribalAmulet</driverClass>
         <reportString>chewing a quid from TargetB.</reportString>
+    </JobDef>
+
+    <JobDef ParentName="TribalAmulets_UseAmuletBase">
+        <defName>TribalAmulets_UseAmulet_Addiction</defName>
+        <modExtensions>
+            <li Class="TribalAmulets.AmuletJobExtension">
+                <messageKey>TribalAmulets_AutoUseMessage_Addiction</messageKey>
+            </li>
+        </modExtensions>
+    </JobDef>
+
+    <JobDef ParentName="TribalAmulets_UseAmuletBase">
+        <defName>TribalAmulets_UseAmulet_Dependency</defName>
+        <modExtensions>
+            <li Class="TribalAmulets.AmuletJobExtension">
+                <messageKey>TribalAmulets_AutoUseMessage_Dependency</messageKey>
+            </li>
+        </modExtensions>
+    </JobDef>
+
+    <JobDef ParentName="TribalAmulets_UseAmuletBase">
+        <defName>TribalAmulets_UseAmulet_Schedule</defName>
+        <modExtensions>
+            <li Class="TribalAmulets.AmuletJobExtension">
+                <messageKey>TribalAmulets_AutoUseMessage_Schedule</messageKey>
+            </li>
+        </modExtensions>
+    </JobDef>
+
+    <JobDef ParentName="TribalAmulets_UseAmuletBase">
+        <defName>TribalAmulets_UseAmulet_Recreation</defName>
+        <modExtensions>
+            <li Class="TribalAmulets.AmuletJobExtension">
+                <messageKey>TribalAmulets_AutoUseMessage_Recreation</messageKey>
+            </li>
+        </modExtensions>
     </JobDef>
 
     <ThinkTreeDef>
@@ -25,6 +62,7 @@
     <JoyGiverDef>
         <defName>TribalAmulets_UseAmulet</defName>
         <giverClass>TribalAmulets.JoyGiver_UseTribalAmulet</giverClass>
+        <jobDef>TribalAmulets_UseAmulet_Recreation</jobDef>
         <baseChance>4</baseChance>
         <joyKind>Chemical</joyKind>
         <requiredCapacities>

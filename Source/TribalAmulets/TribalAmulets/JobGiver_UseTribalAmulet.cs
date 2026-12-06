@@ -10,64 +10,91 @@ namespace TribalAmulets
 
         protected override Job TryGiveJob(Pawn pawn)
         {
+            if (!TribalAmuletsSettings.autoUseOn)
+                return null;
+
             CompTribalAmulet.GetUsableWornAmulets(pawn, tmpAmulets);
-            var amulet = FindAmuletToUse(pawn);
+            var amulet = FindAmuletToUse(pawn, out var jobDef);
             tmpAmulets.Clear();
 
-            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet);
+            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, jobDef);
         }
 
-        private static CompTribalAmulet FindAmuletToUse(Pawn pawn)
+        private static CompTribalAmulet FindAmuletToUse(Pawn pawn, out JobDef jobDef)
         {
+            jobDef = null;
             if (tmpAmulets.Count == 0)
                 return null;
 
             foreach (var amulet in tmpAmulets)
-                if (amulet.Drug.IsDrug && SatisfiesChemicalNeed(pawn, amulet.Drug))
+            {
+                if (!amulet.Drug.IsDrug)
+                    continue;
+
+                var chemical = amulet.Drug.GetCompProperties<CompProperties_Drug>()?.chemical;
+                if (chemical == null)
+                    continue;
+
+                if (SatisfiesAddiction(pawn, amulet.Drug, chemical))
+                {
+                    jobDef = TribalAmuletsDefOf.TribalAmulets_UseAmulet_Addiction;
                     return amulet;
+                }
+
+                if (SatisfiesDependency(pawn, amulet.Drug, chemical))
+                {
+                    jobDef = TribalAmuletsDefOf.TribalAmulets_UseAmulet_Dependency;
+                    return amulet;
+                }
+            }
 
             if (pawn.drugs?.CurrentPolicy == null)
                 return null;
 
             foreach (var amulet in tmpAmulets)
-                if (pawn.drugs.ShouldTryToTakeScheduledNow(amulet.Drug))
-                    return amulet;
-            
-            return null;
-        }
-
-        private static bool SatisfiesChemicalNeed(Pawn pawn, ThingDef drug)
-        {
-            var chemical = drug.GetCompProperties<CompProperties_Drug>()?.chemical;
-            if (chemical == null)
-                return false;
-
-            // Addiction - vanilla JobGiver_SatisfyChemicalNeed.
-            var needs = pawn.needs?.AllNeeds;
-            if (needs != null)
             {
-                foreach (var need in needs)
+                if (pawn.drugs.ShouldTryToTakeScheduledNow(amulet.Drug))
                 {
-                    if (need is Need_Chemical chemicalNeed
-                        && chemicalNeed.CurCategory <= DrugDesireCategory.Desire
-                        && chemicalNeed.AddictionHediff is { } addiction
-                        && chemical.addictionHediff == addiction.def
-                        && AllowedForAddiction(pawn, drug))
-                        return true;
+                    jobDef = TribalAmuletsDefOf.TribalAmulets_UseAmulet_Schedule;
+                    return amulet;
                 }
             }
 
-            // Dependency genes - vanilla JobGiver_SatifyChemicalDependency.
-            if (ModsConfig.BiotechActive)
+            return null;
+        }
+
+        // Addiction - vanilla JobGiver_SatisfyChemicalNeed.
+        private static bool SatisfiesAddiction(Pawn pawn, ThingDef drug, ChemicalDef chemical)
+        {
+            var needs = pawn.needs?.AllNeeds;
+            if (needs == null)
+                return false;
+
+            foreach (var need in needs)
             {
-                foreach (var hediff in pawn.health.hediffSet.hediffs)
-                {
-                    if (hediff is Hediff_ChemicalDependency dependency
-                        && dependency.ShouldSatify
-                        && dependency.chemical == chemical
-                        && AllowedForDependency(pawn, drug))
-                        return true;
-                }
+                if (need is Need_Chemical chemicalNeed
+                    && chemicalNeed.CurCategory <= DrugDesireCategory.Desire
+                    && chemicalNeed.AddictionHediff is { } addiction
+                    && chemical.addictionHediff == addiction.def
+                    && AllowedForAddiction(pawn, drug))
+                    return true;
+            }
+            return false;
+        }
+
+        // Dependency genes - vanilla JobGiver_SatifyChemicalDependency.
+        private static bool SatisfiesDependency(Pawn pawn, ThingDef drug, ChemicalDef chemical)
+        {
+            if (!ModsConfig.BiotechActive)
+                return false;
+
+            foreach (var hediff in pawn.health.hediffSet.hediffs)
+            {
+                if (hediff is Hediff_ChemicalDependency dependency
+                    && dependency.ShouldSatify
+                    && dependency.chemical == chemical
+                    && AllowedForDependency(pawn, drug))
+                    return true;
             }
             return false;
         }

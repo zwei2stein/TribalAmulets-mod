@@ -12,9 +12,12 @@ namespace TribalAmulets
         public static EffecterDef EatVegetarian;
         public static SoundDef RawVegetable_Eat;
         public static SoundDef Standard_Reload;
-
-        public static JobDef TribalAmulets_UseAmulet;
-
+        
+        public static JobDef TribalAmulets_UseAmulet_Addiction;
+        public static JobDef TribalAmulets_UseAmulet_Dependency;
+        public static JobDef TribalAmulets_UseAmulet_Schedule;
+        // Recreation is from JoyGiverDef.jobDef.
+        
         static TribalAmuletsDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(TribalAmuletsDefOf));

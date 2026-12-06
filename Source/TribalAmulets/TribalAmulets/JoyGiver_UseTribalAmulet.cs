@@ -10,6 +10,9 @@ namespace TribalAmulets
 
         public override float GetChance(Pawn pawn)
         {
+            if (!TribalAmuletsSettings.autoUseOn)
+                return 0f;
+
             var drugDesire = pawn.story?.traits.DegreeOfTrait(TraitDefOf.DrugDesire) ?? 0;
             if (drugDesire < 0 || FindAmuletForJoy(pawn) == null)
                 return 0f;
@@ -29,8 +32,11 @@ namespace TribalAmulets
 
         public override Job TryGiveJob(Pawn pawn)
         {
+            if (!TribalAmuletsSettings.autoUseOn)
+                return null;
+
             var amulet = FindAmuletForJoy(pawn);
-            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet);
+            return amulet == null ? null : JobDriver_UseTribalAmulet.MakeJob(pawn, amulet, def.jobDef);
         }
 
         private static CompTribalAmulet FindAmuletForJoy(Pawn pawn)
