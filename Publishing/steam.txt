@@ -18,6 +18,8 @@ The effect changes depending on the main ingredient.
     [*]Produces the drug effect of the mojo inside the amulet.
     [*]Can be refilled with more mojo.
     [*]Pawns can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed.
+    [*]Craftable and available mostly from tribal merchants. Rarely as a quest reward. Commonly looted from raiders (Which will use combat boosting ones to try to get an edge)
+    [*]Pawns that are into drugs get mood boost by wearing them, pawns that are against drugs are will dislike wearing them.
 [/list]
 
 [h3]Mojo[/h3]

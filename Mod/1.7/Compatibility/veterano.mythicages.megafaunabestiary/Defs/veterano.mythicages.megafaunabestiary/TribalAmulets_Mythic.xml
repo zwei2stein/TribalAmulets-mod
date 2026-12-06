@@ -34,7 +34,7 @@
 
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Emberheart</defName>
-        <label>scarodon heart amulet</label>
+        <label>scarodon amulet</label>
         <description>A small ceremonial pouch filled with dried scarodon heart slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of scarodon heart whenever needed, entering a heart rage.\n\nRefilled with scarodon heart slices.\n\nScarodon hearts are harvested from scarodons.</description>
         <descriptionHyperlinks>
             <ThingDef>MA_EmberheartSlices</ThingDef>
@@ -68,7 +68,7 @@
 
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_HellboarLiver</defName>
-        <label>hellboar liver amulet</label>
+        <label>hellboar amulet</label>
         <description>A small ceremonial pouch filled with dried hellboar liver slices. Worn around the neck on a cord.\n\nThe wearer can chew a quid of hellboar liver whenever needed, triggering a liver purge.\n\nRefilled with hellboar liver slices.\n\nHellboar livers are harvested from hellboars.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo causes a major drop in consciousness.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>MA_HellboarLiverSlice</ThingDef>
@@ -100,7 +100,7 @@
 
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Skyfeather</defName>
-        <label>skyfeather amulet</label>
+        <label>harpeagle feather amulet</label>
         <description>A small ceremonial pouch filled with harpeagle feathers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of harpeagle feathers whenever needed, experiencing skyfeather vision.\n\nRefilled with harpeagle oily feathers.\n\nHarpeagle oily feathers are gathered from harpeagles and their nests.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo causes a long crash after the effects wear off.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>MA_SkyfeatherPipe</ThingDef>
