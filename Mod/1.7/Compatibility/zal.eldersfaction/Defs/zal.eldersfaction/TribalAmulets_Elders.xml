@@ -3,7 +3,7 @@
 
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_AnimaJoint</defName>
-        <label>anima roll amulet</label>
+        <label>anima smoke amulet</label>
         <description>A small ceremonial pouch filled with anima fibers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of anima fibers whenever needed, gaining the effects of smoking an anima joint.\n\nRefilled with anima fibers.</description>
         <descriptionHyperlinks>
             <ThingDef>AnimaJoint</ThingDef>
@@ -37,7 +37,7 @@
 
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_AnimaTea</defName>
-        <label>anima infusion amulet</label>
+        <label>anima brew amulet</label>
         <description>A small ceremonial pouch filled with anima fibers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of anima fibers whenever needed, gaining the effects of drinking anima tea.\n\nRefilled with anima fibers.</description>
         <descriptionHyperlinks>
             <ThingDef>AnimaTea</ThingDef>

@@ -42,7 +42,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_LarpahAntlers</defName>
         <label>larpah amulet</label>
-        <description>A small ceremonial pouch filled with powdered larpah antlers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of larpah antler powder whenever needed, entering scarlet frenzy.\n\nRefilled with larpah antlers.</description>
+        <description>A small ceremonial pouch filled with powdered larpah antlers. Worn around the neck on a cord.\n\nThe wearer can chew a quid of larpah antler powder whenever needed, entering a scarlet frenzy.\n\nRefilled with larpah antlers.</description>
         <descriptionHyperlinks>
             <ThingDef>DA_ScarletScent</ThingDef>
             <ThingDef>DA_LarpahAntlers</ThingDef>

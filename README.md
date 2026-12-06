@@ -1,5 +1,5 @@
 
-# Tribal Amulets for Rimworld
+# Tribal Amulets for RimWorld
 
 Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TODO>
 
@@ -22,7 +22,7 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TOD
 
 ## License
 
-All original artwork included is Copyright © 2025 Petr Prokop, and distributed under the Creative Commons License Attribution-ShareAlike 4.0 International, or CC-BY-SA 4.0I.
+All original artwork included is Copyright © 2026 Petr Prokop, and distributed under the Creative Commons License Attribution-ShareAlike 4.0 International, or CC-BY-SA 4.0I.
 
 The full license text can be found here: http://creativecommons.org/licenses/by-sa/4.0/
 

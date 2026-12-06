@@ -17,7 +17,7 @@ The effect changes depending on what is main ingredient.
     [*]Each amulet contains mojo, an herbal or animal essence that can be consumed.
     [*]Produces the drug effect of the mojo inside the amulet.
     [*]Can be refilled with more mojo.
-    [*]Pawn can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. That includes resting pawns.
+    [*]Pawns can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. That includes resting pawns.
 [/list]
 
 [h3]Mojo[/h3]
