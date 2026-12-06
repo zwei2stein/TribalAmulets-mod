@@ -8,9 +8,9 @@
     <TribalAmulets_Settings_Section_Usage>Pawn AI</TribalAmulets_Settings_Section_Usage>
 
     <TribalAmulets_Settings_AutoUseOn>Pawns use amulets when they desire the drug</TribalAmulets_Settings_AutoUseOn>
-    <TribalAmulets_Settings_AutoUseOn_Tooltip>Pawns take a dose from an amulet if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. Drug policy applies. NPC pawns are not affected. Default: ON.</TribalAmulets_Settings_AutoUseOn_Tooltip>
+    <TribalAmulets_Settings_AutoUseOn_Tooltip>Pawns take a dose from an amulet if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed. Drug policy applies. NPC pawns are not affected. Default: ON.</TribalAmulets_Settings_AutoUseOn_Tooltip>
 
     <TribalAmulets_Settings_AutoUseMessageOn>Message whenever a pawn uses an amulet on their own</TribalAmulets_Settings_AutoUseMessageOn>
-    <TribalAmulets_Settings_AutoUseMessageOn_Tooltip>Shows a feedback message with the reason whenever a pawn takes a dose from an amulet without manual orders. Default: ON.</TribalAmulets_Settings_AutoUseMessageOn_Tooltip>
+    <TribalAmulets_Settings_AutoUseMessageOn_Tooltip>Shows a message with the reason whenever a pawn takes a dose from an amulet on their own. Default: ON.</TribalAmulets_Settings_AutoUseMessageOn_Tooltip>
     
 </LanguageData>

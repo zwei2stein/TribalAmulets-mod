@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_GastroToad</defName>
         <label>bufo bile amulet</label>
-        <description>A small ceremonial pouch filled with bufo bile extract. Worn around the neck on a cord.\n\nThe wearer can slurp a quid of bufo bile whenever needed, triggering a bile high.\n\nRefilled with bufo bile.\n\n&lt;color=#ff3333ff&gt;Warning: moderate toxic buildup&lt;/color&gt;</description>
+        <description>A small ceremonial pouch filled with bufo bile extract. Worn around the neck on a cord.\n\nThe wearer can slurp a quid of bufo bile whenever needed, triggering a bile high.\n\nRefilled with bufo bile.\n\nBufo bile is harvested from gastro toads.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo causes moderate toxic buildup.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>BMT_BufoBile</ThingDef>
             <ThingDef>BMT_GastroToad</ThingDef>

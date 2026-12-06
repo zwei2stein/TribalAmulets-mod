@@ -5,7 +5,7 @@
 
     <JobDef Name="TribalAmulets_UseAmuletBase" Abstract="True">
         <driverClass>TribalAmulets.JobDriver_UseTribalAmulet</driverClass>
-        <reportString>chewing a quid from TargetB.</reportString>
+        <reportString>using TargetB.</reportString>
     </JobDef>
 
     <JobDef ParentName="TribalAmulets_UseAmuletBase">

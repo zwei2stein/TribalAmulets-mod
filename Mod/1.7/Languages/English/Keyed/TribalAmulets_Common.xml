@@ -5,10 +5,10 @@
 
     <!-- auto use messages; NOUN = amulet charge noun with indefinite article, e.g. "a quid" -->
 
-    <TribalAmulets_AutoUseMessage_Addiction>{PAWN_labelShort} used {NOUN} from {AMULET_label} to ease addiction.</TribalAmulets_AutoUseMessage_Addiction>
-    <TribalAmulets_AutoUseMessage_Dependency>{PAWN_labelShort} used {NOUN} from {AMULET_label} to satisfy chemical dependency.</TribalAmulets_AutoUseMessage_Dependency>
-    <TribalAmulets_AutoUseMessage_Schedule>{PAWN_labelShort} used {NOUN} from {AMULET_label} as set by drug policy.</TribalAmulets_AutoUseMessage_Schedule>
-    <TribalAmulets_AutoUseMessage_Recreation>{PAWN_labelShort} used {NOUN} from {AMULET_label} for recreation.</TribalAmulets_AutoUseMessage_Recreation>
+    <TribalAmulets_AutoUseMessage_Addiction>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} to ease addiction.</TribalAmulets_AutoUseMessage_Addiction>
+    <TribalAmulets_AutoUseMessage_Dependency>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} to satisfy chemical dependency.</TribalAmulets_AutoUseMessage_Dependency>
+    <TribalAmulets_AutoUseMessage_Schedule>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} as set by drug policy.</TribalAmulets_AutoUseMessage_Schedule>
+    <TribalAmulets_AutoUseMessage_Recreation>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} for recreation.</TribalAmulets_AutoUseMessage_Recreation>
 
     <!-- auto use job report (inspect pane); VERB = amulet verb label, e.g. "dab bug musk" -->
 

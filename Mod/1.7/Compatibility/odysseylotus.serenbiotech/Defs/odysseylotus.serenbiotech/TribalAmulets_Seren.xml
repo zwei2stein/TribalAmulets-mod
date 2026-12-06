@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Seren</defName>
         <label>seren amulet</label>
-        <description>A small ceremonial pouch filled with preserved seren sensor. Worn around the neck on a cord.\n\nThe wearer can chew a quid of seren sensor whenever needed, triggering a serenity high.\n\nRefilled with seren sensor.\n\nThe Seren sensor is harvested from the Seren xenotype.\n\n&lt;color=#ff3333ff&gt;Warning: extremely addictive and overdose prone&lt;/color&gt;</description>
+        <description>A small ceremonial pouch filled with a preserved seren sensor. Worn around the neck on a cord.\n\nThe wearer can chew a quid of seren sensor whenever needed, triggering a serenity high.\n\nRefilled with seren sensor.\n\nSeren sensors are harvested from the Seren xenotype.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo is extremely addictive and easy to overdose on.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>OL_Drug_Serenity</ThingDef>
             <ThingDef>OL_SerenSensor_Item</ThingDef>

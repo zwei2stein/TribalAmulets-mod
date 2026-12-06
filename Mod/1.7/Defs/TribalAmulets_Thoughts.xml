@@ -9,7 +9,7 @@
             <li>
                 <label>wearing mojo amulet (high life)</label>
                 <description>I can partake at a moment's notice! My beliefs align with always having drugs at hand.</description>
-                <baseMoodEffect>5</baseMoodEffect>
+                <baseMoodEffect>2</baseMoodEffect>
             </li>
             <li>
                 <label>wearing mojo amulet (drug use forbidden)</label>
@@ -47,8 +47,8 @@
         <stages>
             <li>
                 <label>wearing mojo amulet (chemical interest)</label>
-                <description>I am into this stuff. I just might have a bite.</description>
-                <baseMoodEffect>2</baseMoodEffect>
+                <description>I am into this stuff. I just might have some.</description>
+                <baseMoodEffect>1</baseMoodEffect>
             </li>
         </stages>
     </ThoughtDef>
@@ -64,8 +64,8 @@
         <stages>
             <li>
                 <label>wearing mojo amulet (chemical fascination)</label>
-                <description>I love this stuff. One ... more ... refill.</description>
-                <baseMoodEffect>5</baseMoodEffect>
+                <description>I love this stuff. One... more... refill.</description>
+                <baseMoodEffect>2</baseMoodEffect>
             </li>
         </stages>
     </ThoughtDef>

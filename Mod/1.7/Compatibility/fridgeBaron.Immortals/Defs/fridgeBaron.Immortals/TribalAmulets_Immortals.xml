@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Mortalis</defName>
         <label>mortalis amulet</label>
-        <description>A small ceremonial pouch filled with mortalis. Worn around the neck on a cord.\n\nThe wearer can chew a quid of mortalis whenever needed, triggering a nemnir high.\n\nRefilled with mortalis.\n\nMortalis is harvested from Immortals.\n\n&lt;color=#ff3333ff&gt;Warning: deadly Mortalis buildup&lt;/color&gt;</description>
+        <description>A small ceremonial pouch filled with mortalis. Worn around the neck on a cord.\n\nThe wearer can chew a quid of mortalis whenever needed, triggering a nemnir high.\n\nRefilled with mortalis.\n\nMortalis is harvested from immortals.\n\n&lt;color=#ff3333ff&gt;Warning: this mojo causes mortalis buildup, which can be deadly.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <ThingDef>IH_Nemnir</ThingDef>
             <ThingDef>IH_Mortalis</ThingDef>
