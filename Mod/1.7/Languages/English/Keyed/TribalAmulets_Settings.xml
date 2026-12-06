@@ -12,12 +12,5 @@
 
     <TribalAmulets_Settings_AutoUseMessageOn>Message whenever a pawn uses an amulet on their own</TribalAmulets_Settings_AutoUseMessageOn>
     <TribalAmulets_Settings_AutoUseMessageOn_Tooltip>Shows a feedback message with the reason whenever a pawn takes a dose from an amulet without manual orders. Default: ON.</TribalAmulets_Settings_AutoUseMessageOn_Tooltip>
-
-    <!-- auto use messages; NOUN = amulet charge noun with indefinite article, e.g. "a quid" -->
-
-    <TribalAmulets_AutoUseMessage_Addiction>{PAWN_labelShort} used {NOUN} from {AMULET_label} to ease addiction.</TribalAmulets_AutoUseMessage_Addiction>
-    <TribalAmulets_AutoUseMessage_Dependency>{PAWN_labelShort} used {NOUN} from {AMULET_label} to satisfy chemical dependency.</TribalAmulets_AutoUseMessage_Dependency>
-    <TribalAmulets_AutoUseMessage_Schedule>{PAWN_labelShort} used {NOUN} from {AMULET_label} as set by drug policy.</TribalAmulets_AutoUseMessage_Schedule>
-    <TribalAmulets_AutoUseMessage_Recreation>{PAWN_labelShort} used {NOUN} from {AMULET_label} for recreation.</TribalAmulets_AutoUseMessage_Recreation>
-
+    
 </LanguageData>

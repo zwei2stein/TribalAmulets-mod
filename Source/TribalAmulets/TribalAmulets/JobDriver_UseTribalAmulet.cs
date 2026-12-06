@@ -25,6 +25,17 @@ namespace TribalAmulets
             return Bed == null || pawn.Reserve(job.targetC, job, Bed.SleepingSlotsCount, 0, errorOnFailed: errorOnFailed);
         }
 
+        // Per-amulet action from the verb label (chew / slurp / apply / dab), instead of the shared JobDef reportString.
+        public override string GetReport()
+        {
+            var amulet = job.GetTarget(AmuletInd).Thing;
+            var verbLabel = AmuletComp?.AmuletVerb?.verbProps.label;
+            if (amulet == null || verbLabel.NullOrEmpty())
+                return base.GetReport();
+
+            return "TribalAmulets_UseAmuletReport".Translate(verbLabel.Named("VERB"), amulet.Named("AMULET"));
+        }
+
         public override bool CanBeginNowWhileLyingDown()
         {
             return Bed != null && JobInBedUtility.InBedOrRestSpotNow(pawn, TargetC);
