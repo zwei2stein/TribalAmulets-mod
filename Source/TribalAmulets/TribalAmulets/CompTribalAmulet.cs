@@ -60,6 +60,17 @@ namespace TribalAmulets
             UsedOnce();
         }
 
+        public override IEnumerable<Gizmo> CompGetWornGizmosExtra()
+        {
+            foreach (var gizmo in base.CompGetWornGizmosExtra())
+            {
+                if (gizmo is Command_VerbTarget command && command.verb is Verb_UseTribalAmulet)
+                    command.ownerThing = parent;
+
+                yield return gizmo;
+            }
+        }
+
         public static void GetUsableWornAmulets(Pawn pawn, List<CompTribalAmulet> outAmulets)
         {
             outAmulets.Clear();
