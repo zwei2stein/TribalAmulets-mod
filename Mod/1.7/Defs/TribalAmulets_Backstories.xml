@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    
+    <BackstoryDef>
+        <defName>TribalAmulets_MojoGatherer</defName>
+        <title>mojo gatherer</title>
+        <titleShort>gatherer</titleShort>
+        <description>[PAWN_nameDef] began training as a shaman and learned all about mojo: which herbs, mushrooms and animal parts were potent. [PAWN_possessive] training was cut short, but [PAWN_pronoun] learned enough to become a valued gatherer for [PAWN_possessive] tribe. Though only a child, [PAWN_pronoun] brought home plenty of potent mojo.</description>
+        <slot>Childhood</slot>
+        <skillGains>
+            <Plants>3</Plants>
+            <Animals>3</Animals>
+            <Crafting>2</Crafting>
+            <Social>-1</Social>
+        </skillGains>
+        <spawnCategories>
+            <li>Tribal</li>
+        </spawnCategories>
+        <possessions>
+            <SmokeleafLeaves>12</SmokeleafLeaves>
+            <PsychoidLeaves>12</PsychoidLeaves>
+            <Drug_Psilocap MayRequire="Ludeon.RimWorld.Odyssey">6</Drug_Psilocap>
+        </possessions>
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>TribalAmulets_AmuletCrafter</defName>
+        <title>amulet crafter</title>
+        <titleShort>crafter</titleShort>
+        <description>[PAWN_nameDef] was renowned for [PAWN_possessive] mojo pouches. As a skilled leatherworker and herbalist, [PAWN_pronoun] made powerful amulets for many warriors. The warriors of [PAWN_possessive] tribe were unbeatable with the luck [PAWN_possessive] amulets brought them. Many sought [PAWN_possessive] secrets and techniques, but only a chosen few were allowed to learn.</description>
+        <slot>Adulthood</slot>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <skillGains>
+            <Crafting>7</Crafting>
+            <Intellectual>4</Intellectual>
+            <Plants>3</Plants>
+            <Shooting>-2</Shooting>
+        </skillGains>
+        <spawnCategories>
+            <li>Tribal</li>
+        </spawnCategories>
+        <possessions>
+            <TribalAmulets_Amulet_Smokeleaf>1</TribalAmulets_Amulet_Smokeleaf>
+            <SmokeleafLeaves>16</SmokeleafLeaves>
+        </possessions>
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>TribalAmulets_AmuletPeddler</defName>
+        <title>amulet peddler</title>
+        <titleShort>peddler</titleShort>
+        <description>[PAWN_nameDef] walked the trails between settlements with a mouthful of promises (some of which might have been lies) and a bag full of amulets to sell. The sick, the desperate, the ambitious, the foolish, the shrewd: [PAWN_pronoun] had an amulet for everyone. All at a "fair" price. Practically giving them away, [PAWN_pronoun] would say. Many pouches hung from [PAWN_possessive] neck to draw buyers, but [PAWN_pronoun] never used them. A wise peddler does not chew [PAWN_possessive] own goods.</description>
+        <slot>Adulthood</slot>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <skillGains>
+            <Social>7</Social>
+            <Crafting>-2</Crafting>
+            <Medicine>2</Medicine>
+            <Plants>2</Plants>
+        </skillGains>
+        <spawnCategories>
+            <li>Tribal</li>
+        </spawnCategories>
+        <possessions>
+            <TribalAmulets_Amulet_Smokeleaf>1</TribalAmulets_Amulet_Smokeleaf>
+            <TribalAmulets_Amulet_Psychoid>1</TribalAmulets_Amulet_Psychoid>
+            <TribalAmulets_Amulet_Psilocap MayRequire="Ludeon.RimWorld.Odyssey">1</TribalAmulets_Amulet_Psilocap>
+        </possessions>
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>TribalAmulets_AmuletCollector</defName>
+        <title>amulet collector</title>
+        <titleShort>collector</titleShort>
+        <description>[PAWN_nameDef] never saw a quid of mojo [PAWN_pronoun] could pass up. [PAWN_possessive] collection grew with amulets bought from adventurers returning from rimworlds, bartered from tribal elders, and even found in odd glitterworld gift shops. [PAWN_pronoun] tried every one of them and got off lightly: a smokeleaf addiction was the least of [PAWN_possessive] worries for someone who routinely sampled substances as potent as serenity or ylxir.</description>
+        <slot>Adulthood</slot>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <skillGains>
+            <Social>5</Social>
+            <Medicine>6</Medicine>
+            <Melee>2</Melee>
+            <Intellectual>-2</Intellectual>
+        </skillGains>
+        <forcedTraits>
+            <DrugDesire>1</DrugDesire>
+        </forcedTraits>
+        <spawnCategories>
+            <li>Outlander</li>
+            <li>Offworld</li>
+        </spawnCategories>
+        <possessions>
+            <TribalAmulets_Amulet_Smokeleaf>1</TribalAmulets_Amulet_Smokeleaf>
+            <TribalAmulets_Amulet_Psychoid>1</TribalAmulets_Amulet_Psychoid>
+            <TribalAmulets_Amulet_Psilocap MayRequire="Ludeon.RimWorld.Odyssey">1</TribalAmulets_Amulet_Psilocap>
+            <SmokeleafLeaves>16</SmokeleafLeaves>
+        </possessions>
+        <modExtensions>
+            <li Class="TribalTrophies.BackstoryHediffExtension" MayRequire="zwei2stein.TribalTrophies">
+                <hediffs>
+                    <li>
+                        <def>SmokeleafAddiction</def>
+                    </li>
+                </hediffs>
+            </li>
+        </modExtensions>
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>TribalAmulets_MojoFiend</defName>
+        <title>mojo fiend</title>
+        <titleShort>fiend</titleShort>
+        <description>It started with a cup of psychite tea at a party thrown by a friend of a friend. A year later, [PAWN_nameDef] would pay any price for a psychite hit, and [PAWN_pronoun] could afford it. [PAWN_pronoun] wore a psychoid amulet under [PAWN_possessive] business suit and pretended it was a cultural heritage. In truth, [PAWN_pronoun] just wanted a quid at hand at all times. Eventually [PAWN_possessive] career took a wrong turn and [PAWN_pronoun] ended up on the street. Paying any and every price for the next hit.</description>
+        <slot>Adulthood</slot>
+        <bodyTypeGlobal>Thin</bodyTypeGlobal>
+        <skillGains>
+            <Melee>-2</Melee>
+            <Social>6</Social>
+            <Intellectual>6</Intellectual>
+            <Plants>2</Plants>
+        </skillGains>
+        <forcedTraits>
+            <DrugDesire>2</DrugDesire>
+        </forcedTraits>
+        <spawnCategories>
+            <li>Outlander</li>
+            <li>Offworld</li>
+        </spawnCategories>
+        <possessions>
+            <TribalAmulets_Amulet_Psychoid>1</TribalAmulets_Amulet_Psychoid>
+            <PsychoidLeaves>16</PsychoidLeaves>
+        </possessions>
+        <modExtensions>
+            <li Class="TribalTrophies.BackstoryHediffExtension" MayRequire="zwei2stein.TribalTrophies">
+                <hediffs>
+                    <li>
+                        <def>PsychiteAddiction</def>
+                    </li>
+                </hediffs>
+            </li>
+        </modExtensions>
+    </BackstoryDef>
+
+</Defs>
