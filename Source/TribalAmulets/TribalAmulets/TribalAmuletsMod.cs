@@ -15,7 +15,6 @@ namespace TribalAmulets
 
         private const float PreviewGap = 24f;
         private const float PreviewIconScale = 0.85f;
-        private const string PreviewAmuletDefName = "TribalAmulets_Amulet_Psychoid";
 
         private static readonly AmuletGizmoIcon[] GizmoIconOptions =
         {
@@ -151,7 +150,7 @@ namespace TribalAmulets
 
         private static void DrawGizmoIconPreview(Rect rect)
         {
-            var amuletDef = DefDatabase<ThingDef>.GetNamedSilentFail(PreviewAmuletDefName);
+            var amuletDef = TribalAmuletsDefOf.TribalAmulets_Amulet_Psychoid;
             var props = amuletDef?.GetCompProperties<CompProperties_TribalAmulet>();
             if (amuletDef == null || props == null)
                 return;

@@ -33,7 +33,7 @@ namespace TribalAmulets
             if (amulet == null || verbLabel.NullOrEmpty())
                 return base.GetReport();
 
-            return "TribalAmulets_AutoUse_JobReport".Translate(verbLabel.Named("VERB"), amulet.Named("AMULET"));
+            return "TribalAmulets_UseAmulet_JobReport".Translate(verbLabel.Named("VERB"), amulet.Named("AMULET"));
         }
 
         public override bool CanBeginNowWhileLyingDown()

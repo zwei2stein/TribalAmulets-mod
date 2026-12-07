@@ -44,6 +44,12 @@
         </modExtensions>
     </JobDef>
 
+    <JobDef ParentName="TribalAmulets_UseAmuletBase">
+        <defName>TribalAmulets_UseAmulet_Manual</defName>
+        <carryThingAfterJob>true</carryThingAfterJob>
+        <dropThingBeforeJob>false</dropThingBeforeJob>
+    </JobDef>
+
     <ThinkTreeDef>
         <defName>TribalAmulets_UseAmulet</defName>
         <insertTag>Humanlike_PreMain</insertTag>

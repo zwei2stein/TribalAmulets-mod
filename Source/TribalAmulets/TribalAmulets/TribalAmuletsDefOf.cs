@@ -6,6 +6,8 @@ namespace TribalAmulets
     [DefOf]
     public static class TribalAmuletsDefOf
     {
+        public static ThingDef TribalAmulets_Amulet_Psychoid;
+
         [MayRequireIdeology]
         public static MemeDef HighLife;
         
@@ -17,6 +19,7 @@ namespace TribalAmulets
         public static JobDef TribalAmulets_UseAmulet_Dependency;
         public static JobDef TribalAmulets_UseAmulet_Schedule;
         public static JobDef TribalAmulets_UseAmulet_Recreation;
+        public static JobDef TribalAmulets_UseAmulet_Manual;
         
         static TribalAmuletsDefOf()
         {

@@ -1,5 +1,6 @@
 using RimWorld;
 using Verse;
+using Verse.AI;
 using Verse.Sound;
 
 namespace TribalAmulets
@@ -9,7 +10,13 @@ namespace TribalAmulets
     {
         private const float DefaultWarmupSeconds = 3f;
 
+        // Gizmo cooldown after any dose, 3 s. Feedback only: the AI ignores it.
+        public const int GizmoCooldownTicks = 180;
+
         private Verb amuletVerb;
+
+        // Not saved: the cooldown is only feedback on the gizmo.
+        private int lastDoseTick = -GizmoCooldownTicks;
 
         public CompProperties_TribalAmulet AmuletProps => (CompProperties_TribalAmulet)props;
 
@@ -46,6 +53,8 @@ namespace TribalAmulets
 
         public SoundDef WarmupSound => AmuletVerb?.verbProps.soundAiming;
 
+        public int GizmoCooldownTicksRemaining => Math.Max(0, lastDoseTick + GizmoCooldownTicks - Find.TickManager.TicksGame);
+
         public void TakeDose(Pawn pawn)
         {
             var dose = ThingMaker.MakeThing(Drug, GenStuff.DefaultStuffFor(Drug));
@@ -57,6 +66,7 @@ namespace TribalAmulets
             if (sound is { sustain: false } && pawn.Spawned)
                 sound.PlayOneShot(new TargetInfo(pawn.Position, pawn.Map));
 
+            lastDoseTick = Find.TickManager.TicksGame;
             UsedOnce();
         }
 
@@ -64,28 +74,89 @@ namespace TribalAmulets
         {
             foreach (var gizmo in base.CompGetWornGizmosExtra())
             {
-                if (gizmo is Command_VerbTarget command && command.verb is Verb_UseTribalAmulet)
+                if (gizmo is Command_VerbTarget vanillaCommand && vanillaCommand.verb is Verb_UseTribalAmulet)
                 {
-                    if (TribalAmuletsSettings.gizmoHidden)
-                        continue;
+                    if (!TribalAmuletsSettings.gizmoHidden)
+                        yield return MakeUseCommand(vanillaCommand);
 
-                    var iconDef = GizmoIconDef(AmuletProps, TribalAmuletsSettings.gizmoIcon);
-                    if (iconDef == null)
-                    {
-                        command.ownerThing = parent;
-                    }
-                    else
-                    {
-                        command.icon = iconDef.uiIcon;
-                        command.iconAngle = iconDef.uiIconAngle;
-                        command.iconOffset = iconDef.uiIconOffset;
-                        command.iconDrawScale = GenUI.IconDrawScale(iconDef);
-                        command.defaultIconColor = iconDef.uiIconColor;
-                    }
+                    continue;
                 }
 
                 yield return gizmo;
             }
+        }
+
+        private Command_UseTribalAmulet MakeUseCommand(Command_VerbTarget vanillaCommand)
+        {
+            var command = new Command_UseTribalAmulet(this)
+            {
+                defaultLabel = vanillaCommand.defaultLabel,
+                defaultDesc = vanillaCommand.defaultDesc,
+                hotKey = vanillaCommand.hotKey,
+                verb = vanillaCommand.verb
+            };
+
+            var iconDef = GizmoIconDef(AmuletProps, TribalAmuletsSettings.gizmoIcon);
+            if (iconDef == null)
+            {
+                command.ownerThing = parent;
+            }
+            else
+            {
+                command.icon = iconDef.uiIcon;
+                command.iconAngle = iconDef.uiIconAngle;
+                command.iconOffset = iconDef.uiIconOffset;
+                command.iconDrawScale = GenUI.IconDrawScale(iconDef);
+                command.defaultIconColor = iconDef.uiIconColor;
+            }
+
+            if (vanillaCommand.Disabled)
+                command.Disable(vanillaCommand.disabledReason);
+            else if (!CanStartManualUse(out var reason))
+                command.Disable(reason);
+
+            return command;
+        }
+
+        public bool CanStartManualUse(out string reason)
+        {
+            reason = null;
+            var pawn = Wearer;
+            if (pawn == null)
+                return false;
+
+            if (pawn.jobs?.curDriver is JobDriver_UseTribalAmulet)
+            {
+                reason = "TribalAmulets_Gizmo_Busy".Translate();
+                return false;
+            }
+
+            if (GizmoCooldownTicksRemaining > 0)
+            {
+                reason = "TribalAmulets_Gizmo_Cooldown".Translate();
+                return false;
+            }
+
+            if (pawn.Downed && pawn.CurrentBed() == null)
+            {
+                reason = "TribalAmulets_Gizmo_Downed".Translate();
+                return false;
+            }
+
+            return true;
+        }
+
+        public void TryStartManualUse()
+        {
+            var pawn = Wearer;
+            if (pawn == null || !pawn.IsColonistPlayerControlled || !CanBeUsed(out _) || !CanStartManualUse(out _))
+                return;
+
+            var bed = pawn.CurrentBed();
+            var job = JobDriver_UseTribalAmulet.MakeJob(pawn, this, TribalAmuletsDefOf.TribalAmulets_UseAmulet_Manual, bed);
+            job.playerForced = true;
+
+            pawn.jobs.StartJob(job, JobCondition.InterruptForced, resumeCurJobAfterwards: bed == null, keepCarryingThingOverride: true);
         }
 
         public static ThingDef? GizmoIconDef(CompProperties_TribalAmulet props, AmuletGizmoIcon mode)

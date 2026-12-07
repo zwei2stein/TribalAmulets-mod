@@ -12,8 +12,14 @@
     <TribalAmulets_AutoUse_Message_Schedule>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} as set by drug policy.</TribalAmulets_AutoUse_Message_Schedule>
     <TribalAmulets_AutoUse_Message_Recreation>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} for recreation.</TribalAmulets_AutoUse_Message_Recreation>
 
-    <!-- auto use job report (inspect pane); VERB = amulet verb label, e.g. "dab bug musk" -->
+    <!-- use job report (inspect pane), auto and gizmo use; VERB = amulet verb label, e.g. "dab bug musk" -->
 
-    <TribalAmulets_AutoUse_JobReport>{VERB} ({AMULET_label}).</TribalAmulets_AutoUse_JobReport>
+    <TribalAmulets_UseAmulet_JobReport>{VERB} ({AMULET_label}).</TribalAmulets_UseAmulet_JobReport>
+
+    <!-- amulet use gizmo: disabled reasons -->
+
+    <TribalAmulets_Gizmo_Busy>Already taking a quid.</TribalAmulets_Gizmo_Busy>
+    <TribalAmulets_Gizmo_Cooldown>Just took a quid.</TribalAmulets_Gizmo_Cooldown>
+    <TribalAmulets_Gizmo_Downed>Cannot take a quid while downed outside of a bed.</TribalAmulets_Gizmo_Downed>
 
 </LanguageData>
