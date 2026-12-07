@@ -65,10 +65,42 @@ namespace TribalAmulets
             foreach (var gizmo in base.CompGetWornGizmosExtra())
             {
                 if (gizmo is Command_VerbTarget command && command.verb is Verb_UseTribalAmulet)
-                    command.ownerThing = parent;
+                {
+                    if (TribalAmuletsSettings.gizmoHidden)
+                        continue;
+
+                    var iconDef = GizmoIconDef(AmuletProps, TribalAmuletsSettings.gizmoIcon);
+                    if (iconDef == null)
+                    {
+                        command.ownerThing = parent;
+                    }
+                    else
+                    {
+                        command.icon = iconDef.uiIcon;
+                        command.iconAngle = iconDef.uiIconAngle;
+                        command.iconOffset = iconDef.uiIconOffset;
+                        command.iconDrawScale = GenUI.IconDrawScale(iconDef);
+                        command.defaultIconColor = iconDef.uiIconColor;
+                    }
+                }
 
                 yield return gizmo;
             }
+        }
+
+        public static ThingDef? GizmoIconDef(CompProperties_TribalAmulet props, AmuletGizmoIcon mode)
+        {
+            var def = mode switch
+            {
+                AmuletGizmoIcon.RefillItem => props.ammoDef,
+                AmuletGizmoIcon.Drug => props.drug,
+                _ => null
+            };
+
+            if (def == null || def.uiIcon == null || def.uiIcon == BaseContent.BadTex)
+                return null;
+
+            return def;
         }
 
         public static void GetUsableWornAmulets(Pawn pawn, List<CompTribalAmulet> outAmulets)

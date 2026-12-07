@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-    
-    <TribalAmulets_ChargeNoun_Default>quid</TribalAmulets_ChargeNoun_Default>
+
+    <!-- amulet; default chargeNoun when a variant sets none -->
+
+    <TribalAmulets_Amulet_ChargeNoun>quid</TribalAmulets_Amulet_ChargeNoun>
 
     <!-- auto use messages; NOUN = amulet charge noun with indefinite article, e.g. "a quid" -->
 
-    <TribalAmulets_AutoUseMessage_Addiction>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} to ease addiction.</TribalAmulets_AutoUseMessage_Addiction>
-    <TribalAmulets_AutoUseMessage_Dependency>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} to satisfy chemical dependency.</TribalAmulets_AutoUseMessage_Dependency>
-    <TribalAmulets_AutoUseMessage_Schedule>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} as set by drug policy.</TribalAmulets_AutoUseMessage_Schedule>
-    <TribalAmulets_AutoUseMessage_Recreation>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} for recreation.</TribalAmulets_AutoUseMessage_Recreation>
+    <TribalAmulets_AutoUse_Message_Addiction>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} to ease addiction.</TribalAmulets_AutoUse_Message_Addiction>
+    <TribalAmulets_AutoUse_Message_Dependency>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} to satisfy chemical dependency.</TribalAmulets_AutoUse_Message_Dependency>
+    <TribalAmulets_AutoUse_Message_Schedule>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} as set by drug policy.</TribalAmulets_AutoUse_Message_Schedule>
+    <TribalAmulets_AutoUse_Message_Recreation>{PAWN_labelShort} used {NOUN} from {PAWN_possessive} {AMULET_label} for recreation.</TribalAmulets_AutoUse_Message_Recreation>
 
     <!-- auto use job report (inspect pane); VERB = amulet verb label, e.g. "dab bug musk" -->
 
-    <TribalAmulets_UseAmuletReport>{VERB} ({AMULET_label}).</TribalAmulets_UseAmuletReport>
-    
+    <TribalAmulets_AutoUse_JobReport>{VERB} ({AMULET_label}).</TribalAmulets_AutoUse_JobReport>
+
 </LanguageData>

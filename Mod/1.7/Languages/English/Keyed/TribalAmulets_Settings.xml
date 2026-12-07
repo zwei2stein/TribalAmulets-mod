@@ -3,14 +3,28 @@
 
     <TribalAmulets_ModName>Tribal Amulets</TribalAmulets_ModName>
 
-    <!-- settings -->
+    <!-- settings: pawn AI -->
 
-    <TribalAmulets_Settings_Section_Usage>Pawn AI</TribalAmulets_Settings_Section_Usage>
+    <TribalAmulets_Settings_PawnAI>Pawn AI</TribalAmulets_Settings_PawnAI>
 
-    <TribalAmulets_Settings_AutoUseOn>Pawns use amulets when they desire the drug</TribalAmulets_Settings_AutoUseOn>
-    <TribalAmulets_Settings_AutoUseOn_Tooltip>Pawns take a dose from an amulet if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed. Drug policy applies. NPC pawns are not affected. Default: ON.</TribalAmulets_Settings_AutoUseOn_Tooltip>
+    <TribalAmulets_Settings_PawnAI_AutoUse>Pawns use amulets when they desire the drug</TribalAmulets_Settings_PawnAI_AutoUse>
+    <TribalAmulets_Settings_PawnAI_AutoUse_Tooltip>Pawns take a dose from an amulet if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed. Drug policy applies. NPC pawns are not affected. Default: ON.</TribalAmulets_Settings_PawnAI_AutoUse_Tooltip>
 
-    <TribalAmulets_Settings_AutoUseMessageOn>Message whenever a pawn uses an amulet on their own</TribalAmulets_Settings_AutoUseMessageOn>
-    <TribalAmulets_Settings_AutoUseMessageOn_Tooltip>Shows a message with the reason whenever a pawn takes a dose from an amulet on their own. Default: ON.</TribalAmulets_Settings_AutoUseMessageOn_Tooltip>
-    
+    <TribalAmulets_Settings_PawnAI_AutoUseMessage>Message whenever a pawn uses an amulet on their own</TribalAmulets_Settings_PawnAI_AutoUseMessage>
+    <TribalAmulets_Settings_PawnAI_AutoUseMessage_Tooltip>Shows a message with the reason whenever a pawn takes a dose from an amulet on their own. Default: ON.</TribalAmulets_Settings_PawnAI_AutoUseMessage_Tooltip>
+
+    <!-- settings: amulet use gizmo -->
+
+    <TribalAmulets_Settings_Gizmo>Amulet use gizmo</TribalAmulets_Settings_Gizmo>
+
+    <TribalAmulets_Settings_Gizmo_Hidden>Hide the amulet use gizmo</TribalAmulets_Settings_Gizmo_Hidden>
+    <TribalAmulets_Settings_Gizmo_Hidden_Tooltip>Hides the gizmo button for amulet usage. Pawns can still use amulets on their own if that option is enabled. Default: OFF.</TribalAmulets_Settings_Gizmo_Hidden_Tooltip>
+    <TribalAmulets_Settings_Gizmo_HiddenWarning>The gizmo is hidden and pawns do not use amulets on their own.</TribalAmulets_Settings_Gizmo_HiddenWarning>
+
+    <TribalAmulets_Settings_Gizmo_Icon>Gizmo icon:</TribalAmulets_Settings_Gizmo_Icon>
+    <TribalAmulets_Settings_Gizmo_Icon_Tooltip>Change gizmo icon to show the amulet, the item used to refill it, or the drug it gives. Falls back to the amulet if the item has no icon. Default: Amulet item.</TribalAmulets_Settings_Gizmo_Icon_Tooltip>
+    <TribalAmulets_Settings_Gizmo_Icon_Amulet>Amulet item</TribalAmulets_Settings_Gizmo_Icon_Amulet>
+    <TribalAmulets_Settings_Gizmo_Icon_RefillItem>Refill item</TribalAmulets_Settings_Gizmo_Icon_RefillItem>
+    <TribalAmulets_Settings_Gizmo_Icon_Drug>Drug item</TribalAmulets_Settings_Gizmo_Icon_Drug>
+
 </LanguageData>

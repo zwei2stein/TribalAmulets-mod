@@ -24,7 +24,7 @@ namespace TribalAmulets
             soundReload ??= TribalAmuletsDefOf.Standard_Reload;
             
             if (chargeNoun == "charge")
-                chargeNoun = "TribalAmulets_ChargeNoun_Default".Translate();
+                chargeNoun = "TribalAmulets_Amulet_ChargeNoun".Translate();
  
             var verbs = parentDef.Verbs;
             if (verbs == null)

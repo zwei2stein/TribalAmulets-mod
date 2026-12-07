@@ -12,7 +12,7 @@
         <defName>TribalAmulets_UseAmulet_Addiction</defName>
         <modExtensions>
             <li Class="TribalAmulets.AmuletJobExtension">
-                <messageKey>TribalAmulets_AutoUseMessage_Addiction</messageKey>
+                <messageKey>TribalAmulets_AutoUse_Message_Addiction</messageKey>
             </li>
         </modExtensions>
     </JobDef>
@@ -21,7 +21,7 @@
         <defName>TribalAmulets_UseAmulet_Dependency</defName>
         <modExtensions>
             <li Class="TribalAmulets.AmuletJobExtension">
-                <messageKey>TribalAmulets_AutoUseMessage_Dependency</messageKey>
+                <messageKey>TribalAmulets_AutoUse_Message_Dependency</messageKey>
             </li>
         </modExtensions>
     </JobDef>
@@ -30,7 +30,7 @@
         <defName>TribalAmulets_UseAmulet_Schedule</defName>
         <modExtensions>
             <li Class="TribalAmulets.AmuletJobExtension">
-                <messageKey>TribalAmulets_AutoUseMessage_Schedule</messageKey>
+                <messageKey>TribalAmulets_AutoUse_Message_Schedule</messageKey>
             </li>
         </modExtensions>
     </JobDef>
@@ -39,7 +39,7 @@
         <defName>TribalAmulets_UseAmulet_Recreation</defName>
         <modExtensions>
             <li Class="TribalAmulets.AmuletJobExtension">
-                <messageKey>TribalAmulets_AutoUseMessage_Recreation</messageKey>
+                <messageKey>TribalAmulets_AutoUse_Message_Recreation</messageKey>
             </li>
         </modExtensions>
     </JobDef>
