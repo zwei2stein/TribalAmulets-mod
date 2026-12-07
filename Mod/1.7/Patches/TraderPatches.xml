@@ -60,4 +60,11 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/FactionDef[caravanTraderKinds/li="Caravan_Neolithic_ShamanMerchant"]/caravanTraderKinds</xpath>
+        <value>
+            <li>TribalAmulets_Caravan_AmuletPeddler</li>
+        </value>
+    </Operation>
+
 </Patch>

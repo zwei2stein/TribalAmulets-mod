@@ -1,6 +1,6 @@
 [h1]Tribal Amulets[/h1]
 
-Tribal Amulets that pawns can wear and tap for extra "luck".
+Tribal Amulets that pawns can wear and use for a little extra "luck".
 
 This mod adds several amulets that are available at the Neolithic tech level.
 

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- Amulet peddler: rare refill item, about 20% chance of one. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/TraderKindDef[defName="TribalAmulets_Caravan_AmuletPeddler"]/stockGenerators</xpath>
+        <value>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>OL_SerenSensor_Item</thingDef>
+                <countRange>-3~1</countRange>
+            </li>
+        </value>
+    </Operation>
+
+</Patch>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- Amulet peddler: refill items, 1~2 full refills of the matching amulet. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/TraderKindDef[defName="TribalAmulets_Caravan_AmuletPeddler"]/stockGenerators</xpath>
+        <value>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Mashed_Ashlands_RawXylariaSpores</thingDef>
+                <countRange>12~24</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Mashed_Ashlands_RawTramaRoot</thingDef>
+                <countRange>12~24</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Mashed_Ashlands_RawEmperorParasolMoss</thingDef>
+                <countRange>12~24</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Mashed_Ashlands_RawMarshmerrow</thingDef>
+                <countRange>12~24</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Mashed_Ashlands_RawChillshroom</thingDef>
+                <countRange>12~24</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Mashed_Ashlands_ShalkChitin</thingDef>
+                <countRange>24~48</countRange>
+            </li>
+        </value>
+    </Operation>
+
+</Patch>

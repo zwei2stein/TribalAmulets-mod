@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- Amulet peddler: refill items, 1~2 full refills of the matching amulet. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/TraderKindDef[defName="TribalAmulets_Caravan_AmuletPeddler"]/stockGenerators</xpath>
+        <value>
+            <li Class="StockGenerator_SingleDef" MayRequire="Ludeon.RimWorld.Odyssey">
+                <thingDef>DA_WitchortSkin</thingDef>
+                <countRange>80~160</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>DA_LarpahAntlers</thingDef>
+                <countRange>1~2</countRange>
+            </li>
+        </value>
+    </Operation>
+
+</Patch>

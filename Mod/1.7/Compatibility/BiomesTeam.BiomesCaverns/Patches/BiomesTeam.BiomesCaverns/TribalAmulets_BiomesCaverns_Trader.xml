@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- Amulet peddler buys these refill items. Biomes! Caverns makes them Sellable, so traders can buy them but never sell them. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/TraderKindDef[defName="TribalAmulets_Caravan_AmuletPeddler"]/stockGenerators</xpath>
+        <value>
+            <li Class="StockGenerator_BuySingleDef"><thingDef>BMT_JadeGlints</thingDef></li>
+            <li Class="StockGenerator_BuySingleDef"><thingDef>BMT_AmbrosyxShroom</thingDef></li>
+            <li Class="StockGenerator_BuySingleDef"><thingDef>BMT_StimquillDrug</thingDef></li>
+        </value>
+    </Operation>
+
+</Patch>
