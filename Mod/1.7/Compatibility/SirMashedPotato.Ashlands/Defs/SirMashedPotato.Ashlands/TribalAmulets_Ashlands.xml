@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_XylariaSpores</defName>
         <label>xylaria amulet</label>
-        <description>A small ceremonial pouch filled with dried xylaria spores. Worn around the neck on a cord.\n\nThe wearer can chew a quid of xylaria spores whenever needed, entering a xylaria dream state.\n\nRefilled with xylaria dream spores.</description>
+        <description>A small ceremonial pouch filled with dried xylaria dream spores. Worn around the neck on a cord.\n\nThe wearer can chew a quid of xylaria spores whenever needed, entering a xylaria dream state.\n\nRefilled with xylaria dream spores.</description>
         <descriptionHyperlinks>
             <ThingDef>Mashed_Ashlands_XylariaDreamPowder</ThingDef>
             <ThingDef>Mashed_Ashlands_RawXylariaSpores</ThingDef>

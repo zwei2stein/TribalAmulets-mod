@@ -38,7 +38,7 @@
         <defName>TribalAmulets_Placebo</defName>
         <label>placebo (mojo)</label>
         <labelNoun>a mojo placebo</labelNoun>
-        <description>Chewed a quid from a luck charm amulet. It holds potent mojo.</description>
+        <description>Chewed a quid from a luck charm amulet. The charm holds potent mojo.</description>
         <hediffClass>HediffWithComps</hediffClass>
         <isBad>false</isBad>
         <maxSeverity>1</maxSeverity>

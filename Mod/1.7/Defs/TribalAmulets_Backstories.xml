@@ -113,7 +113,7 @@
         <defName>TribalAmulets_MojoFiend</defName>
         <title>mojo fiend</title>
         <titleShort>fiend</titleShort>
-        <description>It started with a cup of psychite tea at a party thrown by a friend of a friend. A year later, [PAWN_nameDef] would pay any price for a psychite hit, and [PAWN_pronoun] could afford it. [PAWN_pronoun] wore a psychoid amulet under [PAWN_possessive] business suit and pretended it was cultural heritage. In truth, [PAWN_pronoun] just wanted a quid at hand at all times. Eventually [PAWN_possessive] career took a wrong turn and [PAWN_pronoun] ended up on the street. Paying any and every price for the next hit.</description>
+        <description>It started with a cup of psychite tea at a party thrown by a friend of a friend. A year later, [PAWN_nameDef] would pay any price for a psychite hit, and [PAWN_pronoun] could afford it. [PAWN_pronoun] wore a psychoid amulet under [PAWN_possessive] business suit and pretended it was part of [PAWN_possessive] cultural heritage. In truth, [PAWN_pronoun] just wanted a quid at hand at all times. Eventually [PAWN_possessive] career took a wrong turn and [PAWN_pronoun] ended up on the street. Paying any and every price for the next hit.</description>
         <slot>Adulthood</slot>
         <bodyTypeGlobal>Thin</bodyTypeGlobal>
         <skillGains>
