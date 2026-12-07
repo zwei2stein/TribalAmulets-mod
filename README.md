@@ -1,9 +1,13 @@
 
 # Tribal Amulets for RimWorld
 
+![](/Mod/About/Preview.png)
+
 Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TODO>
 
 ## Quick about
+
+![](/Mod/About/ModIcon.png)
 
 ### Infographic
 
