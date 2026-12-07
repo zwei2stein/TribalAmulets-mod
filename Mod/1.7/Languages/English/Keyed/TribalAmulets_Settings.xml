@@ -18,11 +18,11 @@
     <TribalAmulets_Settings_Gizmo>Amulet use gizmo</TribalAmulets_Settings_Gizmo>
 
     <TribalAmulets_Settings_Gizmo_Hidden>Hide the amulet use gizmo</TribalAmulets_Settings_Gizmo_Hidden>
-    <TribalAmulets_Settings_Gizmo_Hidden_Tooltip>Hides the gizmo button for amulet usage. Pawns can still use amulets on their own if that option is enabled. Default: OFF.</TribalAmulets_Settings_Gizmo_Hidden_Tooltip>
+    <TribalAmulets_Settings_Gizmo_Hidden_Tooltip>Hides the amulet use gizmo. Pawns can still use amulets on their own if the Pawn AI setting is on. Default: OFF.</TribalAmulets_Settings_Gizmo_Hidden_Tooltip>
     <TribalAmulets_Settings_Gizmo_HiddenWarning>The gizmo is hidden and pawns do not use amulets on their own.</TribalAmulets_Settings_Gizmo_HiddenWarning>
 
     <TribalAmulets_Settings_Gizmo_Icon>Gizmo icon:</TribalAmulets_Settings_Gizmo_Icon>
-    <TribalAmulets_Settings_Gizmo_Icon_Tooltip>Change gizmo icon to show the amulet, the item used to refill it, or the drug it gives. Falls back to the amulet if the item has no icon. Default: Amulet item.</TribalAmulets_Settings_Gizmo_Icon_Tooltip>
+    <TribalAmulets_Settings_Gizmo_Icon_Tooltip>Changes the gizmo icon to show the amulet, the item used to refill it, or the drug it gives. Falls back to the amulet if there is no such item. Default: Amulet item.</TribalAmulets_Settings_Gizmo_Icon_Tooltip>
     <TribalAmulets_Settings_Gizmo_Icon_Amulet>Amulet item</TribalAmulets_Settings_Gizmo_Icon_Amulet>
     <TribalAmulets_Settings_Gizmo_Icon_RefillItem>Refill item</TribalAmulets_Settings_Gizmo_Icon_RefillItem>
     <TribalAmulets_Settings_Gizmo_Icon_Drug>Drug item</TribalAmulets_Settings_Gizmo_Icon_Drug>

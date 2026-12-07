@@ -4,7 +4,7 @@ Tribal Amulets that pawns can wear and tap for extra "luck".
 
 This mod adds several amulets that are available at the Neolithic tech level.
 
-An amulet is a pouch filled with mojo that can be used to give a pawn a short high or other effect.
+An amulet is a pouch filled with mojo that can be used to give a pawn a high or some other effect.
 
 The effect changes depending on the main ingredient.
 
@@ -14,11 +14,11 @@ The effect changes depending on the main ingredient.
 
 [list]
     [*]Wearable amulets, each a pouch of mojo.
-    [*]Each amulet contains mojo, an herbal or animal ingredient that can be consumed.
+    [*]Mojo is an herbal or animal ingredient that the wearer consumes.
     [*]Produces the drug effect of the mojo inside the amulet.
     [*]Can be refilled with more mojo.
     [*]Pawns can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed.
-    [*]Craftable, and sold mostly by tribal merchants. Rarely a quest reward. Often looted from tribal raiders, who use the combat-boosting ones to get an edge.
+    [*]Craftable and sold mostly by tribal merchants. Rarely a quest reward. Often looted from tribal raiders, who use the combat-boosting ones to get an edge.
     [*]Pawns who are into drugs get a mood boost from wearing them. Pawns who are against drugs dislike wearing them.
 [/list]
 
@@ -78,7 +78,7 @@ Several tribal and mojo-themed backstories.
 [h3]Other mods[/h3]
 
 [list]
-    [*]Tribal Trophies - backstory addictions, and pristine feathers as an amulet crafting material.
+    [*]Tribal Trophies - backstory addictions and pristine feathers as an amulet crafting material.
     [*]Faun xenotype - amulets give a small Nature Connection bonus.
     [*]Combat Extended - yes.
 [/list]

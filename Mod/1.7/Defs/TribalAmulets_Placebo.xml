@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Placebo</defName>
         <label>luck charm amulet</label>
-        <description>A small ceremonial pouch filled with wood shavings. Worn around the neck on a cord.\n\nThe wearer can chew a quid of wood shavings whenever needed, gaining the effects of strong mojo, or so the peddlers swear.\n\nRefilled with wood.</description>
+        <description>A small ceremonial pouch filled with wood shavings. Worn around the neck on a cord.\n\nThe wearer can chew a quid of wood shavings whenever needed, gaining the effects of potent mojo, or so the peddlers swear.\n\nRefilled with wood.</description>
         <descriptionHyperlinks>
             <HediffDef>TribalAmulets_Placebo</HediffDef>
             <ThingDef>WoodLog</ThingDef>

@@ -27,7 +27,7 @@
         <defName>TribalAmulets_AmuletCrafter</defName>
         <title>amulet crafter</title>
         <titleShort>crafter</titleShort>
-        <description>[PAWN_nameDef] was renowned for [PAWN_possessive] mojo pouches. As a skilled leatherworker and herbalist, [PAWN_pronoun] made powerful amulets for many warriors. The warriors of [PAWN_possessive] tribe were unbeatable with the luck [PAWN_possessive] amulets brought them. Many sought [PAWN_possessive] secrets and techniques, but only a chosen few were allowed to learn.</description>
+        <description>[PAWN_nameDef] was renowned for [PAWN_possessive] mojo pouches. As a skilled leatherworker and herbalist, [PAWN_pronoun] made powerful amulets for the warriors of [PAWN_possessive] tribe, who were unbeatable with the luck those amulets brought them. Many sought [PAWN_possessive] secrets and techniques, but only a chosen few were allowed to learn.</description>
         <slot>Adulthood</slot>
         <bodyTypeMale>Male</bodyTypeMale>
         <bodyTypeFemale>Female</bodyTypeFemale>
