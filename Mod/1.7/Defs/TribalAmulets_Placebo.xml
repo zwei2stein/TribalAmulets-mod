@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Placebo</defName>
+        <label>luck charm amulet</label>
+        <description>A small ceremonial pouch filled with wood shavings. Worn around the neck on a cord.\n\nThe wearer can chew a quid of wood shavings whenever needed, gaining the effects of strong mojo, or so the peddlers swear.\n\nRefilled with wood.</description>
+        <descriptionHyperlinks>
+            <HediffDef>TribalAmulets_Placebo</HediffDef>
+            <ThingDef>WoodLog</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(170, 143, 94)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <WoodLog>16</WoodLog>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <hediff>TribalAmulets_Placebo</hediff>
+                <maxCharges>4</maxCharges>
+                <ammoDef>WoodLog</ammoDef>
+                <ammoCountPerCharge>4</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew mojo</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <HediffDef>
+        <defName>TribalAmulets_Placebo</defName>
+        <label>placebo (mojo)</label>
+        <labelNoun>a mojo placebo</labelNoun>
+        <description>Chewed a quid from a luck charm amulet. It holds potent mojo.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <isBad>false</isBad>
+        <maxSeverity>1</maxSeverity>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>2500~60000</disappearsAfterTicks><!-- 1 hour to 1 day -->
+                <showRemainingTime>true</showRemainingTime>
+            </li>
+        </comps>
+        <stages>
+            <li>
+                <capMods>
+                    <li>
+                        <capacity>Consciousness</capacity>
+                        <offset>0.01</offset>
+                    </li>
+                    <li>
+                        <capacity>Moving</capacity>
+                        <offset>0.01</offset>
+                    </li>
+                    <li>
+                        <capacity>Manipulation</capacity>
+                        <offset>0.01</offset>
+                    </li>
+                </capMods>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <ThoughtDef>
+        <defName>TribalAmulets_Placebo</defName>
+        <workerClass>ThoughtWorker_Hediff</workerClass>
+        <hediff>TribalAmulets_Placebo</hediff>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>placebo (mojo)</label>
+                <description>I feel the mojo working.</description>
+                <baseMoodEffect>1</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+</Defs>
