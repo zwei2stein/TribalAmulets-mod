@@ -9,18 +9,18 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TOD
 
 [Infographics as separate page](/Publishing/features.html)
 
-![](/Publishing\features\features_01_generic.png)
-![](/Publishing\features\features_02_vanilla.png)
-![](/Publishing\features\features_03_mod_darkages.png)
-![](/Publishing\features\features_04_mod_biomes_polluted.png)
-![](/Publishing\features\features_05_mod_biomes_prehistoric.png)
-![](/Publishing\features\features_06_mod_biomes_caverns.png)
-![](/Publishing\features\features_07_mod_gulden.png)
-![](/Publishing\features\features_08_mod_ashlands.png)
-![](/Publishing\features\features_09_mod_seren.png)
-![](/Publishing\features\features_10_mod_immortals.png)
-![](/Publishing\features\features_11_mod_mythicages.png)
-![](/Publishing\features\features_12_mod_elders.png)
+![](/Publishing/features/features_01_generic.png)
+![](/Publishing/features/features_02_vanilla.png)
+![](/Publishing/features/features_03_mod_darkages.png)
+![](/Publishing/features/features_04_mod_biomes_polluted.png)
+![](/Publishing/features/features_05_mod_biomes_prehistoric.png)
+![](/Publishing/features/features_06_mod_biomes_caverns.png)
+![](/Publishing/features/features_07_mod_gulden.png)
+![](/Publishing/features/features_08_mod_ashlands.png)
+![](/Publishing/features/features_09_mod_seren.png)
+![](/Publishing/features/features_10_mod_immortals.png)
+![](/Publishing/features/features_11_mod_mythicages.png)
+![](/Publishing/features/features_12_mod_elders.png)
 
 ### Steam mod page info
 
