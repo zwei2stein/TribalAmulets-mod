@@ -7,11 +7,11 @@
         body { width: 950px; margin: 0; padding: 20px; font-family: 'Segoe UI', sans-serif; background: #f8f4e8; color: #3a3a3a; }        .header h1 { margin: 0; font-size: 2.5em; color: #8b4513; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
         .requirements span { display: inline-block; margin: 0 10px; padding: 4px 12px; background: rgba(255,255,255,0.6); border-radius: 4px; border: 1px solid #b89860; }
         .section { margin-bottom: 40px; }
-        .section h2 { margin: 0 0 10px 0; font-size: 1.4em; color: #8b4513; }
+        .section h2 { margin: 0 0 10px 0; font-size: 2em; color: #8b4513; }
         .tier-item span { font-size: 0.9em; color: #5a4a3a; }
         .crafting-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.88em; border: 2px solid #b89860;
             border-radius: 8px; }
-        .crafting-table th { text-align: left; padding: 12px 12px; color: #8b4513; font-weight: 600; background: #e8d8b0; border-bottom: 2px solid #b89860; }
+        .crafting-table th { text-align: left; padding: 12px 12px; color: #8b4513; font-size: 1.25em; font-weight: 600; background: #e8d8b0; border-bottom: 2px solid #b89860; }
         .crafting-table td { padding: 10px 12px; border-bottom: 1px solid #d0b890; }
         .crafting-table tr:last-child td { border-bottom: none; }
         .crafting-table tr:nth-child(even) { background: rgba(248,244,232,0.8); }
@@ -58,6 +58,7 @@
         /* Soft glow in the pouch color (colorTwo, set per row as --c2). */
         .crafting-table .col-graphic svg.amulet-icon { filter: drop-shadow(0 0 3px rgba(var(--c2), 0.9)) drop-shadow(0 0 9px rgba(var(--c2), 0.6)); }
         .crafting-table .col-name { width: 150px; }
+        td.col-name strong { font-size: 1.5em; }
         .crafting-table .col-costs { width: 250px; }
         .crafting-table .col-costs > small { display: block; margin-top: 2px; }
         .cost-row { align-items: flex-start; }
@@ -68,6 +69,9 @@
         .refill > small { color: #8b4513; font-weight: 600; }
         .crafting-table tbody td.col-graphic { box-shadow: inset 5px 0 0 rgb(var(--c2)); }
         .crafting-table tbody td.col-features { box-shadow: inset -5px 0 0 rgb(var(--c2)); }
+        /* Gentium Book Basic Regular (SIL OFL, see Assets/Fonts) for headings, titles and badges. */
+        @font-face { font-family: 'Gentium Book Basic'; font-style: normal; font-weight: 400; font-display: swap; src: local('Gentium Book Basic'), local('GentiumBookBasic'), url('./Assets/Fonts/gentium-book-basic-latin-400-normal.woff2') format('woff2'); }
+        .section h2, .crafting-table th, .crafting-table .col-name strong, .crafting-table .col-name small { font-family: 'Gentium Book Basic Regular', Georgia, serif; font-weight: normal }
         .stat-icon { display: inline-block; width: 16px; height: 16px; background-size: contain; background-repeat: no-repeat; background-position: center; vertical-align: -3px; margin-right: 3px; }
     </style>
 </head>
@@ -101,6 +105,12 @@
     <filter id="tint-TribalAmulets_Amulet_Psilocap" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
         <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletC_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
         <feColorMatrix in="mask" type="matrix" values="-0.349 -0.341 0 0 1  -0.522 -0.631 0 0 1  -0.698 -0.388 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
+    <!-- luck charm amulet: cord (166, 122, 77), pouch colorTwo (170, 143, 94). -->
+    <filter id="tint-TribalAmulets_Amulet_Placebo" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.333 0 0 1  -0.522 -0.439 0 0 1  -0.698 -0.631 0 0 1  0 0 0 0 1" result="tint"/>
         <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
     </filter>
     <!-- witchort amulet: cord (166, 122, 77), pouch colorTwo (168, 190, 248). -->
@@ -352,6 +362,27 @@
                     <li class="stat-neutral">2% chance of an inspiration, 1% chance of a catatonic breakdown</li>
                     <li class="stat-neutral">Lasts about 7 hours</li>
                     <li class="stat-neutral">Overdose possible</li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="--c2: 170, 143, 94;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_Placebo)"/></svg></td>
+            <td class="col-name"><strong>Luck Charm</strong></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">16</span><span class="cost-icon" style="background-image: url('./Assets/Icons/WoodLog_b.png');"></span><span class="cost-material-name">Wood</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">if Tribal Trophies</span></span></div>
+                <div class="refill"><small>Charges: 4 quids, Refill:</small><div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/WoodLog_b.png');"></span><span class="cost-material-name">Wood <span class="cost-note">per quid</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">Mood +1 (placebo (mojo))</li>
+                    <li class="stat-positive">+1% Consciousness</li>
+                    <li class="stat-positive">+1% Moving</li>
+                    <li class="stat-positive">+1% Manipulation</li>
+                    <li class="stat-neutral">Lasts 1 hour to 1 day</li>
+                    <li class="stat-neutral">NPCs chew it in combat</li>
                 </ul>
             </td>
         </tr>
