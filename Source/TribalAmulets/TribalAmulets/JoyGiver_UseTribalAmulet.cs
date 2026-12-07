@@ -58,7 +58,7 @@ namespace TribalAmulets
             CompTribalAmulet found = null;
             foreach (var amulet in tmpAmulets)
             {
-                if (CanUseForJoy(pawn, amulet.Drug))
+                if (amulet.Drug != null && CanUseForJoy(pawn, amulet.Drug))
                 {
                     found = amulet;
                     break;

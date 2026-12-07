@@ -8,6 +8,8 @@ namespace TribalAmulets
     {
         public ThingDef drug;
 
+        public HediffDef hediff; //Direct alternative to drug
+
         public CompProperties_TribalAmulet()
         {
             baseReloadTicks = 60;
@@ -42,8 +44,11 @@ namespace TribalAmulets
             foreach (var error in base.ConfigErrors(parentDef))
                 yield return error;
  
-            if (drug == null)
-                yield return "drug is null";
+            if (drug == null && hediff == null)
+                yield return "needs a drug or a hediff";
+
+            if (drug != null && hediff != null)
+                yield return "has both a drug and a hediff, set only one";
  
             if (drug is { IsIngestible: false })
                 yield return $"drug {drug.defName} is not ingestible";

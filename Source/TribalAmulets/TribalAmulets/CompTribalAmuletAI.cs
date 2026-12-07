@@ -60,7 +60,7 @@ namespace TribalAmulets
             if (!InDanger(wearer))
                 return false;
 
-            return wearer.CanTakeDrug(AmuletComp.Drug);
+            return AmuletComp.Drug == null || wearer.CanTakeDrug(AmuletComp.Drug);
         }
 
         // Copy of vanilla JobGiver_TakeCombatEnhancingDrug

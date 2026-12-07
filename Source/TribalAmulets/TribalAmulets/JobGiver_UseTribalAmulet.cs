@@ -33,7 +33,7 @@ namespace TribalAmulets
 
             foreach (var amulet in tmpAmulets)
             {
-                if (!amulet.Drug.IsDrug)
+                if (amulet.Drug is not { IsDrug: true })
                     continue;
 
                 var chemical = amulet.Drug.GetCompProperties<CompProperties_Drug>()?.chemical;
@@ -58,7 +58,7 @@ namespace TribalAmulets
 
             foreach (var amulet in tmpAmulets)
             {
-                if (pawn.drugs.ShouldTryToTakeScheduledNow(amulet.Drug))
+                if (amulet.Drug != null && pawn.drugs.ShouldTryToTakeScheduledNow(amulet.Drug))
                 {
                     jobDef = TribalAmuletsDefOf.TribalAmulets_UseAmulet_Schedule;
                     return amulet;

@@ -5,7 +5,7 @@
         <defName>TribalAmulets_MojoGatherer</defName>
         <title>mojo gatherer</title>
         <titleShort>gatherer</titleShort>
-        <description>[PAWN_nameDef] began training as a shaman and learned all about mojo: which herbs, mushrooms and animal parts were potent. [PAWN_possessive] training was cut short, but [PAWN_pronoun] learned enough to become a valued gatherer for [PAWN_possessive] tribe. Though only a child, [PAWN_pronoun] brought home plenty of potent mojo.</description>
+        <description>[PAWN_nameDef] began training as a shaman and learned all about mojo: which herbs, mushrooms and animal parts were potent. [PAWN_possessive] training was cut short, but [PAWN_pronoun] learned enough to become a valued gatherer for [PAWN_possessive] tribe. Though only a child, [PAWN_pronoun] brought home plenty of mojo.</description>
         <slot>Childhood</slot>
         <skillGains>
             <Plants>3</Plants>
@@ -67,6 +67,7 @@
             <TribalAmulets_Amulet_Smokeleaf>1</TribalAmulets_Amulet_Smokeleaf>
             <TribalAmulets_Amulet_Psychoid>1</TribalAmulets_Amulet_Psychoid>
             <TribalAmulets_Amulet_Psilocap MayRequire="Ludeon.RimWorld.Odyssey">1</TribalAmulets_Amulet_Psilocap>
+            <TribalAmulets_Amulet_Placebo>1</TribalAmulets_Amulet_Placebo>
         </possessions>
     </BackstoryDef>
 
@@ -112,7 +113,7 @@
         <defName>TribalAmulets_MojoFiend</defName>
         <title>mojo fiend</title>
         <titleShort>fiend</titleShort>
-        <description>It started with a cup of psychite tea at a party thrown by a friend of a friend. A year later, [PAWN_nameDef] would pay any price for a psychite hit, and [PAWN_pronoun] could afford it. [PAWN_pronoun] wore a psychoid amulet under [PAWN_possessive] business suit and pretended it was a cultural heritage. In truth, [PAWN_pronoun] just wanted a quid at hand at all times. Eventually [PAWN_possessive] career took a wrong turn and [PAWN_pronoun] ended up on the street. Paying any and every price for the next hit.</description>
+        <description>It started with a cup of psychite tea at a party thrown by a friend of a friend. A year later, [PAWN_nameDef] would pay any price for a psychite hit, and [PAWN_pronoun] could afford it. [PAWN_pronoun] wore a psychoid amulet under [PAWN_possessive] business suit and pretended it was cultural heritage. In truth, [PAWN_pronoun] just wanted a quid at hand at all times. Eventually [PAWN_possessive] career took a wrong turn and [PAWN_pronoun] ended up on the street. Paying any and every price for the next hit.</description>
         <slot>Adulthood</slot>
         <bodyTypeGlobal>Thin</bodyTypeGlobal>
         <skillGains>

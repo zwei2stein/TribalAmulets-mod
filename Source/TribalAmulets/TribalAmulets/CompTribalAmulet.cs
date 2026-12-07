@@ -20,9 +20,12 @@ namespace TribalAmulets
 
         public CompProperties_TribalAmulet AmuletProps => (CompProperties_TribalAmulet)props;
 
+        // Null for amulets that give a hediff directly.
         public ThingDef Drug => AmuletProps.drug;
 
-        public bool CanTakeDose => RemainingCharges > 0 && Drug != null;
+        public HediffDef DoseHediff => AmuletProps.hediff;
+
+        public bool CanTakeDose => RemainingCharges > 0 && (Drug != null || DoseHediff != null);
 
         public Verb AmuletVerb
         {
@@ -57,14 +60,21 @@ namespace TribalAmulets
 
         public void TakeDose(Pawn pawn)
         {
-            var dose = ThingMaker.MakeThing(Drug, GenStuff.DefaultStuffFor(Drug));
-            dose.Ingested(pawn, 0f);
-            if (!dose.Destroyed)
-                dose.Destroy();
+            if (Drug != null)
+            {
+                var dose = ThingMaker.MakeThing(Drug, GenStuff.DefaultStuffFor(Drug));
+                dose.Ingested(pawn, 0f);
+                if (!dose.Destroyed)
+                    dose.Destroy();
 
-            var sound = Drug.ingestible?.ingestSound;
-            if (sound is { sustain: false } && pawn.Spawned)
-                sound.PlayOneShot(new TargetInfo(pawn.Position, pawn.Map));
+                var sound = Drug.ingestible?.ingestSound;
+                if (sound is { sustain: false } && pawn.Spawned)
+                    sound.PlayOneShot(new TargetInfo(pawn.Position, pawn.Map));
+            }
+            else
+            {
+                pawn.health.AddHediff(DoseHediff);
+            }
 
             lastDoseTick = Find.TickManager.TicksGame;
             UsedOnce();
