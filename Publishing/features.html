@@ -72,6 +72,8 @@
         /* Gentium Book Basic Regular (SIL OFL, see Assets/Fonts) for headings, titles and badges. */
         @font-face { font-family: 'Gentium Book Basic'; font-style: normal; font-weight: 400; font-display: swap; src: local('Gentium Book Basic'), local('GentiumBookBasic'), url('./Assets/Fonts/gentium-book-basic-latin-400-normal.woff2') format('woff2'); }
         .section h2, .crafting-table th, .crafting-table .col-name strong, .crafting-table .col-name small { font-family: 'Gentium Book Basic Regular', Georgia, serif; font-weight: normal }
+        /* Empty frame with the tables' rawhide look (border and stitching), for any content. */
+        .rawhide-frame { min-height: 160px; padding: 16px 20px; box-sizing: border-box; }
         .stat-icon { display: inline-block; width: 16px; height: 16px; background-size: contain; background-repeat: no-repeat; background-position: center; vertical-align: -3px; margin-right: 3px; }
     </style>
 </head>
@@ -252,6 +254,8 @@
         <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
     </filter>
 </svg>
+
+<div class="section rawhide-frame"></div>
 
 <div class="section">
     <table class="crafting-table">
