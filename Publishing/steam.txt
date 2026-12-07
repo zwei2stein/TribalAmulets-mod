@@ -13,8 +13,8 @@ The effect changes depending on the main ingredient.
 [h3]Tribal Amulets[/h3]
 
 [list]
-    [*]Wearable amulet with mojo pouch.
-    [*]Each amulet contains mojo, an herbal or animal essence that can be consumed.
+    [*]Wearable amulets, each a pouch of mojo.
+    [*]Each amulet contains mojo, an herbal or animal ingredient that can be consumed.
     [*]Produces the drug effect of the mojo inside the amulet.
     [*]Can be refilled with more mojo.
     [*]Pawns can use amulets on their own if they have a reason: an addiction, a chemical dependency, a scheduled dose, or recreation. This includes pawns resting in bed.
@@ -22,12 +22,27 @@ The effect changes depending on the main ingredient.
     [*]Pawns who are into drugs get a mood boost from wearing them. Pawns who are against drugs dislike wearing them.
 [/list]
 
+[img=https://i.imgur.com/sQI9hUs.png]
+
 [h3]Mojo[/h3]
 
 [list]
     [*]Smokeleaf
     [*]Psychoid
     [*]Psilocap (with Odyssey)
+    [*]Luck Charm
+[/list]
+
+[img=https://i.imgur.com/lcLFVZ4.png]
+
+[h3]Bonus[/h3]
+
+Several tribal and mojo-themed backstories.
+
+[h3]Known issues[/h3]
+
+[list]
+    [*]Pawns in caravans cannot use amulets.
 [/list]
 
 [hr][/hr]
@@ -46,13 +61,26 @@ The effect changes depending on the main ingredient.
     [*]Seren - Seren, from Stardust [Biotech Fork]
     [*]Mortalis - Immortals
     [*]Healmoss, Scarodon, Hellboar, Harpeagle Feather, Sivatherium - Mythic Ages: Megafauna Bestiary
-    [*]Anima - Elders Faction (Continued)
+    [*]Anima Smoke, Anima Brew - Elders Faction (Continued)
 [/list]
 
-[h3]CE[/h3]
+[img=https://i.imgur.com/cpsBgzc.png]
+[img=https://i.imgur.com/hEhWJcX.png]
+[img=https://i.imgur.com/sFbGDFe.png]
+[img=https://i.imgur.com/rTY7ghL.png]
+[img=https://i.imgur.com/VbRGoFv.png]
+[img=https://i.imgur.com/yQz7tpf.png]
+[img=https://i.imgur.com/MfHTxVY.png]
+[img=https://i.imgur.com/6zWc5Yz.png]
+[img=https://i.imgur.com/Cfo2zYr.png]
+[img=https://i.imgur.com/EgGTJ8M.png]
+
+[h3]Other mods[/h3]
 
 [list]
-    [*]Yes
+    [*]Tribal Trophies - backstory addictions, and pristine feathers as an amulet crafting material.
+    [*]Faun xenotype - amulets give a small Nature Connection bonus.
+    [*]Combat Extended - yes.
 [/list]
 
 [hr][/hr]
