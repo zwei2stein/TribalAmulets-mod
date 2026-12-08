@@ -12,4 +12,25 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="BMT_GastroToad"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="BMT_GastroToad"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="BMT_GastroToad"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="BMT_GastroToad"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
 </Patch>

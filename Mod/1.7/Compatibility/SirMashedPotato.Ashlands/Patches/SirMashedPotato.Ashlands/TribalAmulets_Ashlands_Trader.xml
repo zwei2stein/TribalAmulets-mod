@@ -32,4 +32,25 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="Mashed_Ashlands_Shalk"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="Mashed_Ashlands_Shalk"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="Mashed_Ashlands_Shalk"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="Mashed_Ashlands_Shalk"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
 </Patch>

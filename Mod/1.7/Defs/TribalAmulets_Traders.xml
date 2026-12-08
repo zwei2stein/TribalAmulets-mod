@@ -73,6 +73,20 @@
                 <countRange>1~2</countRange>
             </li>
 
+            <li Class="StockGenerator_Animals">
+                <tradeTagsSell>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </tradeTagsSell>
+                <tradeTagsBuy>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </tradeTagsBuy>
+                <createMatingPair>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </createMatingPair>
+                <kindCountRange>1~2</kindCountRange>
+                <countRange>2~3</countRange>
+            </li>
+
             <!-- Buying -->
             <li Class="StockGenerator_BuyExpensiveSimple" />
             <li Class="StockGenerator_BuyTradeTag"><tag>UtilitySpecial</tag></li>

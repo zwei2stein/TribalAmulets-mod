@@ -28,4 +28,113 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="MA_Scarodon"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="MA_Scarodon"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Scarodon"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Scarodon"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- Amulet peddler mojo animal, hellboar: hellboar liver. Skipped if the def is missing. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="MA_Hellboar"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="MA_Hellboar"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Hellboar"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Hellboar"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- Amulet peddler mojo animal, sivatherium: horns. Skipped if the def is missing. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="MA_Sivatherium"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="MA_Sivatherium"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Sivatherium"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Sivatherium"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- Amulet peddler mojo animal, deermoss: healmoss fiber, shearing. Skipped if the def is missing. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="MA_Deermoss"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="MA_Deermoss"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Deermoss"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Deermoss"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- Amulet peddler mojo animal, harpeagle: feathers. Skipped if the def is missing. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="MA_Harpeagle"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="MA_Harpeagle"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Harpeagle"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="MA_Harpeagle"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
 </Patch>

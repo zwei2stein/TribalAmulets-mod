@@ -16,4 +16,47 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="DA_Witchort"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="DA_Witchort"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="DA_Witchort"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="DA_Witchort"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- Amulet peddler mojo animal, red-horned larpah: antlers, males only. Skipped if the def is missing. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="DA_RedhornedLarpah"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/ThingDef[defName="DA_RedhornedLarpah"]/tradeTags</xpath>
+            <match Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="DA_RedhornedLarpah"]/tradeTags</xpath>
+                <value>
+                    <li>TribalAmulets_MojoAnimal</li>
+                </value>
+            </match>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="DA_RedhornedLarpah"]</xpath>
+                <value>
+                    <tradeTags>
+                        <li>TribalAmulets_MojoAnimal</li>
+                    </tradeTags>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
 </Patch>
