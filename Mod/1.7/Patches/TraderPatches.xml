@@ -61,7 +61,7 @@
     </Operation>
 
     <Operation Class="PatchOperationAdd">
-        <xpath>/Defs/FactionDef[caravanTraderKinds/li="Caravan_Neolithic_ShamanMerchant"]/caravanTraderKinds</xpath>
+        <xpath>/Defs/FactionDef[caravanTraderKinds/li[contains(., "ShamanMerchant")] and not(caravanTraderKinds/li="TribalAmulets_Caravan_AmuletPeddler")]/caravanTraderKinds</xpath>
         <value>
             <li>TribalAmulets_Caravan_AmuletPeddler</li>
         </value>
