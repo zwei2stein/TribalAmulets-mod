@@ -39,8 +39,8 @@ The effect changes depending on the main ingredient.
 
 [list]
     [*]Several tribal and mojo-themed backstories.
-    [*]Amulet peddler merchant caravan that sells amulets and refill mojo
-    [*]Mojo gathering site (with Ideology)
+    [*]Amulet peddler, a rare tribal caravan that sells amulets and refill mojo.
+    [*]Mojo gathering work site (with Ideology), a tribal camp you can raid for mojo.
 [/list]
 
 [h3]Known issues[/h3]
@@ -56,7 +56,7 @@ The effect changes depending on the main ingredient.
 [h3]Bonus amulets with mojo from[/h3]
 
 [list]
-    [*]Witchort (with Odyssey), Larpah - Dark Ages : Beasts and Monsters
+    [*]Witchort (with Odyssey), Larpah - Dark Ages: Beasts and Monsters
     [*]Bufo Bile - Biomes! Polluted Lands
     [*]Ephedra - Biomes! Prehistoric
     [*]Jade Glint, Ambrosyx, Stimquill - Biomes! Caverns

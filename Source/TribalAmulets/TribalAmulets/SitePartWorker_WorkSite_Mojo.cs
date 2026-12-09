@@ -154,13 +154,25 @@ namespace TribalAmulets
         {
             while (count > 0)
             {
-                var stuff = thingDef.MadeFromStuff ? GenStuff.RandomStuffByCommonalityFor(thingDef) : null;
-                var thing = ThingMaker.MakeThing(thingDef, stuff);
+                var thing = ThingMaker.MakeThing(thingDef, StuffFor(thingDef));
                 thing.stackCount = Mathf.Min(count, thingDef.stackLimit);
                 lootThings.Add(new ThingDefCount(thingDef, thing.stackCount));
                 count -= thing.stackCount;
                 sitePart.things.TryAdd(thing);
             }
+        }
+
+        // Same as vanilla trader
+        private static ThingDef? StuffFor(ThingDef thingDef)
+        {
+            if (!thingDef.MadeFromStuff)
+                return null;
+
+            if (GenStuff.AllowedStuffsFor(thingDef, checkAllowedInStuffGeneration: true)
+                .TryRandomElementByWeight(candidate => candidate.stuffProps.commonality, out var stuff))
+                return stuff;
+
+            return GenStuff.RandomStuffByCommonalityFor(thingDef);
         }
     }
 }

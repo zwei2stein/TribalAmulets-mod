@@ -9,7 +9,7 @@
    id="svg1"
    sodipodi:docname="amulet.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
-   inkscape:export-filename="TribalAmulet.png"
+   inkscape:export-filename="TribalAmuletB.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
    inkscape:export-batch-name="amulet"
@@ -37,7 +37,7 @@
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g173"
+     inkscape:current-layer="g98"
      showguides="false" />
   <defs
      id="defs1">
@@ -1018,7 +1018,7 @@
      inkscape:groupmode="layer"
      id="g4"
      inkscape:label="TribalAmuletA"
-     style="display:inline">
+     style="display:none">
     <g
        id="g40-16-3"
        style="display:inline"
@@ -1320,7 +1320,7 @@
     <g
        id="g58"
        style="display:inline;stroke-width:2.06073;stroke-dasharray:none"
-       transform="matrix(0.20539067,0.12120415,0.15862057,-0.22743916,4.3437387,29.634235)">
+       transform="matrix(0.23652404,0.03053114,0.05624201,-0.27152512,7.0659326,32.53922)">
       <path
          id="path56"
          style="display:inline;fill:url(#linearGradient121);stroke:#000000;stroke-width:2.06073;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
@@ -1340,7 +1340,7 @@
     <g
        id="g64"
        style="display:inline;stroke-width:1.82885;stroke-dasharray:none"
-       transform="matrix(0.26658423,-0.01577898,-0.00776358,-0.31358625,1.3079092,28.476487)">
+       transform="matrix(0.26658423,-0.01577898,-0.00776358,-0.31358625,0.88600161,27.582044)">
       <path
          id="path62"
          style="display:inline;fill:url(#linearGradient123);stroke:#000000;stroke-width:1.82885;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
@@ -1498,7 +1498,7 @@
     <g
        id="g61"
        style="display:inline;stroke-width:2.06073;stroke-dasharray:none"
-       transform="matrix(-0.22800303,-0.06993135,0.0609809,-0.27050026,29.48322,27.827774)">
+       transform="matrix(0.23092802,0.05956531,0.08940982,-0.26247847,20.293149,26.077954)">
       <path
          id="path59"
          style="display:inline;fill:url(#linearGradient114);stroke:#000000;stroke-width:2.06073;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
@@ -1583,7 +1583,7 @@
      inkscape:groupmode="layer"
      id="g173"
      inkscape:label="TribalAmuletC"
-     style="display:inline">
+     style="display:none">
     <g
        id="g131"
        style="display:inline"
@@ -1639,7 +1639,7 @@
        transform="translate(-0.17974945,1.909549)" />
     <path
        style="display:inline;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:url(#linearGradient209);stroke-width:1.32292;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
-       d="M 13.415009,6.2070056 C 11.209018,6.4346832 7.8610196,4.9442292 6.797037,6.8900383 4.771532,10.594277 3.9432886,15.923736 6.1256362,19.537794 7.782782,22.282097 12.496766,22.346461 15.560557,21.402791 20.196135,19.975 24.919284,17.130798 27.424756,12.977513 29.334416,9.8118976 30.579784,3.6560205 27.333566,1.8868425 23.400509,-0.25666069 18.80167,4.6187036 14.523767,5.9465166 14.161183,6.0590587 13.784595,6.1201759 13.415009,6.2070056"
+       d="M 13.415009,6.2070056 C 11.209018,6.4346832 7.8610196,4.9442293 6.797037,6.8900383 4.771532,10.594277 3.9432887,15.923736 6.1256362,19.537794 7.782782,22.282096 12.496766,22.34646 15.560557,21.402791 20.196135,19.975 24.919284,17.130798 27.424756,12.977513 29.334416,9.8118976 30.579784,3.6560205 27.333566,1.8868425 23.400509,-0.25666069 18.80167,4.6187036 14.523767,5.9465166 14.161183,6.0590587 13.784595,6.1201759 13.415009,6.2070056"
        id="path144"
        inkscape:linked-fill="path2"
        inkscape:path-effect="#path-effect176"
@@ -1883,7 +1883,7 @@
      inkscape:groupmode="layer"
      id="layer1"
      inkscape:label="TribalAmuletA_m"
-     style="display:inline">
+     style="display:none">
     <rect
        style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        id="rect49"
@@ -1920,7 +1920,7 @@
      inkscape:groupmode="layer"
      id="g130"
      inkscape:label="TribalAmuletB_m"
-     style="display:inline">
+     style="display:none">
     <rect
        style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        id="rect127"
@@ -1958,7 +1958,7 @@
      inkscape:groupmode="layer"
      id="g212"
      inkscape:label="TribalAmuletC_m"
-     style="display:inline">
+     style="display:none">
     <rect
        style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        id="rect209"
