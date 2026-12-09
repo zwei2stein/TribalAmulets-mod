@@ -10,13 +10,16 @@ namespace TribalAmulets
     public class SitePartWorker_WorkSite_Mojo : SitePartWorker_WorkSite
     {
         private static readonly WorkSiteMojoExtension DefaultExtension = new WorkSiteMojoExtension();
-        
+
         private const int LootDescriptionKinds = 3;
 
         // Cached mojo and amulets.
         private static List<ThingDef>? mojoDefs;
         private static Dictionary<ThingDef, List<ThingDef>>? amuletsByMojo;
         private static bool? anyFactionDefCanOwn;
+
+        // all the mojo minus the excluded mojo
+        private List<ThingDef>? availableMojo;
 
         private WorkSiteMojoExtension Extension => def.GetModExtension<WorkSiteMojoExtension>() ?? DefaultExtension;
 
@@ -32,6 +35,19 @@ namespace TribalAmulets
                 if (mojoDefs == null)
                     BuildMojoCache();
                 return mojoDefs!;
+            }
+        }
+
+        private List<ThingDef> AvailableMojo
+        {
+            get
+            {
+                if (availableMojo == null)
+                {
+                    var excluded = Extension.excludedMojo;
+                    availableMojo = MojoDefs.Where(mojo => excluded == null || !excluded.Contains(mojo)).ToList();
+                }
+                return availableMojo;
             }
         }
 
@@ -72,12 +88,12 @@ namespace TribalAmulets
 
         public override bool CanSpawnOn(PlanetTile tile)
         {
-            return MojoDefs.Count > 0 && AnyFactionDefCanOwn();
+            return AvailableMojo.Count > 0 && AnyFactionDefCanOwn();
         }
 
         public override IEnumerable<CampLootThingStruct> LootThings(PlanetTile tile)
         {
-            foreach (var mojo in MojoDefs)
+            foreach (var mojo in AvailableMojo)
                 yield return new CampLootThingStruct { thing = mojo, weight = 1f };
         }
 
@@ -88,10 +104,10 @@ namespace TribalAmulets
             sitePart.things = new ThingOwner<Thing>(sitePart);
             sitePart.things.dontTickContents = true;
 
-            var kindCount = Mathf.Min(extension.mojoKindsRange.RandomInRange, MojoDefs.Count);
+            var kindCount = Mathf.Min(extension.mojoKindsRange.RandomInRange, AvailableMojo.Count);
             if (kindCount > 0)
             {
-                var chosenMojo = MojoDefs.InRandomOrder().Take(kindCount).ToList();
+                var chosenMojo = AvailableMojo.InRandomOrder().Take(kindCount).ToList();
 
                 var budget = PointsMarketValue.Evaluate(PointsMarketValue.Evaluate(sitePart.parms.threatPoints));
                 var valuePerKind = budget / kindCount;

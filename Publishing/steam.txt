@@ -37,7 +37,11 @@ The effect changes depending on the main ingredient.
 
 [h3]Bonus[/h3]
 
-Several tribal and mojo-themed backstories.
+[list]
+    [*]Several tribal and mojo-themed backstories.
+    [*]Amulet peddler merchant caravan that sells amulets and refill mojo
+    [*]Mojo gathering site (with Ideology)
+[/list]
 
 [h3]Known issues[/h3]
 

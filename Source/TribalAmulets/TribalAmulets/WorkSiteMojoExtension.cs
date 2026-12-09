@@ -10,6 +10,8 @@ namespace TribalAmulets
         public float amuletChance = 0.75f;
         public IntRange amuletCountRange = new IntRange(1, 3);
 
+        public List<ThingDef>? excludedMojo;
+
         public List<PreceptDef>? disallowedPrecepts;
 
         public override IEnumerable<string> ConfigErrors()

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-    
+
     <PawnGroupKindDef>
         <defName>TribalAmulets_MojoGatherers</defName>
         <workerClass>PawnGroupKindWorker_Normal</workerClass>
@@ -32,6 +32,9 @@
                 <mojoKindsRange>3~6</mojoKindsRange>
                 <amuletChance>0.75</amuletChance>
                 <amuletCountRange>1~3</amuletCountRange>
+                <excludedMojo>
+                    <li>WoodLog</li>
+                </excludedMojo>
                 <disallowedPrecepts>
                     <li>DrugUse_Prohibited</li>
                 </disallowedPrecepts>
