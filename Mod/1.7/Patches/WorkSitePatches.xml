@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/FactionDef[pawnGroupMakers/li[kindDef="Farmers"]/options/Tribal_Farmer]/pawnGroupMakers</xpath>
+        <value>
+            <li MayRequire="Ludeon.RimWorld.Ideology">
+                <kindDef>TribalAmulets_MojoGatherers</kindDef>
+                <commonality>1</commonality>
+                <options>
+                    <Tribal_Farmer>1</Tribal_Farmer>
+                    <Tribal_Hunter>1</Tribal_Hunter>
+                </options>
+            </li>
+        </value>
+    </Operation>
+
+</Patch>

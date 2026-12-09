@@ -20,7 +20,9 @@ namespace TribalAmulets
         public static JobDef TribalAmulets_UseAmulet_Schedule;
         public static JobDef TribalAmulets_UseAmulet_Recreation;
         public static JobDef TribalAmulets_UseAmulet_Manual;
-        
+
+        public static PawnGroupKindDef TribalAmulets_MojoGatherers;
+
         static TribalAmuletsDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(TribalAmuletsDefOf));

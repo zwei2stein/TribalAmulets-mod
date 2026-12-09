@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    
+    <PawnGroupKindDef>
+        <defName>TribalAmulets_MojoGatherers</defName>
+        <workerClass>PawnGroupKindWorker_Normal</workerClass>
+    </PawnGroupKindDef>
+
+    <SitePartDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>TribalAmulets_WorkSite_Mojo</defName>
+        <label>mojo gathering work site</label>
+        <description>A small tribal camp where gatherers dry, powder and otherwise prepare mojo for their amulets. This camp will move on in time. Until then, you can raid it if you wish.</description>
+        <workerClass>TribalAmulets.SitePartWorker_WorkSite_Mojo</workerClass>
+        <siteTexture>World/WorldObjects/Sites/Outpost</siteTexture>
+        <expandingIconTexture>World/WorldObjects/Expanding/Sites/TribalAmulets_MojoWorkSite</expandingIconTexture>
+        <applyFactionColorToSiteTexture>true</applyFactionColorToSiteTexture>
+        <showFactionInInspectString>true</showFactionInInspectString>
+        <requiresFaction>true</requiresFaction>
+        <approachOrderString>Attack {0}</approachOrderString>
+        <approachingReportString>Attacking {0}.</approachingReportString>
+        <arrivedLetter>There is a neutral camp in this area.</arrivedLetter>
+        <arrivedLetterDef>NeutralEvent</arrivedLetterDef>
+        <wantsThreatPoints>true</wantsThreatPoints>
+        <minThreatPoints>350</minThreatPoints>
+        <gravShipsCanLandOn>true</gravShipsCanLandOn>
+        <selectionWeight>1</selectionWeight>
+        <tags>
+            <li>WorkSite</li>
+        </tags>
+        <modExtensions>
+            <li Class="TribalAmulets.WorkSiteMojoExtension">
+                <mojoKindsRange>3~6</mojoKindsRange>
+                <amuletChance>0.75</amuletChance>
+                <amuletCountRange>1~3</amuletCountRange>
+                <disallowedPrecepts>
+                    <li>DrugUse_Prohibited</li>
+                </disallowedPrecepts>
+            </li>
+        </modExtensions>
+    </SitePartDef>
+
+    <GenStepDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>TribalAmulets_WorkSite_Mojo_Outpost</defName>
+        <linkWithSite>TribalAmulets_WorkSite_Mojo</linkWithSite>
+        <order>400</order>
+        <genStep Class="GenStep_Outpost">
+            <allowGeneratingThronerooms>false</allowGeneratingThronerooms>
+            <settlementDontGeneratePawns>true</settlementDontGeneratePawns>
+            <allowGeneratingFarms>false</allowGeneratingFarms>
+            <generateLoot>false</generateLoot>
+        </genStep>
+    </GenStepDef>
+
+    <GenStepDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>TribalAmulets_WorkSite_Mojo_Stash</defName>
+        <linkWithSite>TribalAmulets_WorkSite_Mojo</linkWithSite>
+        <order>405</order>
+        <genStep Class="GenStep_WorkSiteStash">
+            <count>1</count>
+            <nearMapCenter>true</nearMapCenter>
+            <symbolName>TribalAmulets_WorkSite_mojo</symbolName>
+        </genStep>
+    </GenStepDef>
+
+    <GenStepDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>TribalAmulets_WorkSite_Mojo_Pawns</defName>
+        <linkWithSite>TribalAmulets_WorkSite_Mojo</linkWithSite>
+        <order>406</order>
+        <genStep Class="GenStep_WorkSitePawns" />
+    </GenStepDef>
+
+    <GenStepDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>TribalAmulets_WorkSite_Mojo_Power</defName>
+        <linkWithSite>TribalAmulets_WorkSite_Mojo</linkWithSite>
+        <order>410</order>
+        <genStep Class="GenStep_Power" />
+    </GenStepDef>
+
+    <RuleDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>TribalAmulets_WorkSite_Mojo</defName>
+        <symbol>TribalAmulets_WorkSite_mojo</symbol>
+        <resolvers>
+            <li Class="TribalAmulets.SymbolResolver_WorkSite_Mojo">
+                <minRectSize>(5, 5)</minRectSize>
+            </li>
+        </resolvers>
+    </RuleDef>
+
+</Defs>
