@@ -30,7 +30,10 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TOD
 
 [Steam blurb text is in this repo](/Publishing/steam.txt)
 
-
+![](/Publishing/01_basics.png)
+![](/Publishing/02_craftandreload.png)
+![](/Publishing/03_effects.png)
+![](/Publishing/04_bonus.png)
 ![](/Publishing/05_settings.png)
 
 
