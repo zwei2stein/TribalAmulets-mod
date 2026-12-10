@@ -74,8 +74,11 @@ namespace TribalAmulets
                 if (amulet == null)
                     return;
 
+                // Pawn dying/ being downed clears job
+                // Save def before it can happen
+                var jobDef = job.def;
                 amulet.TakeDose(pawn);
-                SendAutoUseMessage(amulet);
+                SendAutoUseMessage(amulet, jobDef);
             });
         }
 
@@ -85,7 +88,7 @@ namespace TribalAmulets
             return amulet != null && amulet.Wearer == pawn && AmuletComp is { CanTakeDose: true };
         }
 
-        private void SendAutoUseMessage(CompTribalAmulet amulet)
+        private void SendAutoUseMessage(CompTribalAmulet amulet, JobDef jobDef)
         {
             if (!TribalAmuletsSettings.autoUseMessageOn)
                 return;
@@ -93,7 +96,7 @@ namespace TribalAmulets
             if (pawn.Faction != Faction.OfPlayer && pawn.HostFaction != Faction.OfPlayer)
                 return;
 
-            var messageKey = job.def.GetModExtension<AmuletJobExtension>()?.messageKey;
+            var messageKey = jobDef?.GetModExtension<AmuletJobExtension>()?.messageKey;
             if (messageKey.NullOrEmpty())
                 return;
 
