@@ -53,11 +53,11 @@ The effect changes depending on the main ingredient.
 
 [h2]Mod compatibility[/h2]
 
-This mod can be added to ongoing save at any time.
+This mod can be added to an ongoing save at any time.
 
-Removing this mod from save is dangerous, but possible - destroy all the amulets first and make backup before attempting it.
+Removing this mod from a save is dangerous, but possible - destroy all the amulets first and make a backup before attempting it.
 
-You can add compatible mod at any time as well (As long at that mod itself is okay to add to ongoing save - Mods that add new biomes are usually recommended with new save). Note that removing compat mod also requires destroying amulets linked to that mods mojo. 
+You can also add a compatible mod at any time, as long as that mod is safe to add to an ongoing save (mods that add new biomes usually recommend a new save). Removing a compatible mod also requires destroying the amulets that use its mojo.
 
 [h3]Bonus amulets with mojo from[/h3]
 

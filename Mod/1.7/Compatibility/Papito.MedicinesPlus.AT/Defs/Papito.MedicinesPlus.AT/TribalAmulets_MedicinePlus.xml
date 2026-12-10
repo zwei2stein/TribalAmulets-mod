@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Peyote</defName>
         <label>peyote amulet</label>
-        <description>A small ceremonial pouch filled with dried peyote fruit. Worn around the neck on a cord.\n\nThe wearer can chew a quid of peyote whenever needed, triggering the peyote high.\n\nRefilled with peyote.</description>
+        <description>A small ceremonial pouch filled with dried peyote fruit. Worn around the neck on a cord.\n\nThe wearer can chew a quid of peyote whenever needed, triggering a peyote high.\n\nRefilled with peyote.</description>
         <descriptionHyperlinks>
             <HediffDef>PeyoteHigh</HediffDef>
             <ThingDef>Peyote</ThingDef>
@@ -38,7 +38,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Opium</defName>
         <label>opium amulet</label>
-        <description>A small ceremonial pouch filled with opium. Worn around the neck on a cord.\n\nThe wearer can chew a quid of opium whenever needed, triggering the opioid high.\n\nRefilled with opium.</description>
+        <description>A small ceremonial pouch filled with opium. Worn around the neck on a cord.\n\nThe wearer can chew a quid of opium whenever needed, triggering an opium high.\n\nRefilled with opium.</description>
         <descriptionHyperlinks>
             <HediffDef>opioidHigh</HediffDef>
             <ThingDef>PoppyLatex</ThingDef>
@@ -72,7 +72,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_SSalts</defName>
         <label>smelling salts amulet</label>
-        <description>A small ceremonial pouch filled with smelling salts. Worn around the neck on a cord.\n\nThe wearer can snort a quid of smelling salts whenever needed, triggering the smelling salts high.\n\nRefilled with smelling salts.</description>
+        <description>A small ceremonial pouch filled with smelling salts. Worn around the neck on a cord.\n\nThe wearer can sniff a pinch of smelling salts whenever needed, gaining a brief surge of energy.\n\nRefilled with smelling salts.</description>
         <descriptionHyperlinks>
             <HediffDef>SaltsHigh</HediffDef>
             <ThingDef>SSalts</ThingDef>
@@ -91,11 +91,12 @@
                 <maxCharges>4</maxCharges>
                 <ammoDef>SSalts</ammoDef>
                 <ammoCountPerCharge>1</ammoCountPerCharge>
+                <chargeNoun>pinch</chargeNoun>
             </li>
         </comps>
         <verbs>
             <li Class="TribalAmulets.VerbProperties_TribalAmulet">
-                <label>snort smelling salts</label>
+                <label>sniff smelling salts</label>
             </li>
         </verbs>
     </ThingDef>
@@ -103,7 +104,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_ThornWeedNeedle</defName>
         <label>thornweed needle amulet</label>
-        <description>A small ceremonial pouch filled with thornweed needles. Worn around the neck on a cord.\n\nThe wearer can chew a quid of thornweed needle whenever needed, experiencing the thornweed numbness.\n\nRefilled with thornweed needle.</description>
+        <description>A small ceremonial pouch filled with thornweed needles. Worn around the neck on a cord.\n\nThe wearer can take a prick from a thornweed needle whenever needed, experiencing thornweed numbness.\n\nRefilled with thornweed needles.</description>
         <descriptionHyperlinks>
             <HediffDef>NumbingHigh</HediffDef>
             <ThingDef>ThornWeedNeedle</ThingDef>
@@ -123,11 +124,12 @@
                 <maxCharges>4</maxCharges>
                 <ammoDef>ThornWeedNeedle</ammoDef>
                 <ammoCountPerCharge>1</ammoCountPerCharge>
+                <chargeNoun>prick</chargeNoun>
             </li>
         </comps>
         <verbs>
             <li Class="TribalAmulets.VerbProperties_TribalAmulet">
-                <label>chew thornweed needle</label>
+                <label>prick with thornweed needle</label>
             </li>
         </verbs>
     </ThingDef>
@@ -135,7 +137,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_RoseTea</defName>
         <label>rose petal amulet</label>
-        <description>A small ceremonial pouch filled with rose petals. Worn around the neck on a cord.\n\nThe wearer can chew a quid of rose petal whenever needed, gaining the effects of drinking rose tea.\n\nRefilled with rose petal.</description>
+        <description>A small ceremonial pouch filled with rose petals. Worn around the neck on a cord.\n\nThe wearer can chew a quid of rose petals whenever needed, gaining the effects of drinking rose tea.\n\nRefilled with rose petals.</description>
         <descriptionHyperlinks>
             <HediffDef>TeaHigh</HediffDef>
             <ThingDef>RoseTea</ThingDef>
