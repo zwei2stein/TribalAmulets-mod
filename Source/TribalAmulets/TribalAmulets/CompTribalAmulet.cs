@@ -27,6 +27,24 @@ namespace TribalAmulets
 
         public bool CanTakeDose => RemainingCharges > 0 && (Drug != null || DoseHediff != null);
 
+        public bool IdeoForbidsDose(Pawn pawn) => Drug != null && IdeoRejectsDrug(pawn, Drug);
+
+        // Same checks as vanilla drug precepts
+        public static bool IdeoRejectsDrug(Pawn pawn, ThingDef drug)
+        {
+            if (!ModsConfig.IdeologyActive || pawn?.Ideo == null || drug == null)
+                return false;
+
+            if (!IdeoUtility.DoerWillingToDo(HistoryEventDefOf.IngestedDrug, pawn))
+                return true;
+
+            if (drug.IsNonMedicalDrug && !IdeoUtility.DoerWillingToDo(HistoryEventDefOf.IngestedRecreationalDrug, pawn))
+                return true;
+
+            return drug.ingestible?.drugCategory == DrugCategory.Hard
+                   && !IdeoUtility.DoerWillingToDo(HistoryEventDefOf.IngestedHardDrug, pawn);
+        }
+
         public Verb AmuletVerb
         {
             get
@@ -135,6 +153,12 @@ namespace TribalAmulets
             if (pawn == null)
                 return false;
 
+            if (IdeoForbidsDose(pawn))
+            {
+                reason = "IdeoligionForbids".Translate();
+                return false;
+            }
+
             if (pawn.jobs?.curDriver is JobDriver_UseTribalAmulet)
             {
                 reason = "TribalAmulets_Gizmo_Busy".Translate();
@@ -194,7 +218,7 @@ namespace TribalAmulets
             foreach (var apparel in worn)
             {
                 var comp = apparel.GetComp<CompTribalAmulet>();
-                if (comp is { CanTakeDose: true })
+                if (comp is { CanTakeDose: true } && !comp.IdeoForbidsDose(pawn))
                     outAmulets.Add(comp);
             }
         }

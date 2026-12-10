@@ -47,22 +47,10 @@ namespace TribalAmulets
                 return ThoughtState.ActiveAtStage(ApprovedStage);
 
             //  precept "prohibited" rejects medical drugs too, "medical only" does not.
-            if (IdeoRejectsDrug(p, amulet.drug))
+            if (CompTribalAmulet.IdeoRejectsDrug(p, amulet.drug))
                 return ThoughtState.ActiveAtStage(DisapprovedStage);
- 
+
             return ThoughtState.Inactive;
-        }
- 
-        private static bool IdeoRejectsDrug(Pawn p, ThingDef drug)
-        {
-            if (!IdeoUtility.DoerWillingToDo(HistoryEventDefOf.IngestedDrug, p))
-                return true;
- 
-            if (drug.IsNonMedicalDrug && !IdeoUtility.DoerWillingToDo(HistoryEventDefOf.IngestedRecreationalDrug, p))
-                return true;
- 
-            return drug.ingestible?.drugCategory == DrugCategory.Hard
-                   && !IdeoUtility.DoerWillingToDo(HistoryEventDefOf.IngestedHardDrug, p);
         }
     }
 }

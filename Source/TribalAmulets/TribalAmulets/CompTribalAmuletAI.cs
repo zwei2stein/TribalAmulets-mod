@@ -60,6 +60,9 @@ namespace TribalAmulets
             if (!InDanger(wearer))
                 return false;
 
+            if (AmuletComp.IdeoForbidsDose(wearer))
+                return false;
+
             return AmuletComp.Drug == null || wearer.CanTakeDrug(AmuletComp.Drug);
         }
 
