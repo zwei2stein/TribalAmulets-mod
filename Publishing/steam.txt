@@ -53,6 +53,12 @@ The effect changes depending on the main ingredient.
 
 [h2]Mod compatibility[/h2]
 
+This mod can be added to ongoing save at any time.
+
+Removing this mod from save is dangerous, but possible - destroy all the amulets first and make backup before attempting it.
+
+You can add compatible mod at any time as well (As long at that mod itself is okay to add to ongoing save - Mods that add new biomes are usually recommended with new save). Note that removing compat mod also requires destroying amulets linked to that mods mojo. 
+
 [h3]Bonus amulets with mojo from[/h3]
 
 [list]
@@ -65,7 +71,8 @@ The effect changes depending on the main ingredient.
     [*]Seren - Seren, from Stardust [Biotech Fork]
     [*]Mortalis - Immortals
     [*]Healmoss, Scarodon, Hellboar, Harpeagle Feather, Sivatherium - Mythic Ages: Megafauna Bestiary
-    [*]Anima Smoke, Anima Brew - Elders Faction (Continued)
+    [*]Anima - Elders Faction (Continued)
+    [*]Peyote, Opium, Smelling Salts, Thornweed Needle, Rose Petal - Medicines+
 [/list]
 
 [img=https://i.imgur.com/cpsBgzc.png]
@@ -86,6 +93,12 @@ The effect changes depending on the main ingredient.
     [*]Faun xenotype - amulets give a small Nature Connection bonus.
     [*]Combat Extended - yes.
 [/list]
+
+[hr][/hr]
+
+[url=https://github.com/zwei2stein/TribalAmulets-mod]Source Code[/url]
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3651274426]My Other Mods[/url]
 
 [hr][/hr]
 

@@ -16,6 +16,7 @@
         <li IfModActive="fridgeBaron.Immortals">1.7/Compatibility/fridgeBaron.Immortals</li>
         <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/Compatibility/veterano.mythicages.megafaunabestiary</li>
         <li IfModActive="zal.eldersfaction">1.7/Compatibility/zal.eldersfaction</li>
+        <li IfModActive="Papito.MedicinesPlus.AT">1.7/Compatibility/Papito.MedicinesPlus.AT</li>
         
     </v1.7>
 </loadFolders>

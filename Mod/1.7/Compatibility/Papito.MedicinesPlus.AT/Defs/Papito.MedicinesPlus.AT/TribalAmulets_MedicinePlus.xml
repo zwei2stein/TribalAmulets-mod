@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Peyote</defName>
+        <label>peyote amulet</label>
+        <description>A small ceremonial pouch filled with dried peyote fruit. Worn around the neck on a cord.\n\nThe wearer can chew a quid of peyote whenever needed, triggering the peyote high.\n\nRefilled with peyote.</description>
+        <descriptionHyperlinks>
+            <HediffDef>PeyoteHigh</HediffDef>
+            <ThingDef>Peyote</ThingDef>
+            <ThingDef>PlantPeyote</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(127, 88, 97)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Peyote>4</Peyote>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>Peyote</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Peyote</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew peyote</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Opium</defName>
+        <label>opium amulet</label>
+        <description>A small ceremonial pouch filled with opium. Worn around the neck on a cord.\n\nThe wearer can chew a quid of opium whenever needed, triggering the opioid high.\n\nRefilled with opium.</description>
+        <descriptionHyperlinks>
+            <HediffDef>opioidHigh</HediffDef>
+            <ThingDef>PoppyLatex</ThingDef>
+            <ThingDef>PlantPapaver</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(95, 104, 57)</colorTwo>
+        </graphicData>
+        <tickerType>Normal</tickerType><!-- needed so worn apparel ticks CompTribalAmuletAI -->
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <PoppyLatex>4</PoppyLatex>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>PoppyLatex</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>PoppyLatex</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+            <li Class="TribalAmulets.CompProperties_TribalAmuletAI" />
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew opium</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_SSalts</defName>
+        <label>smelling salts amulet</label>
+        <description>A small ceremonial pouch filled with smelling salts. Worn around the neck on a cord.\n\nThe wearer can snort a quid of smelling salts whenever needed, triggering the smelling salts high.\n\nRefilled with smelling salts.</description>
+        <descriptionHyperlinks>
+            <HediffDef>SaltsHigh</HediffDef>
+            <ThingDef>SSalts</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(138, 121, 71)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <SSalts>4</SSalts>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>SSalts</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>SSalts</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>snort smelling salts</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_ThornWeedNeedle</defName>
+        <label>thornweed needle amulet</label>
+        <description>A small ceremonial pouch filled with thornweed needles. Worn around the neck on a cord.\n\nThe wearer can chew a quid of thornweed needle whenever needed, experiencing the thornweed numbness.\n\nRefilled with thornweed needle.</description>
+        <descriptionHyperlinks>
+            <HediffDef>NumbingHigh</HediffDef>
+            <ThingDef>ThornWeedNeedle</ThingDef>
+            <ThingDef>PlantThornWeed</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(90, 71, 56)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <ThornWeedNeedle>4</ThornWeedNeedle>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>ThornWeedNeedle</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>ThornWeedNeedle</ammoDef>
+                <ammoCountPerCharge>1</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew thornweed needle</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_RoseTea</defName>
+        <label>rose petal amulet</label>
+        <description>A small ceremonial pouch filled with rose petals. Worn around the neck on a cord.\n\nThe wearer can chew a quid of rose petal whenever needed, gaining the effects of drinking rose tea.\n\nRefilled with rose petal.</description>
+        <descriptionHyperlinks>
+            <HediffDef>TeaHigh</HediffDef>
+            <ThingDef>RoseTea</ThingDef>
+            <ThingDef>RosePetal</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(245, 19, 0)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <RosePetal>8</RosePetal>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>RoseTea</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>RosePetal</ammoDef>
+                <ammoCountPerCharge>2</ammoCountPerCharge>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>chew rose petals</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>
