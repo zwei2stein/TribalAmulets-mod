@@ -253,6 +253,36 @@
         <feColorMatrix in="mask" type="matrix" values="-0.349 -0.553 0 0 1  -0.522 -0.471 0 0 1  -0.698 -0.561 0 0 1  0 0 0 0 1" result="tint"/>
         <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
     </filter>
+    <!-- peyote amulet: cord (166, 122, 77), pouch colorTwo (127, 88, 97). -->
+    <filter id="tint-TribalAmulets_Amulet_Peyote" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.502 0 0 1  -0.522 -0.655 0 0 1  -0.698 -0.620 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
+    <!-- opium amulet: cord (166, 122, 77), pouch colorTwo (95, 104, 57). -->
+    <filter id="tint-TribalAmulets_Amulet_Opium" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletB_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.627 0 0 1  -0.522 -0.592 0 0 1  -0.698 -0.776 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
+    <!-- smelling salts amulet: cord (166, 122, 77), pouch colorTwo (138, 121, 71). -->
+    <filter id="tint-TribalAmulets_Amulet_SSalts" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletC_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.459 0 0 1  -0.522 -0.525 0 0 1  -0.698 -0.722 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
+    <!-- thornweed needle amulet: cord (166, 122, 77), pouch colorTwo (90, 71, 56). -->
+    <filter id="tint-TribalAmulets_Amulet_ThornWeedNeedle" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.647 0 0 1  -0.522 -0.722 0 0 1  -0.698 -0.780 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
+    <!-- rose petal amulet: cord (166, 122, 77), pouch colorTwo (245, 19, 0). -->
+    <filter id="tint-TribalAmulets_Amulet_RoseTea" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletB_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.039 0 0 1  -0.522 -0.925 0 0 1  -0.698 -1.000 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
 </svg>
 
 <div class="section rawhide-frame"></div>
@@ -1036,6 +1066,126 @@
                     <li class="stat-neutral">Lasts about 18 hours</li>
                     <li class="stat-neutral">Counts as <span class="stat-icon" style="background-image: url('./Assets/Icons/Fiber_b.png');"></span>anima: satisfies addiction (+90% need)</li>
                     <li class="stat-negative">Can cause anima addiction, withdrawal mood -10</li>
+                </ul>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<div class="section" id="medicines-plus">
+    <h2>Medicines+</h2>
+    <table class="crafting-table">
+        <thead>
+        <tr>
+            <th class="col-graphic"></th>
+            <th class="col-name">Amulet</th>
+            <th class="col-costs">Costs</th>
+            <th class="col-features">Stats</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr style="--c2: 127, 88, 97;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_Peyote)"/></svg></td>
+            <td class="col-name"><strong>Peyote</strong></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Peyote_b.png');"></span><span class="cost-material-name">Peyote</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 quids, Refill:</small><div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Peyote_b.png');"></span><span class="cost-material-name">Peyote <span class="cost-note">per quid</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">Mood +5 (tripping on peyote fruit)</li>
+                    <li class="stat-positive">-10% Pain</li>
+                    <li class="stat-negative">-10% Moving</li>
+                    <li class="stat-neutral">Lasts about 18 hours</li>
+                    <li class="stat-neutral">Counts as <span class="stat-icon" style="background-image: url('./Assets/Icons/Peyote_b.png');"></span>peyote: satisfies addiction (+100% need)</li>
+                    <li class="stat-negative">Can cause peyote addiction, withdrawal mood -12, overdose possible</li>
+                    <li class="stat-neutral">NPCs chew it in combat</li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="--c2: 95, 104, 57;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletB.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_Opium)"/></svg></td>
+            <td class="col-name"><strong>Opium</strong></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/OpiumPipe.png');"></span><span class="cost-material-name">Opium</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 quids, Refill:</small><div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/OpiumPipe.png');"></span><span class="cost-material-name">Opium <span class="cost-note">per quid</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">Mood +8 (high on opium)</li>
+                    <li class="stat-positive">-10% Pain</li>
+                    <li class="stat-negative">-20% Moving</li>
+                    <li class="stat-negative">-20% Manipulation</li>
+                    <li class="stat-neutral">Lasts about 12 hours</li>
+                    <li class="stat-neutral">Counts as <span class="stat-icon" style="background-image: url('./Assets/Icons/OpiumPipe.png');"></span>opioid: satisfies addiction (+50% need)</li>
+                    <li class="stat-negative">Can cause opioid addiction, withdrawal mood -40, overdose possible</li>
+                    <li class="stat-neutral">NPCs chew it in combat</li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="--c2: 138, 121, 71;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletC.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_SSalts)"/></svg></td>
+            <td class="col-name"><strong>Smelling Salts</strong></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Salts.png');"></span><span class="cost-material-name">Smelling salts</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 pinches, Refill:</small><div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Salts.png');"></span><span class="cost-material-name">Smelling salts <span class="cost-note">per pinch</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">+20% Breathing</li>
+                    <li class="stat-positive">+10% Consciousness</li>
+                    <li class="stat-positive">-10% Pain</li>
+                    <li class="stat-neutral">Lasts about 2 hours</li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="--c2: 90, 71, 56;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_ThornWeedNeedle)"/></svg></td>
+            <td class="col-name"><strong>Thornweed Needle</strong></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/TWN_b.png');"></span><span class="cost-material-name">ThornWeed Needle</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 pricks, Refill:</small><div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/TWN_b.png');"></span><span class="cost-material-name">ThornWeed Needle <span class="cost-note">per prick</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">-10% Pain</li>
+                    <li class="stat-negative">-10% Manipulation</li>
+                    <li class="stat-negative">-5% Moving</li>
+                    <li class="stat-neutral">Lasts about 6 hours</li>
+                    <li class="stat-negative">More pricks numb deeper: up to -50% Pain, but heavy Consciousness, Moving and Manipulation loss and vomiting</li>
+                    <li class="stat-neutral">Overdose possible</li>
+                    <li class="stat-negative"><strong>Warning: four quick pricks leave a pawn near paralytic.</strong></li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="--c2: 245, 19, 0;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletB.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_RoseTea)"/></svg></td>
+            <td class="col-name"><strong>Rose Petal</strong></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">8</span><span class="cost-icon" style="background-image: url('./Assets/Icons/RosePetal.png');"></span><span class="cost-material-name">Rose petal</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 quids, Refill:</small><div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/RosePetal.png');"></span><span class="cost-material-name">Rose petal <span class="cost-note">per quid</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">Mood +2 (rose tea warmth)</li>
+                    <li class="stat-positive">+2% Immunity Gain Speed</li>
+                    <li class="stat-positive">-10 &deg;C Min Comfortable Temperature</li>
+                    <li class="stat-neutral">Lasts about 24 hours</li>
                 </ul>
             </td>
         </tr>

@@ -104,7 +104,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_ThornWeedNeedle</defName>
         <label>thornweed needle amulet</label>
-        <description>A small ceremonial pouch filled with thornweed needles. Worn around the neck on a cord.\n\nThe wearer can take a prick from a thornweed needle whenever needed, experiencing thornweed numbness.\n\nRefilled with thornweed needles.</description>
+        <description>A small ceremonial pouch filled with thornweed needles. Worn around the neck on a cord.\n\nThe wearer can take a prick from a thornweed needle whenever needed, experiencing thornweed numbness.\n\nRefilled with thornweed needles.\n\n&lt;color=#ff3333ff&gt;Warning: four quick pricks leave a pawn near paralytic.&lt;/color&gt;</description>
         <descriptionHyperlinks>
             <HediffDef>NumbingHigh</HediffDef>
             <ThingDef>ThornWeedNeedle</ThingDef>
