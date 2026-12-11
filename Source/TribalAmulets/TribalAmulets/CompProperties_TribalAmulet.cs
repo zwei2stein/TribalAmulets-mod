@@ -10,6 +10,9 @@ namespace TribalAmulets
 
         public HediffDef hediff; //Direct alternative to drug
 
+        // NPC budget. Trade value stays.
+        public float apparelGenerationPriceFactor = 0.25f;
+
         public CompProperties_TribalAmulet()
         {
             baseReloadTicks = 60;
@@ -52,6 +55,9 @@ namespace TribalAmulets
  
             if (drug is { IsIngestible: false })
                 yield return $"drug {drug.defName} is not ingestible";
+
+            if (apparelGenerationPriceFactor <= 0f)
+                yield return "apparelGenerationPriceFactor must be above 0";
 
             if (parentDef.Verbs == null || !parentDef.Verbs.Any(v => v is VerbProperties_TribalAmulet))
                 yield return "no TribalAmulets.VerbProperties_TribalAmulet in verbs, amulet has no use gizmo";
