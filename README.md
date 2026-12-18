@@ -26,6 +26,7 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=385
 ![](/Publishing/features/features_11_mod_mythicages.png)
 ![](/Publishing/features/features_12_mod_elders.png)
 ![](/Publishing/features/features_13_mod_medicines_plus.png)
+![](/Publishing/features/features_14_mod_pyrinth_bionics.png)
 
 ### Steam mod page info
 

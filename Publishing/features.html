@@ -283,6 +283,12 @@
         <feColorMatrix in="mask" type="matrix" values="-0.349 -0.039 0 0 1  -0.522 -0.925 0 0 1  -0.698 -1.000 0 0 1  0 0 0 0 1" result="tint"/>
         <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
     </filter>
+    <!-- pyrinth amulet: cord (166, 122, 77), pouch colorTwo (216, 87, 39). -->
+    <filter id="tint-TribalAmulets_Amulet_Pyrinth" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletC_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.153 0 0 1  -0.522 -0.659 0 0 1  -0.698 -0.847 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
 </svg>
 
 <div class="section rawhide-frame"></div>
@@ -1186,6 +1192,51 @@
                     <li class="stat-positive">+2% Immunity Gain Speed</li>
                     <li class="stat-positive">-10 &deg;C Min Comfortable Temperature</li>
                     <li class="stat-neutral">Lasts about 24 hours</li>
+                </ul>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<div class="section" id="pyrinth-bionics">
+    <h2>Pyrinth Bionics</h2>
+    <table class="crafting-table">
+        <thead>
+        <tr>
+            <th class="col-graphic"></th>
+            <th class="col-name">Amulet</th>
+            <th class="col-costs">Costs</th>
+            <th class="col-features">Stats</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr style="--c2: 216, 87, 39;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletC.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_Pyrinth)"/></svg></td>
+            <td class="col-name"><strong>Pyrinth</strong><br><small class="ornate">Drug production</small><br><small class="ornate">Pyrinth bionics</small></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Pyrinth_a.png');"></span><span class="cost-material-name">Pyrinth</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 pinches, Refill:</small><div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Pyrinth_a.png');"></span><span class="cost-material-name">Pyrinth <span class="cost-note">per pinch</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <small style="display: block;">While worn:</small>
+                <ul class="stats-list">
+                    <li class="stat-positive">-3 &deg;C Min Comfortable Temperature</li>
+                    <li class="stat-negative">-1 &deg;C Max Comfortable Temperature</li>
+                    <li class="stat-positive">+5 Pyrinth Heat Capacity (Pyrinth bionics)</li>
+                    <li class="stat-positive">+0.1 Pyrinth Heat Per Second (Pyrinth bionics)</li>
+                </ul>
+                <small style="display: block; margin-top: 6px;">Per pinch:</small>
+                <ul class="stats-list">
+                    <li class="stat-positive">-10 &deg;C Min Comfortable Temperature</li>
+                    <li class="stat-negative">-5 &deg;C Max Comfortable Temperature</li>
+                    <li class="stat-positive">+10 Pyrinth Heat Capacity, +2 Pyrinth Heat Per Second (Pyrinth bionics)</li>
+                    <li class="stat-positive">Fills pyrinth heat (Pyrinth bionics)</li>
+                    <li class="stat-positive">Burns off hypothermia, up to about 40% over the hour</li>
+                    <li class="stat-negative">With no hypothermia left, the warmth builds heatstroke instead</li>
+                    <li class="stat-neutral">Lasts about 1 hour</li>
                 </ul>
             </td>
         </tr>
