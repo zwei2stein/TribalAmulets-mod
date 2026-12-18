@@ -17,6 +17,7 @@
         <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/Compatibility/veterano.mythicages.megafaunabestiary</li>
         <li IfModActive="zal.eldersfaction">1.7/Compatibility/zal.eldersfaction</li>
         <li IfModActive="Papito.MedicinesPlus.AT">1.7/Compatibility/Papito.MedicinesPlus.AT</li>
+        <li IfModActive="zwei2stein.pyrinthbionics">1.7/Compatibility/zwei2stein.pyrinthbionics</li>
         
     </v1.7>
 </loadFolders>

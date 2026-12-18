@@ -73,6 +73,7 @@ You can also add a compatible mod at any time, as long as that mod is safe to ad
     [*]Healmoss, Scarodon, Hellboar, Harpeagle Feather, Sivatherium - Mythic Ages: Megafauna Bestiary
     [*]Anima - Elders Faction (Continued)
     [*]Peyote, Opium, Smelling Salts, Thornweed Needle, Rose Petal - Medicines+
+    [*]Pyrinth - Pyrinth Bionics
 [/list]
 
 [img=https://i.imgur.com/cpsBgzc.png]

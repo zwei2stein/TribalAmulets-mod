@@ -30,14 +30,14 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      inkscape:zoom="5.6568542"
-     inkscape:cx="34.736621"
+     inkscape:cx="34.825009"
      inkscape:cy="37.565048"
      inkscape:window-width="2560"
      inkscape:window-height="1494"
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g98"
+     inkscape:current-layer="g212"
      showguides="false" />
   <defs
      id="defs1">
@@ -250,18 +250,6 @@
        is_visible="true"
        lpeversion="1"
        interpolator_type="CubicBezierFit" />
-    <linearGradient
-       id="linearGradient48"
-       inkscape:collect="always">
-      <stop
-         style="stop-color:#00ff00;stop-opacity:1;"
-         offset="0"
-         id="stop48" />
-      <stop
-         style="stop-color:#ff0000;stop-opacity:1;"
-         offset="1"
-         id="stop49" />
-    </linearGradient>
     <linearGradient
        id="linearGradient43"
        inkscape:collect="always">
@@ -792,15 +780,6 @@
        gradientUnits="userSpaceOnUse" />
     <linearGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient48"
-       id="linearGradient49"
-       x1="14.250076"
-       y1="21.281544"
-       x2="14.250076"
-       y2="30.252987"
-       gradientUnits="userSpaceOnUse" />
-    <linearGradient
-       inkscape:collect="always"
        xlink:href="#linearGradient55"
        id="linearGradient114"
        gradientUnits="userSpaceOnUse"
@@ -1294,7 +1273,7 @@
      inkscape:groupmode="layer"
      id="g98"
      inkscape:label="TribalAmuletB"
-     style="display:inline">
+     style="display:none">
     <g
        id="g55"
        style="display:inline"
@@ -1883,7 +1862,7 @@
      inkscape:groupmode="layer"
      id="layer1"
      inkscape:label="TribalAmuletA_m"
-     style="display:none">
+     style="display:inline">
     <rect
        style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        id="rect49"
@@ -1893,24 +1872,24 @@
        y="0"
        inkscape:label="Back" />
     <path
-       style="opacity:1;fill:#fa0000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="M 5.0401651,14.34842 3.1820643,16.961896 0.91205726,9.2608891 12.83896,2.9466466 c 0,0 11.833358,-2.38538061 11.926902,-2.38538061 0.09355,0 5.07478,2.52569701 5.238483,2.52569701 0.163703,0 2.245064,6.2908563 2.245064,6.2908563 l -1.987818,9.4479777 -3.55057,-3.411996 -0.992176,-2.662539 -2.492774,3.231133 0.795457,2.963725 -7.758259,5.00031 -0.350694,-1.944428 -2.621256,-0.336601 -2.419968,0.6251 -0.06554,2.432608 -3.4158056,-1.96845 -2.403997,-2.735328 1.4103057,-2.078528 z"
        id="path44"
        inkscape:label="Textile"
        sodipodi:nodetypes="ccccssccccccccccccccc" />
     <path
-       style="opacity:1;fill:#00fa00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="M 6.396311,17.940803 5.0401651,14.34842 3.1820643,16.961896 4.9860054,20.019331 Z"
        id="path45"
        inkscape:label="Drug" />
     <path
-       style="opacity:1;fill:#00fa00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 25.718845,12.751262 -2.492774,3.231133 0.795457,2.963725 2.689493,-3.532319 z"
        id="path46"
        inkscape:label="Drug"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="opacity:1;fill:url(#linearGradient49);stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke;fill-opacity:1"
        d="m 10.788795,22.311826 0.01701,2.411283 -0.8861077,1.397963 -0.1553583,2.480775 0.827585,1.351523 4.253521,0.339888 3.890358,-1.172555 L 18.3594,27.041786 16.263269,23.94643 15.912575,22.002002 13.291319,21.665401 Z"
        id="path47"
        inkscape:label="Pouch"
@@ -1920,7 +1899,7 @@
      inkscape:groupmode="layer"
      id="g130"
      inkscape:label="TribalAmuletB_m"
-     style="display:none">
+     style="display:inline">
     <rect
        style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        id="rect127"
@@ -1930,25 +1909,25 @@
        y="0"
        inkscape:label="Back" />
     <path
-       style="opacity:1;fill:#fa0000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="M 7.5531106,19.358721 6.7381259,15.606369 4.6620773,17.763914 2.4895056,5.1679219 13.668053,2.4785222 c 0,0 17.633107,1.2862345 17.79681,1.2862345 0.163703,0 -0.187089,10.4301933 -0.187089,10.4301933 l -3.507012,3.865618 -0.520754,-2.77542 -3.232224,2.674996 0.551407,3.32194 -4.889287,3.302366 -1.538214,-1.441739 -0.884031,-1.983992 -1.942334,-0.189641 -2.874352,1.331426 0.340024,2.52468 -3.2522802,0.15075 -2.3846756,-2.531102 -0.7753374,-1.716223 z"
        id="path127"
        inkscape:label="Textile"
        sodipodi:nodetypes="cccccsccccccccccccccc" />
     <path
-       style="opacity:1;fill:#00fa00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 7.5531106,19.358721 -0.8793823,-3.683003 -2.011651,2.088196 1.5934858,3.095554 z"
        id="path128"
        inkscape:label="Drug"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="opacity:1;fill:#00fa00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 27.15548,14.952254 -3.137696,3.00789 0.551407,3.32194 3.201571,-3.221516 z"
        id="path129"
        inkscape:label="Drug"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="opacity:1;fill:url(#linearGradient49);stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 13.455472,21.743866 -1.014499,0.556638 0.340024,2.52468 -0.707774,2.395942 0.769312,2.552735 2.64802,0.217377 5.524705,-1.77978 -1.104286,-1.944265 -0.231092,-1.682684 -1.538192,-1.441798 -0.884031,-1.983992 -1.942334,-0.189641 z"
        id="path130"
        inkscape:label="Pouch"
@@ -1958,7 +1937,7 @@
      inkscape:groupmode="layer"
      id="g212"
      inkscape:label="TribalAmuletC_m"
-     style="display:none">
+     style="display:inline">
     <rect
        style="display:inline;opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        id="rect209"
@@ -1968,25 +1947,25 @@
        y="0"
        inkscape:label="Back" />
     <path
-       style="opacity:1;fill:#fa0000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="M 5.9043917,14.775049 6.3670722,11.473978 3.952588,12.232483 2.5897574,1.277022 31.869134,1.7213575 29.997142,10.81051 28.099703,8.7191315 26.91851,12.8905 l 1.732108,2.041669 -3.62227,4.182893 -4.87538,3.417557 -0.333542,-1.926423 -2.305809,-0.666106 -3.207462,1.147565 -0.333936,2.638654 -0.76,0.405522 -0.627122,0.946306 L 9.1336811,24.940226 4.8969225,22.47527 3.3796526,16.071089 Z"
        id="path209"
        inkscape:label="Textile"
        sodipodi:nodetypes="ccccccccccccccccccccc" />
     <path
-       style="opacity:1;fill:#00fa00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="M 5.9043917,14.775049 6.3670722,11.473978 3.952588,12.232483 3.3796526,16.071089 Z"
        id="path210"
        inkscape:label="Drug"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="opacity:1;fill:#00fa00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="M 28.099703,8.7191315 26.91851,12.8905 l 2.038989,2.34125 1.039643,-4.42124 z"
        id="path211"
        inkscape:label="Drug"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="opacity:1;fill:url(#linearGradient49);stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       style="opacity:1;fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 14.306155,21.087655 -0.333936,2.638654 0.41116,1.557997 0.224113,2.13203 -0.169686,2.550592 4.579808,-0.176759 3.962092,-1.316127 -1.832205,-2.668111 -0.618346,-2.548997 -0.376187,-0.724315 -0.333542,-1.926423 -2.305809,-0.666106 z"
        id="path212"
        inkscape:label="Pouch"
