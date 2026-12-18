@@ -4,7 +4,7 @@
     <ThingDef ParentName="TribalAmulets_AmuletBase">
         <defName>TribalAmulets_Amulet_Pyrinth</defName>
         <label>pyrinth amulet</label>
-        <description>A small ceremonial pouch filled with pyrinth dust. Worn around the neck on a cord.\n\nThe wearer can snort a quid of pyrinth dust whenever needed, gaining the effects of drinking a pyrinth potion.\n\nRefilled with pyrinth.</description>
+        <description>A small ceremonial pouch filled with pyrinth dust. Worn around the neck on a cord.\n\nThe wearer can snort a pinch of pyrinth dust whenever needed, gaining the effects of drinking a pyrinth potion.\n\nRefilled with pyrinth.</description>
         <descriptionHyperlinks>
             <ThingDef>PyrinthBionics_PyrinthPotion</ThingDef>
             <HediffDef>PyrinthBionics_PyrinthPotionEffect</HediffDef>
@@ -36,6 +36,7 @@
                 <maxCharges>4</maxCharges>
                 <ammoDef>DV_Pyrinth</ammoDef>
                 <ammoCountPerCharge>1</ammoCountPerCharge>
+                <chargeNoun>pinch</chargeNoun>
             </li>
             <li Class="CompProperties_Glower">
                 <glowRadius>1</glowRadius>

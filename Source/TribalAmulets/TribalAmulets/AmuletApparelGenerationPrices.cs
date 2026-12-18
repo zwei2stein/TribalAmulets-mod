@@ -48,7 +48,7 @@ namespace TribalAmulets
 
         private static void Warn(string reason)
         {
-            Log.Warning($"[Tribal Amulets] priceFactor not applied ({reason}). Nothing bad is happening, but you will see less NPC amulets.");
+            Log.Warning($"[Tribal Amulets] priceFactor not applied ({reason}). Nothing bad is happening, but you will see fewer NPC amulets.");
         }
     }
 }
