@@ -29,7 +29,7 @@ The effect changes depending on the main ingredient.
 [list]
     [*]Smokeleaf
     [*]Psychoid
-    [*]Psilocap (with Odyssey)
+    [*]Psilocap ([i]with Odyssey[/i])
     [*]Luck Charm
 [/list]
 
@@ -62,7 +62,7 @@ You can also add a compatible mod at any time, as long as that mod is safe to ad
 [h3]Bonus amulets with mojo from[/h3]
 
 [list]
-    [*]Witchort (with Odyssey), Larpah - Dark Ages: Beasts and Monsters
+    [*]Witchort ([i]with Odyssey[/i]), Larpah - Dark Ages: Beasts and Monsters
     [*]Bufo Bile - Biomes! Polluted Lands
     [*]Ephedra - Biomes! Prehistoric
     [*]Jade Glint, Ambrosyx, Stimquill - Biomes! Caverns
@@ -74,7 +74,7 @@ You can also add a compatible mod at any time, as long as that mod is safe to ad
     [*]Anima - Elders Faction (Continued)
     [*]Peyote, Opium, Smelling Salts, Thornweed Needle, Rose Petal - Medicines+
     [*]Pyrinth - Pyrinth Bionics
-    [*]Dye - Makeup Mod
+    [*]Dye - Makeup Mod ([i]with Ideology[/i])
 [/list]
 
 [img=https://i.imgur.com/cpsBgzc.png]
@@ -89,6 +89,7 @@ You can also add a compatible mod at any time, as long as that mod is safe to ad
 [img=https://i.imgur.com/EgGTJ8M.png]
 [img=https://i.imgur.com/mmC7A6A.png]
 [img=https://i.imgur.com/CruZbmH.png]
+[img=https://i.imgur.com/48lrxuv.png]
 
 [h3]Other mods[/h3]
 

@@ -27,6 +27,7 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=385
 ![](/Publishing/features/features_12_mod_elders.png)
 ![](/Publishing/features/features_13_mod_medicines_plus.png)
 ![](/Publishing/features/features_14_mod_pyrinth_bionics.png)
+![](/Publishing/features/features_15_mod_makeup.png)
 
 ### Steam mod page info
 

@@ -289,6 +289,12 @@
         <feColorMatrix in="mask" type="matrix" values="-0.349 -0.153 0 0 1  -0.522 -0.659 0 0 1  -0.698 -0.847 0 0 1  0 0 0 0 1" result="tint"/>
         <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
     </filter>
+    <!-- ceremonial paint amulet: cord (166, 122, 77), pouch colorTwo (229, 184, 182). -->
+    <filter id="tint-TribalAmulets_Amulet_Makeup" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feImage href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA_m.png" x="0" y="0" width="128" height="128" preserveAspectRatio="none" result="mask"/>
+        <feColorMatrix in="mask" type="matrix" values="-0.349 -0.102 0 0 1  -0.522 -0.278 0 0 1  -0.698 -0.286 0 0 1  0 0 0 0 1" result="tint"/>
+        <feComposite in="SourceGraphic" in2="tint" operator="arithmetic" k1="1" k2="0" k3="0" k4="0"/>
+    </filter>
 </svg>
 
 <div class="section rawhide-frame"></div>
@@ -1237,6 +1243,41 @@
                     <li class="stat-positive">Burns off hypothermia, up to about 40% over the hour</li>
                     <li class="stat-negative">With no hypothermia left, the warmth builds heatstroke instead</li>
                     <li class="stat-neutral">Lasts about 1 hour</li>
+                </ul>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<div class="section" id="makeup-mod">
+    <h2>Makeup Mod</h2>
+    <table class="crafting-table">
+        <thead>
+        <tr>
+            <th class="col-graphic"></th>
+            <th class="col-name">Amulet</th>
+            <th class="col-costs">Costs</th>
+            <th class="col-features">Stats</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr style="--c2: 229, 184, 182;">
+            <td class="col-graphic"><svg class="amulet-icon" viewBox="0 0 128 128" aria-hidden="true"><image href="../Mod/1.7/Textures/Things/Apparel/TribalAmulet/TribalAmuletA.png" width="128" height="128" filter="url(#tint-TribalAmulets_Amulet_Makeup)"/></svg></td>
+            <td class="col-name"><strong>Ceremonial Paint</strong><br><small class="ornate">Ideology</small></td>
+            <td class="col-costs">
+                <div class="cost-row"><span class="cost-amount">20</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Cloth_b.png');"></span><span class="cost-material-name">Cloth or leather</span></div>
+                <div class="cost-row"><span class="cost-amount">4</span><span class="cost-icon" style="background-image: url('./Assets/Icons/MedicineHerbal_b.png');"></span><span class="cost-material-name">Herbal medicine</span></div>
+                <div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Dye.png');"></span><span class="cost-material-name">Dye</span></div>
+                <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Precursor_PristineFeather_b.png');"></span><span class="cost-material-name">Pristine feather <span class="cost-note">(Tribal Trophies)</span></span></div>
+                <div class="refill"><small>Charges: 4 pinches, Refill:</small><div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Dye.png');"></span><span class="cost-material-name">Dye <span class="cost-note">refills all</span></span></div></div>
+            </td>
+            <td class="col-features">
+                <ul class="stats-list">
+                    <li class="stat-positive">+1 Beauty</li>
+                    <li class="stat-positive">Mood +2 (wearing makeup)</li>
+                    <li class="stat-positive">Mood +4 (wearing makeup (jealous))</li>
+                    <li class="stat-negative">Mood -2 (wearing makeup (ascetic))</li>
+                    <li class="stat-neutral">Lasts about 8 hours</li>
                 </ul>
             </td>
         </tr>
