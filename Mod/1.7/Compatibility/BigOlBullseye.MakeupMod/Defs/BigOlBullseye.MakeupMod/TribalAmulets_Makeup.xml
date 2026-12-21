@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="TribalAmulets_AmuletBase">
+        <defName>TribalAmulets_Amulet_Makeup</defName>
+        <label>ceremonial paint amulet</label>
+        <description>A small ceremonial pouch filled with dyes. Worn around the neck on a cord.\n\nThe wearer can dab a bit of dye whenever needed, applying ceremonial markings.\n\nRefilled with dye.</description>
+        <descriptionHyperlinks>
+            <ThingDef>ECH_MakeupItem</ThingDef>
+            <HediffDef>ECH_WearingMakeupHediff</HediffDef>
+            <ThingDef>Dye</ThingDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <colorTwo>(229, 184, 182)</colorTwo>
+        </graphicData>
+        <costList>
+            <MedicineHerbal>4</MedicineHerbal>
+            <Dye>1</Dye>
+            <TribalTrophies_Trophy_Feather_Precursor_PristineFeather MayRequire="zwei2stein.TribalTrophies">2</TribalTrophies_Trophy_Feather_Precursor_PristineFeather>
+        </costList>
+        <comps>
+            <li Class="TribalAmulets.CompProperties_TribalAmulet">
+                <drug>ECH_MakeupItem</drug>
+                <maxCharges>4</maxCharges>
+                <ammoDef>Dye</ammoDef>
+                <ammoCountToRefill>1</ammoCountToRefill>
+                <chargeNoun>dab</chargeNoun>
+            </li>
+        </comps>
+        <verbs>
+            <li Class="TribalAmulets.VerbProperties_TribalAmulet">
+                <label>dab makeup</label>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>
