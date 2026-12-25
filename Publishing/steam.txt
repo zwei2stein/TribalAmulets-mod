@@ -94,6 +94,7 @@ You can also add a compatible mod at any time, as long as that mod is safe to ad
 [h3]Other mods[/h3]
 
 [list]
+    [*]Vanilla Factions Expanded - Tribals - amulets require researching Tribalwear and Medicine
     [*]Tribal Trophies - backstory addictions and pristine feathers as an amulet crafting material.
     [*]Faun xenotype - amulets give a small Nature Connection bonus.
     [*]Combat Extended - yes.

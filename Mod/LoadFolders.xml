@@ -20,5 +20,7 @@
         <li IfModActive="zwei2stein.pyrinthbionics">1.7/Compatibility/zwei2stein.pyrinthbionics</li>
         <li IfModActive="BigOlBullseye.MakeupMod">1.7/Compatibility/BigOlBullseye.MakeupMod</li>
         
+        <li IfModActive="OskarPotocki.VFE.Tribals">1.7/Compatibility/OskarPotocki.VFE.Tribals</li>
+        
     </v1.7>
 </loadFolders>

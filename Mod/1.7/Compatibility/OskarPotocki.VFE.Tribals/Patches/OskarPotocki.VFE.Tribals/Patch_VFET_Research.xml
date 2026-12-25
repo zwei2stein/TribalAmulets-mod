@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- Add research to all the amulets -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[@Name="TribalAmulets_AmuletBase"]/recipeMaker</xpath>
+        <value>
+            <researchPrerequisites>
+                <li>VFET_Medicine</li>
+                <li>VFET_Tribalwear</li>
+            </researchPrerequisites>
+        </value>
+    </Operation>
+
+</Patch>
